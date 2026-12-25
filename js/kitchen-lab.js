@@ -22,3 +22,101 @@ $("#savePhotoIngredients").addEventListener("click",()=>{const field=$("#photoIn
 document.querySelectorAll("[data-world]").forEach(b=>b.addEventListener("click",()=>{const sets={"Colombiana":["Arroz con pollo casero","Frijoles guisados","Arepas caseras de maíz"],"Polaca":["Sopa casera de verduras","Tortilla de patata"],"Mexicana":["Frijoles guisados","Arepas caseras de maíz"],"Italiana":["Pasta con tomate y ajo","Pasta cremosa con champiñones"],"Internacional":recipes.slice(0,5).map(x=>x.name)};$("#worldResults").innerHTML=(sets[b.dataset.world]||[]).map(name=>{const r=recipes.find(x=>x.name===name);return r?'<button class="picker-option" data-world-recipe="'+r.id+'">'+esc(r.name)+' →</button>':'<p>'+esc(name)+'</p>'}).join("")+'<small class="lab-note">Selección inicial de recetas disponibles; se ampliará el recetario tradicional de cada país.</small>'}));
 $("#worldResults").addEventListener("click",e=>{const b=e.target.closest("[data-world-recipe]");if(b)document.querySelector('[data-recipe="'+b.dataset.worldRecipe+'"]')?.click()});
 renderExpiry();fillRecipeSelects();cost();nutrition();
+
+
+// Integración segura con Cloudflare Workers AI
+const QCH_AI_API = "https://que-cocino-hoy-ai.cze-amigo-hever.workers.dev";
+let qchPhotoData = "";
+
+async function qchCompressPhoto(file) {
+  if (!file.type.startsWith("image/")) throw new Error("El archivo debe ser una imagen.");
+  if (file.size > 15 * 1024 * 1024) throw new Error("La foto supera los 15 MB. Elige una imagen más pequeña.");
+  const bitmap = await createImageBitmap(file);
+  const scale = Math.min(1, 1400 / Math.max(bitmap.width, bitmap.height));
+  const canvas = document.createElement("canvas");
+  canvas.width = Math.round(bitmap.width * scale);
+  canvas.height = Math.round(bitmap.height * scale);
+  canvas.getContext("2d").drawImage(bitmap, 0, 0, canvas.width, canvas.height);
+  bitmap.close();
+  return canvas.toDataURL("image/jpeg", 0.78);
+}
+
+$("#foodPhoto").addEventListener("change", async event => {
+  const file = event.target.files?.[0];
+  if (!file) return;
+  qchPhotoData = "";
+  $("#identifyPhoto").disabled = true;
+  $("#photoAiStatus").textContent = "Preparando la fotografía…";
+  try {
+    qchPhotoData = await qchCompressPhoto(file);
+    $("#identifyPhoto").disabled = false;
+    $("#photoAiStatus").textContent = "Foto lista. Pulsa «Identificar con IA» para reconocer los alimentos.";
+  } catch (error) {
+    $("#photoAiStatus").textContent = error.message || "No se pudo preparar la fotografía.";
+  }
+});
+
+$("#identifyPhoto").addEventListener("click", async () => {
+  if (!qchPhotoData) return;
+  const button = $("#identifyPhoto");
+  button.disabled = true;
+  button.textContent = "Analizando…";
+  $("#photoAiStatus").textContent = "La IA está examinando la imagen. Puede tardar unos segundos.";
+  try {
+    const response = await fetch(QCH_AI_API + "/api/identify", {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({
+        image: qchPhotoData,
+        question: "Identifica los alimentos e ingredientes visibles. Devuelve únicamente sus nombres en español, separados por comas. No inventes alimentos que no se vean claramente."
+      })
+    });
+    const data = await response.json();
+    if (!response.ok) throw new Error(data.error || "No se pudo analizar la imagen.");
+    $("#photoIngredients").value = data.answer || "";
+    $("#photoAiStatus").textContent = data.answer
+      ? "Identificación lista. Revisa y corrige los ingredientes antes de guardarlos."
+      : "No se reconocieron alimentos con suficiente seguridad. Prueba otra foto.";
+  } catch (error) {
+    $("#photoAiStatus").textContent = error.message || "No se pudo conectar con el servicio de IA.";
+  } finally {
+    button.disabled = false;
+    button.textContent = "✨ Identificar con IA";
+  }
+});
+
+$("#chefSuggest").addEventListener("click", async () => {
+  const pantry = read("qch-pantry", []);
+  const expiring = expiry
+    .filter(item => (new Date(item.date + "T00:00:00") - new Date()) / 86400000 < 4)
+    .map(item => item.name);
+  const ingredients = [...new Set([...pantry, ...expiring])];
+  const box = $("#chefResult");
+  box.classList.add("ai-output");
+  if (!ingredients.length) {
+    box.textContent = "Añade ingredientes a tu despensa para que Chef IA pueda crear una receta.";
+    return;
+  }
+  const button = $("#chefSuggest");
+  button.disabled = true;
+  button.textContent = "✨ Pensando una receta…";
+  box.textContent = "Estoy buscando una combinación que aproveche tus alimentos.";
+  try {
+    const response = await fetch(QCH_AI_API + "/api/chef", {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({
+        ingredients,
+        servings: Number($("#familyServings")?.value) || 2
+      })
+    });
+    const data = await response.json();
+    if (!response.ok) throw new Error(data.error || "No se pudo generar la receta.");
+    box.textContent = data.answer || "No se recibió una propuesta. Inténtalo otra vez.";
+  } catch (error) {
+    box.textContent = error.message || "No se pudo conectar con Chef IA. Comprueba tu conexión e inténtalo de nuevo.";
+  } finally {
+    button.disabled = false;
+    button.textContent = "Crear una idea con mi despensa";
+  }
+});
