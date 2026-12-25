@@ -45,3 +45,24 @@ test("baby food module has independent stage-based recipes and safe preparation 
   assert.ok(babyRecipes.some(r => r.ingredients.includes("Huevo")));
   assert.ok(babyRecipes.every(r => r.ingredients.length > 0));
 });
+
+import { normalizeIngredient, scoreRecipe, rankRecipes } from "../js/recipe-matching.js";
+test("pantry matching normalizes accents, singulars and potato synonyms", () => {
+  assert.equal(normalizeIngredient("PAPAS"), "patata");
+  assert.equal(normalizeIngredient("limón"), "limon");
+  assert.equal(normalizeIngredient("Huevos"), "huevos");
+});
+test("pantry scoring identifies exactly which ingredients are missing", () => {
+  const result = scoreRecipe({ ingredients: ["Pollo", "Patata", "Cebolla"] }, new Set(["Papas", "Cebolla"]));
+  assert.equal(result.matched, 2);
+  assert.deepEqual(result.missing, ["Pollo"]);
+});
+test("pantry ranking prioritizes complete recipes and then the closest matches", () => {
+  const pantry = new Set(["Arroz", "Tomate", "Cebolla"]);
+  const items = [
+    { id: "far", ingredients: ["Pollo", "Patata", "Ajo", "Zanahoria"], time: 10 },
+    { id: "close", ingredients: ["Arroz", "Tomate", "Pollo"], time: 20 },
+    { id: "exact", ingredients: ["Arroz", "Tomate"], time: 30 }
+  ];
+  assert.deepEqual(rankRecipes(items, pantry).map(r => r.id), ["exact", "close", "far"]);
+});
