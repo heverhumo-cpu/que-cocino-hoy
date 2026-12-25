@@ -58,3 +58,12 @@ En esta primera versión, despensa, favoritos, plan y lista de compras se guarda
 
 ### Funciones que necesitan conexión adicional
 El escáner todavía no reconoce automáticamente los alimentos de una fotografía y el chef aún no genera recetas con un modelo generativo. Para habilitar ambas funciones de IA real hace falta un backend seguro que gestione la clave del proveedor de visión/lenguaje; no se debe incluir una clave privada en el JavaScript público de GitHub Pages. La fotografía seleccionada permanece en el navegador en esta versión y los ingredientes se pueden registrar manualmente.
+
+## Imágenes de cocina
+Se añadieron dos recursos fotográficos originales generados con IA y optimizados en WebP para la despensa, el escáner y la sección de cocina internacional:
+- `assets/food-ingredients-recipes.webp`
+- `assets/food-world-recipes.webp`
+Las imágenes se incluyen en el App Shell para disponibilidad offline. Las fichas de recetas existentes siguen utilizando sus fotografías remotas; el siguiente paso visual será sustituirlas progresivamente por fotografías individuales generadas para cada plato.
+
+## IA recomendada para la siguiente integración
+Cloudflare Workers AI es la opción recomendada para el backend: Moondream 3.1 para reconocer ingredientes en fotos, un modelo de texto ligero para crear recetas personalizadas y FLUX.1 Schnell para generar imágenes. La integración debe ejecutarse desde un Worker con binding AI; nunca desde el JavaScript público de GitHub Pages.
