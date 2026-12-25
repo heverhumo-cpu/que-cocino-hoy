@@ -28,11 +28,27 @@ const save = () => {
 const pageTargets={inicio:"page-inicio",despensa:"page-despensa",recetas:"page-recetas",plan:"page-plan",compras:"page-compras",asistente:"page-mas",mas:"page-mas"};
 function navigateTo(key){
   const target=pageTargets[key]||"page-inicio";
-  document.querySelectorAll(".page-view").forEach(page=>page.classList.toggle("active",page.id===target));
-  document.querySelectorAll(".nav-item").forEach(button=>button.classList.toggle("active",pageTargets[button.dataset.go]===target));
-  window.scrollTo({top:0,behavior:"smooth"});
+  document.querySelectorAll(".page-view").forEach(page=>{
+    const visible=page.id===target;
+    page.hidden=!visible;
+    page.classList.toggle("active",visible);
+    page.setAttribute("aria-hidden",String(!visible));
+  });
+  document.querySelectorAll(".bottom-nav .nav-item").forEach(button=>{
+    const active=pageTargets[button.dataset.go]===target;
+    button.classList.toggle("active",active);
+    button.setAttribute("aria-current",active?"page":"false");
+  });
+  window.scrollTo({top:0,behavior:"instant"});
   history.replaceState(null,"","#"+(key==="mas"?"asistente":key));
 }
+document.querySelector(".bottom-nav")?.addEventListener("click",event=>{
+  const button=event.target.closest("[data-go]");
+  if(!button)return;
+  event.preventDefault();
+  event.stopPropagation();
+  navigateTo(button.dataset.go);
+},{capture:true});
 
 function toast(message) { const el=$("#toast"); el.textContent=message; el.classList.add("show"); clearTimeout(toast.timer); toast.timer=setTimeout(()=>el.classList.remove("show"),2300); }
 function allIngredients() { return [...ingredients, ...state.customIngredients.map(name=>({name,emoji:"🥬"}))]; }
