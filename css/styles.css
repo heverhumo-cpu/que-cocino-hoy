@@ -36,3 +36,7 @@
 .bottom-nav .nav-item{position:relative}
 .bottom-nav .nav-item.active::before{content:"";position:absolute;top:-12px;width:28px;height:3px;border-radius:4px;background:var(--orange)}
 @media(max-width:760px){.page-view{min-height:calc(100vh - 150px)}.page-view>.section-block:first-child{padding-top:22px}}
+
+/* Refuerzo de aislamiento entre pantallas: solo una vista puede estar visible */
+.page-view[hidden],.page-view:not(.active){display:none!important}
+.page-view.active{display:block!important}
