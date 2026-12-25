@@ -1,4 +1,5 @@
-import { recipes, ingredients, categories } from "../data/recipes.js?v=15";
+import { recipes, ingredients, categories } from "../data/recipes.js?v=16";
+import { normalizeIngredient, scoreRecipe as scorePantryRecipe, rankRecipes } from "./recipe-matching.js";
 
 const $ = (selector) => document.querySelector(selector);
 const readStore = (key, fallback) => { try { const value = JSON.parse(localStorage.getItem(key)); return value ?? fallback; } catch { return fallback; } };
@@ -15,11 +16,7 @@ const state = {
   completedSteps: new Set(),
   pendingDay: null
 };
-const normalize = (value) => {
-  const clean=String(value).normalize("NFD").replace(/[\\u0300-\\u036f]/g,"").toLowerCase().trim();
-  const aliases={papa:"patata",papas:"patata",patatas:"patata",huevo:"huevos",tomates:"tomate",zanahorias:"zanahoria",cebollas:"cebolla",ajos:"ajo",pollos:"pollo",limones:"limon"};
-  return aliases[clean]||clean;
-};
+const normalize = normalizeIngredient;
 const escapeHTML = (value) => String(value).replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const save = () => {
   localStorage.setItem("qch-pantry", JSON.stringify([...state.pantry]));
@@ -56,15 +53,12 @@ document.querySelector(".bottom-nav")?.addEventListener("click",event=>{
 
 function toast(message) { const el=$("#toast"); el.textContent=message; el.classList.add("show"); clearTimeout(toast.timer); toast.timer=setTimeout(()=>el.classList.remove("show"),2300); }
 function allIngredients() { return [...ingredients, ...state.customIngredients.map(name=>({name,emoji:"🥬"}))]; }
-function scoreRecipe(recipe) {
-  const available = new Set([...state.pantry].map(normalize));
-  const matched = recipe.ingredients.filter(name=>available.has(normalize(name))).length;
-  return {matched,total:recipe.ingredients.length,missing:recipe.ingredients.filter(name=>!available.has(normalize(name))),ratio:matched/recipe.ingredients.length};
-}
+function scoreRecipe(recipe) { return scorePantryRecipe(recipe, state.pantry); }
 function recipeCard(recipe) {
   const saved=state.favorites.has(recipe.id), score=scoreRecipe(recipe);
   const matchLabel=state.pantry.size? (score.missing.length===0?"¡Tienes todo!":`${score.matched}/${score.total} ingredientes`):recipe.difficulty;
-  return `<article class="recipe-card"><div class="recipe-photo"><img src="${recipe.image}" alt="${escapeHTML(recipe.name)}" loading="lazy" onerror="this.style.display='none';this.nextElementSibling.hidden=false"><div class="placeholder" hidden>${recipe.emoji}</div><span class="time-tag">◷ ${recipe.time} min</span><button class="save-button ${saved?"saved":""}" data-save="${recipe.id}" aria-label="Guardar receta">${saved?"♥":"♡"}</button><span class="meal-tag meal-${normalize(recipe.meal||"Flexible").replace(/[^a-z]+/g,"-")}">${recipe.meal==="Desayuno"?"☀️":recipe.meal==="Almuerzo"?"🍽️":recipe.meal==="Cena"?"🌙":"✨"} ${escapeHTML(recipe.meal||"Flexible")}</span></div><div class="recipe-info"><span class="recipe-category">${escapeHTML(recipe.category)}</span><h3>${escapeHTML(recipe.name)}</h3><p>${escapeHTML(recipe.description)}</p><div class="recipe-meta"><span>✦ ${matchLabel}</span><span>${recipe.difficulty}</span></div><button class="text-button open-recipe" data-recipe="${recipe.id}">Ver receta →</button></div></article>`;
+  const missingNote=state.pantry.size&&score.missing.length?`<small class="match-missing">Te falta: ${score.missing.map(escapeHTML).join(", ")}</small>`:"";
+  return `<article class="recipe-card"><div class="recipe-photo"><img src="${recipe.image}" alt="${escapeHTML(recipe.name)}" loading="lazy" onerror="this.style.display='none';this.nextElementSibling.hidden=false"><div class="placeholder" hidden>${recipe.emoji}</div><span class="time-tag">◷ ${recipe.time} min</span><button class="save-button ${saved?"saved":""}" data-save="${recipe.id}" aria-label="Guardar receta">${saved?"♥":"♡"}</button><span class="meal-tag meal-${normalize(recipe.meal||"Flexible").replace(/[^a-z]+/g,"-")}">${recipe.meal==="Desayuno"?"☀️":recipe.meal==="Almuerzo"?"🍽️":recipe.meal==="Cena"?"🌙":"✨"} ${escapeHTML(recipe.meal||"Flexible")}</span></div><div class="recipe-info"><span class="recipe-category">${escapeHTML(recipe.category)}</span><h3>${escapeHTML(recipe.name)}</h3><p>${escapeHTML(recipe.description)}</p><div class="recipe-meta"><span>✦ ${matchLabel}</span><span>${recipe.difficulty}</span></div>${missingNote}<button class="text-button open-recipe" data-recipe="${recipe.id}">Ver receta →</button></div></article>`;
 }
 function renderCategories() {
   $("#categories").innerHTML=categories.map(c=>`<button class="category-chip ${state.category===c.name?"active":""}" data-category="${escapeHTML(c.name)}">${c.emoji} ${escapeHTML(c.name)}</button>`).join("");
@@ -84,8 +78,8 @@ function visibleRecipes() {
     const left=scoreRecipe(a),right=scoreRecipe(b);
     return right.ratio-left.ratio || right.matched-left.matched || a.time-b.time;
   };
-  if(state.filter==="match") list=list.filter(r=>scoreRecipe(r).matched>0).sort(byPantryMatch);
-  else if(state.pantry.size) list.sort(byPantryMatch);
+  if(state.filter==="match") list=rankRecipes(list,state.pantry).filter(r=>{const s=scoreRecipe(r);return s.matched>0&&(s.missing.length===0||(s.matched>=2&&s.ratio>=0.5));});
+  else if(state.pantry.size) list=rankRecipes(list,state.pantry);
   return list;
 }
 function renderRecipes() {
