@@ -1,9 +1,13 @@
 import test from "node:test";
 import assert from "node:assert/strict";
-import { recipes, ingredients, categories } from "../data/recipes.js";
+import { recipes as baseRecipes, ingredients as baseIngredients, categories as baseCategories } from "../data/recipes.js";
+import { expandedRecipes, expandedIngredients, expandedCategories } from "../data/recipes-expanded.js";
+const recipes=[...baseRecipes,...expandedRecipes];
+const ingredients=[...baseIngredients,...expandedIngredients];
+const categories=[...baseCategories,...expandedCategories];
 
 test("recipe catalog has unique ids and useful content", () => {
-  assert.ok(recipes.length >= 40, "The catalog should contain a broad selection of recipes");
+  assert.ok(recipes.length >= 100, "The catalog should contain at least 100 complete recipes");
   const ids = recipes.map(recipe => recipe.id);
   assert.equal(new Set(ids).size, ids.length, "Recipe ids must be unique");
   for (const recipe of recipes) {
@@ -40,7 +44,7 @@ test("every recipe has its own generated food image endpoint", () => {
 
 import { babyRecipes } from "../data/baby-food.js";
 test("baby food module has independent stage-based recipes and safe preparation notes", () => {
-  assert.ok(babyRecipes.length >= 10);
+  assert.ok(babyRecipes.length >= 30);
   assert.ok(babyRecipes.every(r => r.id && r.name && ["6-8","9-11","12-24"].includes(r.age) && r.ingredients?.length > 0));
   assert.ok(babyRecipes.some(r => r.ingredients.includes("Huevo")));
   assert.ok(babyRecipes.every(r => r.ingredients.length > 0));
