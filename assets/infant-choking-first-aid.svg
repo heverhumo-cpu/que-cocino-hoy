@@ -1,33 +1,51 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 480" role="img" aria-labelledby="t d">
-<title id="t">Dos posiciones para ayudar a un bebé menor de un año que se atraganta</title><desc id="d">Esquemas educativos: bebé boca abajo con la cabeza más baja que el pecho para golpes entre los omóplatos; bebé boca arriba con dos dedos en el centro del pecho para compresiones torácicas.</desc>
-<rect width="1200" height="480" rx="28" fill="#f5f8f1"/>
-<rect x="18" y="18" width="564" height="444" rx="24" fill="#e8f3fb" stroke="#b8d7eb" stroke-width="3"/>
-<rect x="618" y="18" width="564" height="444" rx="24" fill="#eaf4e5" stroke="#c5dfb9" stroke-width="3"/>
-<text x="300" y="66" text-anchor="middle" font-family="Arial,sans-serif" font-size="30" font-weight="700" fill="#174f7a">1 · BOCA ABAJO</text>
-<text x="900" y="66" text-anchor="middle" font-family="Arial,sans-serif" font-size="30" font-weight="700" fill="#28613a">2 · BOCA ARRIBA</text>
-<!-- Forearm and supporting hand, first panel -->
-<path d="M75 310 Q170 285 270 320 L480 385 Q515 397 500 425 L465 438 Q300 390 190 365 L80 355Z" fill="#d9a477" stroke="#865b42" stroke-width="5"/>
-<!-- Baby prone -->
-<ellipse cx="350" cy="248" rx="72" ry="64" fill="#f2c7a6" stroke="#855d49" stroke-width="5"/>
-<path d="M285 245 Q260 205 220 213 Q185 220 175 260 Q170 295 215 315 L340 330 Q420 340 450 300 L418 250 Q370 270 285 245Z" fill="#fff" stroke="#7894a7" stroke-width="5"/>
-<path d="M220 280 Q180 300 160 325 M420 296 Q450 310 468 335" fill="none" stroke="#f2c7a6" stroke-width="22" stroke-linecap="round"/>
-<circle cx="372" cy="235" r="6" fill="#44352d"/><path d="M390 265 Q405 274 418 263" fill="none" stroke="#a55e55" stroke-width="5" stroke-linecap="round"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 620" role="img" aria-labelledby="title desc">
+<title id="title">Primeros auxilios para atragantamiento en bebés: golpes en la espalda y compresiones torácicas</title>
+<desc id="desc">Dos esquemas: bebé boca abajo apoyado a lo largo del antebrazo del adulto, cabeza más baja que el tórax, golpe entre los omóplatos; bebé boca arriba sobre los muslos del adulto, manos rodeando el tórax y dos pulgares juntos en la mitad inferior del esternón.</desc>
+<defs><style>
+.h{font:700 29px Arial,sans-serif;fill:#fff}.sub{font:700 22px Arial,sans-serif;fill:#243b32}.small{font:600 17px Arial,sans-serif;fill:#354d43}.skin{fill:#e9b58e;stroke:#815c48;stroke-width:5}.body{fill:#fff;stroke:#6f8796;stroke-width:5}.limb{fill:none;stroke:#e9b58e;stroke-width:27;stroke-linecap:round;stroke-linejoin:round}.arm{fill:none;stroke:#b97e5d;stroke-width:48;stroke-linecap:round}.arrow{fill:none;stroke:#d95332;stroke-width:9;stroke-linecap:round;stroke-linejoin:round}
+</style></defs>
+<rect width="1200" height="620" rx="28" fill="#f3f6ef"/>
+<rect x="18" y="18" width="566" height="584" rx="24" fill="#eaf3fb" stroke="#bdd5e7" stroke-width="3"/>
+<rect x="616" y="18" width="566" height="584" rx="24" fill="#edf5e8" stroke="#c7ddbd" stroke-width="3"/>
+<path d="M18 42Q18 18 42 18H560Q584 18 584 42V105H18Z" fill="#205b87"/>
+<path d="M616 42Q616 18 640 18H1158Q1182 18 1182 42V105H616Z" fill="#327346"/>
+<text x="301" y="70" text-anchor="middle" class="h">1 · BOCA ABAJO</text>
+<text x="899" y="70" text-anchor="middle" class="h">2 · BOCA ARRIBA</text>
+<text x="301" y="143" text-anchor="middle" class="sub">Hasta 5 golpes entre los omóplatos</text>
+<text x="899" y="143" text-anchor="middle" class="sub">Hasta 5 compresiones torácicas</text>
+<!-- Left: adult lap and forearm -->
+<path d="M85 454 Q200 405 500 485 L520 540 L95 540Z" fill="#244b72"/>
+<path d="M70 400 Q240 375 450 445" class="arm"/>
+<!-- infant prone, head at right and lower -->
+<path d="M168 347 Q205 285 285 296 L410 326 Q455 337 457 374 L418 412 L244 403 Q183 399 168 347Z" class="body"/>
+<ellipse cx="456" cy="370" rx="57" ry="51" class="skin"/>
+<path d="M490 359 Q507 370 495 384" fill="none" stroke="#795342" stroke-width="5"/>
+<circle cx="469" cy="355" r="5" fill="#263238"/>
+<path d="M202 374 L150 415 M366 396 L405 423" class="limb"/>
+<!-- supporting hand -->
+<path d="M440 420 Q450 390 470 389 Q490 393 489 410 L476 440" class="limb"/>
 <!-- head lower arrow -->
-<path d="M125 175 L125 240" stroke="#df6c35" stroke-width="8" stroke-linecap="round"/><path d="M107 222 L125 245 L143 222" fill="none" stroke="#df6c35" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
-<text x="80" y="145" font-family="Arial,sans-serif" font-size="20" font-weight="700" fill="#9a4a24">Cabeza más baja</text>
-<!-- back strike zone -->
-<circle cx="302" cy="246" r="31" fill="#f6a04c" fill-opacity=".85" stroke="#b45309" stroke-width="4"/>
-<path d="M300 145 L300 205 M282 188 L300 208 L318 188" fill="none" stroke="#b45309" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
-<text x="300" y="430" text-anchor="middle" font-family="Arial,sans-serif" font-size="22" font-weight="700" fill="#174f7a">Apoya cabeza y mandíbula; 5 golpes</text>
-<!-- second panel baby supine -->
-<path d="M680 315 Q780 285 880 320 L1090 385 Q1125 397 1110 425 L1075 438 Q910 390 800 365 L685 355Z" fill="#d9a477" stroke="#865b42" stroke-width="5"/>
-<ellipse cx="1010" cy="248" rx="72" ry="64" fill="#f2c7a6" stroke="#855d49" stroke-width="5"/>
-<path d="M940 245 Q915 205 875 213 Q840 220 830 260 Q825 295 870 315 L990 330 Q1070 340 1100 300 L1060 250 Q1010 270 940 245Z" fill="#fff" stroke="#7894a7" stroke-width="5"/>
-<path d="M870 280 Q830 300 810 325 M1080 296 Q1110 310 1128 335" fill="none" stroke="#f2c7a6" stroke-width="22" stroke-linecap="round"/>
-<circle cx="1032" cy="235" r="6" fill="#44352d"/><path d="M1045 263 Q1060 272 1075 260" fill="none" stroke="#a55e55" stroke-width="5" stroke-linecap="round"/>
-<!-- two fingers on center chest -->
-<path d="M820 110 L850 205 L850 240 M852 105 L878 202 L878 240" fill="none" stroke="#d9a477" stroke-width="20" stroke-linecap="round" stroke-linejoin="round"/>
-<circle cx="865" cy="275" r="38" fill="#f6a04c" fill-opacity=".8" stroke="#b45309" stroke-width="4"/>
-<path d="M865 240 L865 220" stroke="#b45309" stroke-width="6"/><path d="M850 232 L865 215 L880 232" fill="none" stroke="#b45309" stroke-width="6"/>
-<text x="900" y="430" text-anchor="middle" font-family="Arial,sans-serif" font-size="22" font-weight="700" fill="#28613a">Dos dedos en el centro del pecho; 5 compresiones</text>
+<path d="M500 226 L500 282 M482 264 L500 285 L518 264" class="arrow"/>
+<text x="500" y="208" text-anchor="middle" class="small">Cabeza más baja</text>
+<!-- strike location -->
+<circle cx="300" cy="325" r="28" fill="#f7a34b" fill-opacity=".85" stroke="#a95716" stroke-width="5"/>
+<path d="M300 226V280 M282 263L300 284L318 263" class="arrow"/>
+<text x="300" y="222" text-anchor="middle" class="small">Golpea aquí</text>
+<text x="301" y="570" text-anchor="middle" class="small">Sujeta mandíbula y cabeza; no presiones el cuello</text>
+<!-- Right: adult lap -->
+<path d="M680 454 Q795 405 1095 485 L1115 540 L690 540Z" fill="#244b72"/>
+<!-- baby supine -->
+<path d="M740 356 Q790 298 890 310 L1010 329 Q1060 338 1060 377 L1025 414 L835 410 Q760 405 740 356Z" class="body"/>
+<ellipse cx="1060" cy="363" rx="57" ry="51" class="skin"/>
+<circle cx="1073" cy="349" r="5" fill="#263238"/>
+<path d="M1087 376 Q1100 383 1110 375" fill="none" stroke="#795342" stroke-width="5"/>
+<path d="M775 392 L730 426 M920 407 L970 431" class="limb"/>
+<!-- hands encircling ribcage, two thumbs meet at sternum -->
+<path d="M785 280 Q820 315 845 352 Q865 370 887 354 L900 339" fill="none" stroke="#c18a68" stroke-width="25" stroke-linecap="round"/>
+<path d="M990 280 Q955 315 930 352 Q910 370 888 354 L875 339" fill="none" stroke="#c18a68" stroke-width="25" stroke-linecap="round"/>
+<path d="M900 339 L884 358 M875 339 L890 358" stroke="#f1c29f" stroke-width="17" stroke-linecap="round"/>
+<circle cx="887" cy="365" r="24" fill="#f7a34b" fill-opacity=".8" stroke="#a95716" stroke-width="4"/>
+<path d="M887 246V324 M869 307L887 328L905 307" class="arrow"/>
+<text x="887" y="224" text-anchor="middle" class="small">Dos pulgares juntos</text>
+<text x="899" y="570" text-anchor="middle" class="small">Rodea el tórax; pulgares en mitad inferior del esternón</text>
 </svg>
