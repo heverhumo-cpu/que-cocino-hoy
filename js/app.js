@@ -192,7 +192,7 @@ $("#clearChecked").addEventListener("click",()=>{state.shopping=state.shopping.f
 $("#closeDialog").addEventListener("click",()=>$("#recipeDialog").close());
 $("#recipeDialog").addEventListener("click",event=>{if(event.target===$("#recipeDialog"))$("#recipeDialog").close();});
 $("#recipeDetail").addEventListener("change",event=>{if(event.target.matches("[data-step]"))updateStepProgress();});
-$("#todayLabel").textContent=new Intl.DateTimeFormat("es",{weekday:"short",day:"numeric",month:"short"}).format(new Date());
+$("#todayLabel").textContent=new Intl.DateTimeFormat(window.QCH_LOCALE?.language||"es",{weekday:"short",day:"numeric",month:"short"}).format(new Date());
 renderAll();
 navigateTo("inicio");
 if("serviceWorker" in navigator && location.protocol!=="file:")window.addEventListener("load",()=>navigator.serviceWorker.register("./service-worker.js").catch(console.warn));
