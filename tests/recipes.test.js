@@ -37,3 +37,11 @@ test("every recipe has its own generated food image endpoint", () => {
   assert.ok(urls.every(url => url && url.includes("/recipe-images/")));
   assert.equal(new Set(urls).size, urls.length, "Each recipe must use its own image endpoint");
 });
+
+import { babyRecipes } from "../data/baby-food.js";
+test("baby food module has independent stage-based recipes and safe preparation notes", () => {
+  assert.ok(babyRecipes.length >= 10);
+  assert.ok(babyRecipes.every(r => r.id && r.name && ["6-8","9-11","12-24"].includes(r.age) && r.spoon?.length >= 3));
+  assert.ok(babyRecipes.some(r => r.allergens.includes("Huevo")));
+  assert.ok(babyRecipes.every(r => r.ingredients.length > 0));
+});
