@@ -11,7 +11,8 @@ const state = {
   category: "Todas",
   filter: "all",
   servings: 2,
-  completedSteps: new Set(),\n  pendingDay: null
+  completedSteps: new Set(),
+  pendingDay: null
 };
 const normalize = (value) => String(value).normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase().trim();
 const escapeHTML = (value) => String(value).replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
