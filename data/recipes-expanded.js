@@ -107,7 +107,7 @@ taco:["Prepara el relleno: cocina la proteína o las verduras con cebolla, ajo y
 plate:["Prepara cada componente por separado, respetando sus tiempos de cocción.","Cocina las legumbres o cereales hasta que estén tiernos y prepara la proteína completamente.","Dora o cocina los acompañamientos y prepara una salsa sencilla si corresponde.","Sirve cada componente en el plato, manteniendo su presentación tradicional."],
 mash:["Pela y corta los ingredientes principales en trozos similares.","Cuécelos en agua hasta que estén muy tiernos y se puedan aplastar fácilmente.","Escurre, reserva un poco del líquido y machaca hasta obtener la textura deseada.","Acompaña con el sofrito o guarnición tradicional y sirve caliente."]
 };
-export const expandedCategories=categories;
+export const expandedCategories=categories.map(name=>({name,emoji:({Españolas:"🇪🇸",Italianas:"🇮🇹",Griegas:"🇬🇷",Europeas:"🇪🇺",Árabes:"🧆",Asiáticas:"🥢",Mexicanas:"🇲🇽",Colombianas:"🇨🇴",Peruanas:"🇵🇪",Latinoamericanas:"🌎",Desayunos:"🍳",Postres:"🍰",Pescados:"🐟",Sopas:"🍲",Vegetarianas:"🥦"})[name]||"🍽️"}));
 export const expandedIngredients=allNames.map(name=>({name,emoji:emoji[name]||"🥬"}));
 export const expandedRecipes=dishes.map(([id,name,country,category,meal,time,ingredientText,kind],index)=>{
  const names=ingredientText.split(",");
