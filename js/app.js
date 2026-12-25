@@ -29,7 +29,7 @@ const save = () => {
   localStorage.setItem("qch-shopping", JSON.stringify(state.shopping));
 };
 
-const pageTargets={inicio:"page-inicio",despensa:"page-despensa",recetas:"page-recetas",plan:"page-plan",compras:"page-compras",asistente:"page-mas",mas:"page-mas"};
+const pageTargets={inicio:"page-inicio",despensa:"page-despensa",recetas:"page-recetas",plan:"page-plan",compras:"page-compras",asistente:"page-mas",mas:"page-mas",peques:"page-peques"};
 function navigateTo(key){
   const target=pageTargets[key]||"page-inicio";
   document.querySelectorAll(".page-view").forEach(page=>{
