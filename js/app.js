@@ -117,7 +117,10 @@ function addMissingToShopping(recipe) {
   if(!missing.length){toast("¡Ya tienes todos los ingredientes!");return;}
   let added=0;
   missing.forEach(name=>{if(!state.shopping.some(item=>normalize(item.name)===normalize(name))){state.shopping.push({id:crypto.randomUUID?.()||String(Date.now()+added),name,checked:false});added++;}});
-  save();renderShopping();toast(added?`${added} productos añadidos a la compra`:"Ya estaban en tu lista");
+  save();renderShopping();
+  $("#recipeDialog").close();
+  navigateTo("compras");
+  toast(added?`${added} productos añadidos a la compra`:"Esos productos ya estaban en tu lista");
 }
 function showRecipe(id) {
   const r=recipes.find(x=>x.id===id);if(!r)return;
