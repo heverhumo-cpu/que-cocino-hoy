@@ -3,7 +3,7 @@ import assert from "node:assert/strict";
 import { recipes, ingredients, categories } from "../data/recipes.js";
 
 test("recipe catalog has unique ids and useful content", () => {
-  assert.ok(recipes.length >= 12, "Add enough recipes for a useful first catalog");
+  assert.ok(recipes.length >= 40, "The catalog should contain a broad selection of recipes");
   const ids = recipes.map(recipe => recipe.id);
   assert.equal(new Set(ids).size, ids.length, "Recipe ids must be unique");
   for (const recipe of recipes) {
@@ -22,4 +22,18 @@ test("recipe ingredients are represented in the pantry catalog", () => {
 test("every recipe category exists", () => {
   const names = new Set(categories.map(category => category.name));
   assert.ok(recipes.every(recipe => names.has(recipe.category)));
+});
+
+test("the pantry has recipes that need only chicken and potatoes", () => {
+  const simple = recipes.filter(recipe =>
+    recipe.ingredients.length === 2 &&
+    recipe.ingredients.includes("Pollo") &&
+    recipe.ingredients.includes("Patata")
+  );
+  assert.ok(simple.length >= 2, "Chicken and potatoes alone should produce complete recipe ideas");
+});
+test("every recipe has its own generated food image endpoint", () => {
+  const urls = recipes.map(recipe => recipe.image);
+  assert.ok(urls.every(url => url && url.includes("/recipe-images/")));
+  assert.equal(new Set(urls).size, urls.length, "Each recipe must use its own image endpoint");
 });
