@@ -1,0 +1,14 @@
+{
+  "id": "./",
+  "name": "¿Qué Cocino Hoy?",
+  "short_name": "Qué Cocino",
+  "description": "Descubre recetas con los ingredientes que ya tienes.",
+  "lang": "es",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#f6f7ef",
+  "theme_color": "#f6f7ef",
+  "icons": [{"src":"./assets/icon.svg","sizes":"any","type":"image/svg+xml","purpose":"any maskable"}]
+}
