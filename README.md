@@ -45,3 +45,16 @@ Los workflows de GitHub Actions ejecutan estas comprobaciones en cada push.
 
 ## Privacidad
 En esta primera versión, despensa, favoritos, plan y lista de compras se guardan en el almacenamiento local del navegador. No se envían a un servidor.
+
+## Centro de cocina (nueva etapa)
+- Registro de alimentos con fecha de caducidad y avisos visuales por proximidad de fecha.
+- Calculadora de coste por receta: el usuario introduce precios orientativos por ingrediente; se guardan localmente.
+- Ajuste familiar de cantidades desde la ficha de receta.
+- Explorador inicial de sabores colombianos, polacos, mexicanos, italianos e internacionales (catálogo por ampliar).
+- Sugerencias de aprovechamiento según la despensa y alimentos próximos a vencer.
+- Lectura en voz alta de los pasos mediante las voces disponibles en el navegador.
+- Estimación nutricional heurística por receta, claramente orientativa.
+- Selección de fotografías desde cámara/galería para registrar alimentos manualmente.
+
+### Funciones que necesitan conexión adicional
+El escáner todavía no reconoce automáticamente los alimentos de una fotografía y el chef aún no genera recetas con un modelo generativo. Para habilitar ambas funciones de IA real hace falta un backend seguro que gestione la clave del proveedor de visión/lenguaje; no se debe incluir una clave privada en el JavaScript público de GitHub Pages. La fotografía seleccionada permanece en el navegador en esta versión y los ingredientes se pueden registrar manualmente.
