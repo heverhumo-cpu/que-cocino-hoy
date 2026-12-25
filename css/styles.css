@@ -25,3 +25,14 @@
 .recipe-photo .time-tag{top:auto;bottom:10px}
 .recipe-photo .save-button{z-index:3}
 @media(max-width:760px){.meal-tag{font-size:9px;padding:6px 8px;left:7px;top:7px}}
+
+/* Navegación por pantallas independientes */
+.page-view{display:none;min-height:calc(100vh - 170px);animation:page-enter .22s ease both}
+.page-view.active{display:block}
+.page-view>.section-block:first-child{padding-top:30px}
+.page-view>.section-block,.page-view>.pantry-panel{margin-bottom:34px}
+.page-view .app-footer{margin-top:42px}
+@keyframes page-enter{from{opacity:.55;transform:translateY(7px)}to{opacity:1;transform:translateY(0)}}
+.bottom-nav .nav-item{position:relative}
+.bottom-nav .nav-item.active::before{content:"";position:absolute;top:-12px;width:28px;height:3px;border-radius:4px;background:var(--orange)}
+@media(max-width:760px){.page-view{min-height:calc(100vh - 150px)}.page-view>.section-block:first-child{padding-top:22px}}
