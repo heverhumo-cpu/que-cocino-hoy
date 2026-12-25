@@ -1,4 +1,4 @@
-import { recipes, ingredients, categories } from "../data/recipes.js";
+import { recipes, ingredients, categories } from "../data/recipes.js?v=15";
 
 const $ = (selector) => document.querySelector(selector);
 const readStore = (key, fallback) => { try { const value = JSON.parse(localStorage.getItem(key)); return value ?? fallback; } catch { return fallback; } };
