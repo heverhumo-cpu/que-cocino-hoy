@@ -24,6 +24,16 @@ const save = () => {
   localStorage.setItem("qch-plan", JSON.stringify(state.plan));
   localStorage.setItem("qch-shopping", JSON.stringify(state.shopping));
 };
+
+const pageTargets={inicio:"page-inicio",despensa:"page-despensa",recetas:"page-recetas",plan:"page-plan",compras:"page-compras",asistente:"page-mas",mas:"page-mas"};
+function navigateTo(key){
+  const target=pageTargets[key]||"page-inicio";
+  document.querySelectorAll(".page-view").forEach(page=>page.classList.toggle("active",page.id===target));
+  document.querySelectorAll(".nav-item").forEach(button=>button.classList.toggle("active",pageTargets[button.dataset.go]===target));
+  window.scrollTo({top:0,behavior:"smooth"});
+  history.replaceState(null,"","#"+(key==="mas"?"asistente":key));
+}
+
 function toast(message) { const el=$("#toast"); el.textContent=message; el.classList.add("show"); clearTimeout(toast.timer); toast.timer=setTimeout(()=>el.classList.remove("show"),2300); }
 function allIngredients() { return [...ingredients, ...state.customIngredients.map(name=>({name,emoji:"🥬"}))]; }
 function scoreRecipe(recipe) {
@@ -114,7 +124,7 @@ document.addEventListener("click",event=>{
   const open=event.target.closest("[data-recipe]");
   if(open){showRecipe(open.dataset.recipe);return;}
   const go=event.target.closest("[data-go]");
-  if(go){document.getElementById(go.dataset.go)?.scrollIntoView({behavior:"smooth"});document.querySelectorAll(".nav-item").forEach(button=>button.classList.toggle("active",button.dataset.go===go.dataset.go));return;}
+  if(go){navigateTo(go.dataset.go);return;}
   const missing=event.target.closest("[data-add-missing]");
   if(missing){const r=recipes.find(x=>x.id===missing.dataset.addMissing);if(r)addMissingToShopping(r);return;}
   const servings=event.target.closest("[data-servings]");
@@ -142,7 +152,7 @@ $("#surpriseMe").addEventListener("click",()=>{const pool=visibleRecipes();const
 $("#clearPantry").addEventListener("click",()=>{state.pantry.clear();save();renderIngredients($("#ingredientSearch").value);renderRecipes();toast("Despensa limpiada");});
 $("#addIngredient").addEventListener("click",()=>{const input=$("#customIngredient"),name=input.value.trim();if(!name)return;if(allIngredients().some(item=>normalize(item.name)===normalize(name))){toast("Ese ingrediente ya existe");return;}state.customIngredients.push(name);state.pantry.add(name);input.value="";save();renderIngredients($("#ingredientSearch").value);renderRecipes();toast("Ingrediente añadido a tu despensa");});
 $("#customIngredient").addEventListener("keydown",event=>{if(event.key==="Enter")$("#addIngredient").click();});
-$("#findRecipes").addEventListener("click",()=>{if(!state.pantry.size){toast("Selecciona al menos un ingrediente");return;}state.filter="match";document.querySelectorAll(".filter-chip").forEach(button=>button.classList.toggle("active",button.dataset.filter==="match"));$("#resultsTitle").textContent="Recetas con lo que tienes";$("#resultsSubtitle").textContent="Primero verás las recetas que aprovechan más ingredientes de tu despensa.";renderRecipes();$("#recetas").scrollIntoView({behavior:"smooth"});});
+$("#findRecipes").addEventListener("click",()=>{if(!state.pantry.size){toast("Selecciona al menos un ingrediente");return;}state.filter="match";document.querySelectorAll(".filter-chip").forEach(button=>button.classList.toggle("active",button.dataset.filter==="match"));$("#resultsTitle").textContent="Recetas con lo que tienes";$("#resultsSubtitle").textContent="Primero verás las recetas que aprovechan más ingredientes de tu despensa.";renderRecipes();navigateTo("recetas");});
 $("#shoppingInput").addEventListener("keydown",event=>{if(event.key==="Enter")$("#addShopping").click();});
 $("#addShopping").addEventListener("click",()=>{addShoppingItem($("#shoppingInput").value);$("#shoppingInput").value="";});
 $("#clearChecked").addEventListener("click",()=>{state.shopping=state.shopping.filter(item=>!item.checked);save();renderShopping();toast("Productos marcados eliminados");});
@@ -151,6 +161,7 @@ $("#recipeDialog").addEventListener("click",event=>{if(event.target===$("#recipe
 $("#recipeDetail").addEventListener("change",event=>{if(event.target.matches("[data-step]"))updateStepProgress();});
 $("#todayLabel").textContent=new Intl.DateTimeFormat("es",{weekday:"short",day:"numeric",month:"short"}).format(new Date());
 renderAll();
+navigateTo("inicio");
 if("serviceWorker" in navigator && location.protocol!=="file:")window.addEventListener("load",()=>navigator.serviceWorker.register("./service-worker.js").catch(console.warn));
 let installPrompt;
 window.addEventListener("beforeinstallprompt",event=>{event.preventDefault();installPrompt=event;$("#installButton").hidden=false;});
