@@ -10,6 +10,7 @@ const state = {
   shopping: readStore("qch-shopping", []),
   category: "Todas",
   filter: "all",
+  query: "",
   servings: 2,
   completedSteps: new Set(),
   pendingDay: null
@@ -44,7 +45,8 @@ function renderIngredients(query="") {
   $("#selectedCount").textContent=`${state.pantry.size} ingrediente${state.pantry.size===1?"":"s"} seleccionado${state.pantry.size===1?"":"s"}`;
 }
 function visibleRecipes() {
-  let list=recipes.filter(r=>state.category==="Todas"||r.category===state.category);\n  if(state.query){const q=normalize(state.query);list=list.filter(r=>normalize([r.name,r.description,r.category,...r.ingredients].join(" ")).includes(q));}
+  let list=recipes.filter(r=>state.category==="Todas"||r.category===state.category);
+  if(state.query){const q=normalize(state.query);list=list.filter(r=>normalize([r.name,r.description,r.category,...r.ingredients].join(" ")).includes(q));}
   if(state.filter==="quick") list=list.filter(r=>r.time<=30);
   if(state.filter==="easy") list=list.filter(r=>r.difficulty==="Fácil");
   if(state.filter==="budget") list=list.filter(r=>r.budget);
@@ -134,7 +136,9 @@ document.addEventListener("change",event=>{
   const shopping=event.target.closest("[data-check-shopping]");
   if(shopping){const item=state.shopping.find(x=>x.id===shopping.dataset.checkShopping);if(item)item.checked=shopping.checked;save();renderShopping();}
 });
-$("#ingredientSearch").addEventListener("input",event=>renderIngredients(event.target.value));\n$("#recipeSearch").addEventListener("input",event=>{state.query=event.target.value;renderRecipes();});\n$("#surpriseMe").addEventListener("click",()=>{const pool=visibleRecipes();const chosen=pool[Math.floor(Math.random()*pool.length)]||recipes[Math.floor(Math.random()*recipes.length)];showRecipe(chosen.id);});
+$("#ingredientSearch").addEventListener("input",event=>renderIngredients(event.target.value));
+$("#recipeSearch").addEventListener("input",event=>{state.query=event.target.value;renderRecipes();});
+$("#surpriseMe").addEventListener("click",()=>{const pool=visibleRecipes();const chosen=pool[Math.floor(Math.random()*pool.length)]||recipes[Math.floor(Math.random()*recipes.length)];showRecipe(chosen.id);});
 $("#clearPantry").addEventListener("click",()=>{state.pantry.clear();save();renderIngredients($("#ingredientSearch").value);renderRecipes();toast("Despensa limpiada");});
 $("#addIngredient").addEventListener("click",()=>{const input=$("#customIngredient"),name=input.value.trim();if(!name)return;if(allIngredients().some(item=>normalize(item.name)===normalize(name))){toast("Ese ingrediente ya existe");return;}state.customIngredients.push(name);state.pantry.add(name);input.value="";save();renderIngredients($("#ingredientSearch").value);renderRecipes();toast("Ingrediente añadido a tu despensa");});
 $("#customIngredient").addEventListener("keydown",event=>{if(event.key==="Enter")$("#addIngredient").click();});
