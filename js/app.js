@@ -84,8 +84,16 @@ function visibleRecipes() {
 }
 function renderRecipes() {
   const list=visibleRecipes();
-  $("#recipeResults").innerHTML=list.map(recipeCard).join("")||'<div class="empty-state">No hay recetas con este filtro. Prueba otra categoría o marca ingredientes.</div>';
-  $("#featuredRecipes").innerHTML=[...recipes].sort((a,b)=>scoreRecipe(b).ratio-scoreRecipe(a).ratio).slice(0,3).map(recipeCard).join("");
+  if(state.filter==="match"&&state.pantry.size){
+    const ranked=rankRecipes(list,state.pantry);
+    const ready=ranked.filter(r=>scoreRecipe(r).missing.length===0);
+    const close=ranked.filter(r=>{const x=scoreRecipe(r);return x.missing.length>0&&x.matched>=2&&x.missing.length<=2&&x.ratio>=0.5;});
+    const group=(title,items,subtitle)=>items.length?`<section class="match-group"><div class="match-group-heading"><h3>${title}</h3><p>${subtitle}</p></div><div class="recipe-grid">${items.map(recipeCard).join("")}</div></section>`:"";
+    $("#recipeResults").innerHTML=group("Puedes cocinar ahora",ready,"Estas recetas utilizan únicamente ingredientes que ya marcaste.")+group("Con uno o dos ingredientes más",close,"Te indicamos exactamente qué te falta para preparar cada plato.")||'<div class="empty-state">No encontramos recetas con los ingredientes seleccionados. Prueba añadir otro ingrediente o consulta todas las recetas.</div>';
+  } else {
+    $("#recipeResults").innerHTML=list.map(recipeCard).join("")||'<div class="empty-state">No hay recetas con este filtro. Prueba otra categoría o marca ingredientes.</div>';
+  }
+  $("#featuredRecipes").innerHTML=rankRecipes([...recipes],state.pantry).slice(0,3).map(recipeCard).join("");
   $("#favoriteResults").innerHTML=[...state.favorites].map(id=>recipes.find(r=>r.id===id)).filter(Boolean).map(recipeCard).join("")||'<div class="empty-state">Aún no tienes recetas guardadas. Pulsa ♡ en cualquier receta para añadirla aquí.</div>';
 }
 const days = ["Lunes","Martes","Miércoles","Jueves","Viernes","Sábado","Domingo"];
