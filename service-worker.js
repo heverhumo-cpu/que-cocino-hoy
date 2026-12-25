@@ -1,5 +1,5 @@
-const CACHE_NAME = "que-cocino-hoy-v6";
-const APP_SHELL = ["./","./index.html","./css/styles.css","./js/app.js","./data/recipes.js","./manifest.json","./assets/icon.svg"];
+const CACHE_NAME = "que-cocino-hoy-v7";
+const APP_SHELL = ["./","./index.html","./css/styles.css","./js/app.js","./js/kitchen-lab.js","./data/recipes.js","./manifest.json","./assets/icon.svg"];
 
 self.addEventListener("install", event => {
   event.waitUntil(caches.open(CACHE_NAME).then(cache => cache.addAll(APP_SHELL)));
