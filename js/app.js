@@ -15,7 +15,11 @@ const state = {
   completedSteps: new Set(),
   pendingDay: null
 };
-const normalize = (value) => String(value).normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase().trim();
+const normalize = (value) => {
+  const clean=String(value).normalize("NFD").replace(/[\\u0300-\\u036f]/g,"").toLowerCase().trim();
+  const aliases={papa:"patata",papas:"patata",patatas:"patata",huevo:"huevos",tomates:"tomate",zanahorias:"zanahoria",cebollas:"cebolla",ajos:"ajo",pollos:"pollo",limones:"limon"};
+  return aliases[clean]||clean;
+};
 const escapeHTML = (value) => String(value).replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const save = () => {
   localStorage.setItem("qch-pantry", JSON.stringify([...state.pantry]));
