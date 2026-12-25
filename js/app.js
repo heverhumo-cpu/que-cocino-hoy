@@ -117,9 +117,11 @@ document.addEventListener("click",event=>{
   const servings=event.target.closest("[data-servings]");
   if(servings){state.servings=Math.max(1,Math.min(12,state.servings+Number(servings.dataset.servings)));$("#servingsValue").textContent=state.servings;const r=recipes.find(x=>x.id===$("#recipeDetail [data-add-missing]")?.dataset.addMissing);if(r)$("#detailIngredients").innerHTML=renderIngredientAmounts(r,state.servings);return;}
   const plan=event.target.closest("[data-plan-recipe]");
-  if(plan){const id=plan.dataset.planRecipe;const day=prompt("¿Para qué día quieres planificar esta receta?\n"+days.join(", "),"Lunes");if(day&&days.includes(day)){state.plan[day]=[...(state.plan[day]||[]),id];save();renderPlan();$("#recipeDialog").close();toast("Receta añadida al menú del "+day);}else if(day)toast("Escribe uno de los días indicados");return;}
+  if(plan){const id=plan.dataset.planRecipe;const day=$("#planDay").value;state.plan[day]=[...(state.plan[day]||[]),id];save();renderPlan();$("#recipeDialog").close();toast("Receta añadida al menú del "+day);return;}
   const day=event.target.closest("[data-plan-day]");
-  if(day){const chosen=prompt("Escribe el nombre de la receta que quieres buscar. Luego ábrela y pulsa «Añadir al menú».");if(chosen){$("#recetas").scrollIntoView({behavior:"smooth"});$("#resultsSubtitle").textContent="Abre una receta y usa «Añadir al menú» para asignarla a un día.";}return;}
+  if(day){state.pendingDay=day.dataset.planDay;$("#recipeDetail").innerHTML=`<div class="detail-content"><span class="eyebrow">PLAN SEMANAL</span><h2>Añadir al ${state.pendingDay}</h2><p class="muted">Elige una receta para ese día.</p><div class="picker-list">${recipes.map(r=>`<button class="picker-option" data-choose-plan="${r.id}"><span>${r.emoji} ${escapeHTML(r.name)}</span><small>${r.time} min · ${r.category}</small></button>`).join("")}</div></div>` ;$("#recipeDialog").showModal();return;}
+  const choose=event.target.closest("[data-choose-plan]");
+  if(choose&&state.pendingDay){const id=choose.dataset.choosePlan;state.plan[state.pendingDay]=[...(state.plan[state.pendingDay]||[]),id];save();renderPlan();$("#recipeDialog").close();toast("Receta añadida al menú del "+state.pendingDay);state.pendingDay=null;return;}
   const remove=event.target.closest("[data-remove-plan]");
   if(remove){state.plan[remove.dataset.removePlan]=(state.plan[remove.dataset.removePlan]||[]).filter(id=>id!==remove.dataset.id);save();renderPlan();return;}
   const removeShopping=event.target.closest("[data-remove-shopping]");
