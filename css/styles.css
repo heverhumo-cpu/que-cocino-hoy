@@ -84,3 +84,11 @@
 .baby-choking-after{padding:13px 16px;background:#fff8df;border:1px solid #efdfaa;border-radius:13px;color:#665321;font-size:12px;line-height:1.55}
 .baby-choking-note{font-size:11px;line-height:1.6;color:#6d766d;margin:13px 0}
 @media(max-width:640px){.baby-choking-signs,.baby-choking-steps{grid-template-columns:1fr}.baby-emergency-pill{align-self:flex-start}.baby-choking-steps article{padding:13px}}
+
+.baby-region-numbers{margin:14px 0;padding:16px;border:1px solid #d7e3d1;border-radius:16px;background:#f6f9f2}
+.baby-region-numbers>h3{font-size:16px;margin:0 0 12px;color:#294a36}
+.baby-region-card{display:grid;grid-template-columns:1fr auto;gap:4px 12px;align-items:center;padding:12px 14px;border-radius:12px;background:#fff;margin:8px 0;border:1px solid #e3e9df}
+.baby-region-card>b{font-size:13px;color:#314b39}.baby-region-card>strong{font-size:22px;color:#245b87}
+.baby-region-card>span{grid-column:1/-1;font-size:12px;line-height:1.5;color:#68756b}
+.baby-region-numbers>p{font-size:12px;line-height:1.55;color:#667267;margin:10px 0 0}
+.baby-choking-illustration{max-width:100%;height:auto;object-fit:contain}
