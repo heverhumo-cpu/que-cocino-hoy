@@ -1,4 +1,8 @@
-import { recipes, ingredients, categories } from "../data/recipes.js?v=16";
+import { recipes as baseRecipes, ingredients as baseIngredients, categories as baseCategories } from "../data/recipes.js?v=16";
+import { expandedRecipes, expandedIngredients, expandedCategories } from "../data/recipes-expanded.js?v=1";
+const recipes=[...baseRecipes,...expandedRecipes];
+const ingredients=[...baseIngredients,...expandedIngredients.filter(x=>!baseIngredients.some(y=>y.name===x.name))];
+const categories=[...baseCategories,...expandedCategories.filter(x=>!baseCategories.some(y=>y.name===x.name))];
 import { normalizeIngredient, scoreRecipe as scorePantryRecipe, rankRecipes } from "./recipe-matching.js";
 
 const $ = (selector) => document.querySelector(selector);
