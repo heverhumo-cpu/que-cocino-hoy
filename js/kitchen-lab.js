@@ -73,10 +73,16 @@ $("#identifyPhoto").addEventListener("click", async () => {
     });
     const data = await response.json();
     if (!response.ok) throw new Error(data.error || "No se pudo analizar la imagen.");
-    $("#photoIngredients").value = data.answer || "";
-    $("#photoAiStatus").textContent = data.answer
-      ? "Identificación lista. Revisa y corrige los ingredientes antes de guardarlos."
-      : "No se reconocieron alimentos con suficiente seguridad. Prueba otra foto.";
+    const detected = Array.isArray(data.ingredients)
+      ? data.ingredients.map(item => typeof item === "string" ? item : item?.name).filter(Boolean)
+      : [];
+    const answer = detected.length ? detected.join(", ") : String(data.answer || "").trim();
+    $("#photoIngredients").value = answer;
+    $("#photoAiStatus").textContent = answer
+      ? (detected.length
+          ? "La IA encontró " + detected.length + " alimento(s). Revisa los nombres y corrige lo que haga falta antes de guardarlos."
+          : "La IA describió la imagen. Revisa el resultado y escribe los alimentos que quieras guardar.")
+      : "No se pudo obtener una identificación. Prueba con una foto más cercana, enfocada y con buena luz.";
   } catch (error) {
     $("#photoAiStatus").textContent = error.message || "No se pudo conectar con el servicio de IA.";
   } finally {
