@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#f6f7ef">
+  <meta name="description" content="Descubre qué cocinar con los ingredientes que ya tienes en casa.">
+  <title>¿Qué Cocino Hoy?</title>
+  <link rel="manifest" href="./manifest.json">
+  <link rel="icon" href="./assets/icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="./css/styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#inicio" aria-label="¿Qué Cocino Hoy? Inicio"><span class="brand-mark">🍋</span><span>¿Qué Cocino <b>Hoy?</b></span></a>
+    <button class="icon-button" id="installButton" hidden aria-label="Instalar aplicación">＋</button>
+  </header>
+  <main id="app">
+    <section class="hero" id="inicio">
+      <div class="hero-copy">
+        <span class="eyebrow">TU COCINA, SIN COMPLICACIONES</span>
+        <h1>Algo rico empieza<br>con lo que <em>tienes.</em></h1>
+        <p>Dinos qué hay en tu cocina. Nosotros ponemos las ideas.</p>
+        <button class="primary-button" data-go="despensa">Ver qué puedo cocinar <span>→</span></button>
+      </div>
+      <div class="hero-art" aria-hidden="true"><div class="plate">🥑</div><span class="floating tomato">🍅</span><span class="floating leaf">🌿</span><span class="floating pasta">🍝</span></div>
+    </section>
+    <section class="section-block" id="ideas">
+      <div class="section-heading"><div><span class="eyebrow">INSPIRACIÓN DIARIA</span><h2>¿Qué se te antoja?</h2></div><button class="text-button" data-go="recetas">Ver todas <span>→</span></button></div>
+      <div class="category-row" id="categories"></div>
+      <div class="recipe-grid" id="featuredRecipes"></div>
+    </section>
+    <section class="pantry-panel" id="despensa">
+      <div class="section-heading"><div><span class="eyebrow">EMPIEZA POR AQUÍ</span><h2>¿Qué tienes en casa?</h2><p class="muted">Selecciona tus ingredientes y encuentra recetas posibles.</p></div><span class="pantry-emoji">🧺</span></div>
+      <div class="ingredient-tools"><input id="ingredientSearch" type="search" placeholder="Buscar ingrediente: pollo, arroz..." autocomplete="off"><button class="secondary-button" id="clearPantry">Limpiar</button></div>
+      <div class="ingredient-list" id="ingredientList"></div>
+      <div class="pantry-footer"><span id="selectedCount">0 ingredientes seleccionados</span><button class="primary-button" id="findRecipes">Encontrar recetas <span>→</span></button></div>
+    </section>
+    <section class="section-block" id="recetas">
+      <div class="section-heading"><div><span class="eyebrow">HECHAS PARA TI</span><h2 id="resultsTitle">Recetas para hoy</h2><p class="muted" id="resultsSubtitle">Ideas sencillas para disfrutar en casa.</p></div></div>
+      <div class="filter-row"><button class="filter-chip active" data-filter="all">Todas</button><button class="filter-chip" data-filter="quick">En 30 min</button><button class="filter-chip" data-filter="easy">Fáciles</button><button class="filter-chip" data-filter="budget">Económicas</button></div>
+      <div class="recipe-grid" id="recipeResults"></div>
+    </section>
+    <section class="section-block planner-block" id="plan">
+      <div class="section-heading"><div><span class="eyebrow">ORGANIZA TU SEMANA</span><h2>Planifica sin estrés</h2><p class="muted">Guarda ideas para cuando llegue la hora de cocinar.</p></div><span class="planner-emoji">📅</span></div>
+      <div class="planner-card"><div><b>Tu plan empieza aquí</b><p id="planSummary">Todavía no has guardado recetas en tu plan.</p></div><button class="secondary-button" data-go="favoritos">Ver guardadas</button></div>
+    </section>
+    <section class="section-block" id="favoritos"><div class="section-heading"><div><span class="eyebrow">TU LIBRO PERSONAL</span><h2>Recetas guardadas</h2></div></div><div class="recipe-grid" id="favoriteResults"></div></section>
+  </main>
+  <nav class="bottom-nav" aria-label="Navegación principal">
+    <button class="nav-item active" data-go="inicio"><span>⌂</span>Inicio</button>
+    <button class="nav-item" data-go="despensa"><span>🧺</span>Despensa</button>
+    <button class="nav-item" data-go="recetas"><span>♨</span>Recetas</button>
+    <button class="nav-item" data-go="plan"><span>▦</span>Mi plan</button>
+    <button class="nav-item" data-go="favoritos"><span>♡</span>Guardadas</button>
+  </nav>
+  <dialog id="recipeDialog" class="recipe-dialog"><button class="dialog-close" id="closeDialog" aria-label="Cerrar">×</button><div id="recipeDetail"></div></dialog>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script type="module" src="./js/app.js"></script>
+</body>
+</html>
