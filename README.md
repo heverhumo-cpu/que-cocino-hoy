@@ -67,3 +67,15 @@ Las imágenes se incluyen en el App Shell para disponibilidad offline. Las ficha
 
 ## IA recomendada para la siguiente integración
 Cloudflare Workers AI es la opción recomendada para el backend: Moondream 3.1 para reconocer ingredientes en fotos, un modelo de texto ligero para crear recetas personalizadas y FLUX.1 Schnell para generar imágenes. La integración debe ejecutarse desde un Worker con binding AI; nunca desde el JavaScript público de GitHub Pages.
+
+
+## Créditos de fotografías de recetas
+
+Las siguientes imágenes se muestran desde Wikimedia Commons. Se conservan los enlaces a sus páginas de archivo y licencias:
+
+- **Tortilla de patata:** Tamorlan, [Tortilla de patatas en un plato](https://commons.wikimedia.org/wiki/File:Tortilla_de_patatas_en_un_plato.jpg), [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/).
+- **Lentejas guisadas:** Marco Antonio Correa Flores, [Lentejas 04.JPG](https://commons.wikimedia.org/wiki/File:Lentejas_04.JPG), CC BY-SA 4.0.
+- **Huevos revueltos con tomate y espinacas:** ProserpinaCore, [archivo en Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Huevos_revueltos_con_tomate_y_espinacas.png), CC BY-SA 4.0.
+- **Frijoles guisados:** Juan Emilio Prades Bel, [Guiso de frijoles negros](https://commons.wikimedia.org/wiki/File:Guiso_de_frijoles_negros.jpg), CC BY-SA 4.0.
+
+Se mantienen los créditos de los autores y las condiciones de atribución y compartir igual aplicables a las imágenes CC BY-SA.
