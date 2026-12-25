@@ -79,3 +79,12 @@ Las siguientes imágenes se muestran desde Wikimedia Commons. Se conservan los e
 - **Frijoles guisados:** Juan Emilio Prades Bel, [Guiso de frijoles negros](https://commons.wikimedia.org/wiki/File:Guiso_de_frijoles_negros.jpg), CC BY-SA 4.0.
 
 Se mantienen los créditos de los autores y las condiciones de atribución y compartir igual aplicables a las imágenes CC BY-SA.
+
+
+## Ampliación del recetario (diciembre de 2026)
+
+- Catálogo ampliado a más de 100 recetas caseras de distintas cocinas y países, con desayuno, almuerzo, cena, sopas, acompañamientos, panes y postres.
+- Cada receta tiene un identificador de imagen propio. El Worker de Cloudflare Workers AI genera la fotografía con FLUX.1 Schnell usando el nombre concreto del plato y una instrucción para respetar sus ingredientes y presentación.
+- El módulo independiente Pequeños Comensales incorpora 30 ideas para 6–8, 9–11 y 12–24 meses, con preparación a cuchara y BLW cuando corresponde, advertencias de textura, alérgenos y supervisión.
+- Las imágenes infantiles se generan con una indicación visual específica para mostrar purés, machacados o alimentos blandos apropiados al plato descrito.
+- Las fotografías se sirven desde el Worker con caché de larga duración; no se publican claves de IA en el frontend.
