@@ -92,3 +92,15 @@
 .baby-region-card>span{grid-column:1/-1;font-size:12px;line-height:1.5;color:#68756b}
 .baby-region-numbers>p{font-size:12px;line-height:1.55;color:#667267;margin:10px 0 0}
 .baby-choking-illustration{max-width:100%;height:auto;object-fit:contain}
+
+
+/* Preferencias automáticas de país e idioma */
+.locale-settings{background:#fff;border:1px solid #e5e9df;border-radius:22px;padding:22px;margin-bottom:22px}
+.locale-grid{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.locale-grid label{display:grid;gap:7px;color:#42594a;font-weight:700;font-size:14px}
+.locale-grid select{width:100%;min-height:48px;border:1px solid #dfe5da;border-radius:12px;padding:10px 12px;background:#fbfcf8;color:#27382e;font:inherit}
+.locale-emergency{margin:14px 0;padding:13px 16px;border-radius:14px;background:#fff2eb;border:1px solid #f0cbb8;display:flex;align-items:center;justify-content:space-between;gap:12px;color:#71402d}
+.locale-emergency strong{font-size:23px;color:#a52e24}
+.locale-hint,.locale-status{font-size:12px;line-height:1.55;color:#778078}
+.locale-settings .primary-button{margin-top:5px}
+@media(max-width:520px){.locale-grid{grid-template-columns:1fr}.locale-settings{padding:17px}}
