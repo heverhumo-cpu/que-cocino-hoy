@@ -7,7 +7,7 @@ const dishes = [
 ["pollo-chilindron","Pollo al chilindrón","España","Españolas","Almuerzo",45,"Pollo,Pimiento,Tomate,Cebolla,Ajo","stew"],
 ["merluza-verde","Merluza en salsa verde","España","Pescados","Cena",25,"Pescado blanco,Ajo,Perejil,Caldo,Harina","stew"],
 ["salmorejo","Salmorejo cordobés","España","Españolas","Almuerzo",15,"Tomate,Pan,Ajo,Huevos","cold"],
-["empanada-gallega","Empanada gallega de atún","España","Españolas","Cena",60,"Harina,Tomate,Cebolla,Pimiento,Huevos","bake"],
+["empanada-gallega","Empanada gallega de pollo","España","Españolas","Cena",60,"Harina,Pollo,Tomate,Cebolla,Pimiento,Huevos","bake"],
 ["arroz-leche","Arroz con leche","España","Postres","Postre",45,"Arroz,Leche,Canela","dessert"],
 ["lasana-carne","Lasaña casera de carne","Italia","Italianas","Almuerzo · Cena",75,"Pasta,Carne molida,Tomate,Cebolla,Queso,Leche,Harina","bake"],
 ["risotto-champinones","Risotto de champiñones","Italia","Italianas","Almuerzo",35,"Arroz,Champiñones,Cebolla,Ajo,Queso,Caldo","rice"],
@@ -25,7 +25,7 @@ const dishes = [
 ["zurek","Żurek polaco casero","Polonia","Polacas","Almuerzo",70,"Caldo,Cerdo,Huevos,Ajo,Cebolla","soup"],
 ["placki-ziemniaczane","Placki ziemniaczane (tortitas polacas de patata)","Polonia","Polacas","Cena",30,"Patata,Huevos,Harina,Cebolla,Yogur","fry"],
 ["golabki","Gołąbki (rollitos polacos de repollo)","Polonia","Polacas","Almuerzo",80,"Repollo,Carne molida,Arroz,Tomate,Cebolla","stew"],
-["goulash","Goulash húngaro","Hungría","Europeas","Almuerzo",100,"Carne molida,Patata,Pimiento,Cebolla,Ajo,Tomate","stew"],
+["goulash","Goulash húngaro","Hungría","Europeas","Almuerzo",100,"Carne de res,Patata,Pimiento,Cebolla,Ajo,Tomate","stew"],
 ["schnitzel","Schnitzel de pollo","Austria","Europeas","Almuerzo",30,"Pollo,Huevos,Harina,Pan,Limón","fry"],
 ["ratatouille","Ratatouille provenzal","Francia","Europeas","Cena",45,"Calabacín,Tomate,Pimiento,Cebolla,Ajo","bake"],
 ["quiche-verduras","Quiche casera de verduras","Francia","Europeas","Cena",55,"Harina,Huevos,Leche,Queso,Espinaca,Cebolla","bake"],
@@ -61,13 +61,13 @@ const dishes = [
 ["patacones","Patacones colombianos","Colombia","Colombianas","Acompañamiento",25,"Plátano,Ajo,Aceite de oliva","fry"],
 ["arepa-rellena","Arepa colombiana rellena de queso","Colombia","Colombianas","Desayuno",20,"Harina de maíz,Queso,Leche","grill"],
 ["aji-gallina","Ají de gallina peruano","Perú","Peruanas","Almuerzo",45,"Pollo,Leche,Pan,Ajo,Cebolla,Arroz","stew"],
-["lomo-saltado","Lomo saltado peruano","Perú","Peruanas","Almuerzo",25,"Carne molida,Patata,Tomate,Cebolla,Arroz","stir"],
+["lomo-saltado","Lomo saltado peruano","Perú","Peruanas","Almuerzo",25,"Carne de res,Patata,Tomate,Cebolla,Arroz","stir"],
 ["ceviche","Ceviche peruano de pescado","Perú","Peruanas","Almuerzo",25,"Pescado blanco,Limón,Cebolla,Perejil","cold"],
 ["arroz-chaufa","Arroz chaufa peruano","Perú","Peruanas","Almuerzo",25,"Arroz,Huevos,Pollo,Cebolla,Zanahoria","stir"],
-["pabellon","Pabellón criollo venezolano","Venezuela","Latinoamericanas","Almuerzo",90,"Frijoles,Arroz,Carne molida,Plátano,Cebolla","plate"],
+["pabellon","Pabellón criollo venezolano","Venezuela","Latinoamericanas","Almuerzo",90,"Frijoles,Arroz,Carne de res,Plátano,Cebolla","plate"],
 ["hallacas","Hallacas venezolanas sencillas","Venezuela","Latinoamericanas","Almuerzo",120,"Harina de maíz,Pollo,Cerdo,Tomate,Cebolla","steam"],
 ["feijoada","Feijoada brasileña","Brasil","Latinoamericanas","Almuerzo",150,"Frijoles,Cerdo,Chorizo,Cebolla,Ajo,Arroz","stew"],
-["pao-queijo","Pão de queijo brasileño","Brasil","Latinoamericanas","Desayuno",35,"Harina de maíz,Queso,Huevos,Leche","bake"],
+["pao-queijo","Pão de queijo brasileño","Brasil","Latinoamericanas","Desayuno",35,"Almidón de tapioca,Queso,Huevos,Leche","bake"],
 ["asado-empanadas","Empanadas argentinas de carne","Argentina","Latinoamericanas","Almuerzo · Cena",55,"Harina,Carne molida,Cebolla,Huevos","bake"],
 ["locro","Locro argentino de calabaza","Argentina","Latinoamericanas","Almuerzo",100,"Calabaza,Maíz,Frijoles,Cebolla,Patata","stew"],
 ["milanesa","Milanesa casera de pollo","Argentina","Latinoamericanas","Almuerzo",30,"Pollo,Huevos,Pan,Harina,Limón","fry"],
@@ -79,16 +79,16 @@ const dishes = [
 ["mac-cheese","Macarrones con queso","Estados Unidos","Italianas","Cena",25,"Pasta,Leche,Queso,Mantequilla,Harina","pasta"],
 ["chili","Chili con carne","Estados Unidos","Latinoamericanas","Almuerzo",50,"Carne molida,Frijoles,Tomate,Cebolla,Ajo","stew"],
 ["banana-bread","Pan de banano casero","Estados Unidos","Postres","Merienda",60,"Plátano,Harina,Huevos,Leche,Mantequilla","bake"],
-["salmon-horno","Salmón al horno con verduras","Noruega","Pescados","Cena",30,"Pescado blanco,Patata,Zanahoria,Limón","bake"],
+["salmon-horno","Salmón al horno con verduras","Noruega","Pescados","Cena",30,"Salmón,Patata,Zanahoria,Limón","bake"],
 ["sopa-calabaza","Crema de calabaza","Global","Sopas","Cena",30,"Calabaza,Cebolla,Ajo,Leche","soup"],
 ["ensalada-quinoa","Ensalada de quinoa y verduras","Global","Vegetarianas","Almuerzo · Cena",25,"Arroz,Tomate,Pepino,Aguacate,Limón","cold"],
-["brownies","Brownies caseros de chocolate","Estados Unidos","Postres","Postre",40,"Harina,Huevos,Leche,Mantequilla","bake"],
+["brownies","Brownies caseros de chocolate","Estados Unidos","Postres","Postre",40,"Harina,Huevos,Leche,Mantequilla,Chocolate","bake"],
 ["flan-huevo","Flan casero de huevo","España","Postres","Postre",55,"Huevos,Leche,Azúcar","dessert"]
 ];
 const categories=[...new Set(dishes.map(d=>d[3]))];
-const emoji={"Arroz":"🍚","Pollo":"🍗","Tomate":"🍅","Cebolla":"🧅","Ajo":"🧄","Patata":"🥔","Zanahoria":"🥕","Pimiento":"🫑","Queso":"🧀","Leche":"🥛","Lentejas":"🫘","Frijoles":"🫘","Maíz":"🌽","Harina":"🌾","Pan":"🍞","Carne molida":"🥩","Cerdo":"🥓","Espinaca":"🥬","Champiñones":"🍄","Limón":"🍋","Aguacate":"🥑","Plátano":"🍌","Yogur":"🥣","Pepino":"🥒","Repollo":"🥬","Mantequilla":"🧈","Perejil":"🌿","Alubias":"🫘","Pescado blanco":"🐟","Calabacín":"🥒","Garbanzos":"🫘","Chorizo":"🌭","Caldo":"🍲","Harina de maíz":"🌽","Berenjena":"🍆","Guisantes":"🟢","Cuscús":"🌾","Tofu":"🧊","Lechuga":"🥬","Yuca":"🍠","Calabaza":"🎃","Azúcar":"🍬","Aceite de oliva":"🫒"};
+const emoji={"Carne de res":"🥩","Salmón":"🐟","Almidón de tapioca":"🌾","Chocolate":"🍫","Arroz":"🍚","Pollo":"🍗","Tomate":"🍅","Cebolla":"🧅","Ajo":"🧄","Patata":"🥔","Zanahoria":"🥕","Pimiento":"🫑","Queso":"🧀","Leche":"🥛","Lentejas":"🫘","Frijoles":"🫘","Maíz":"🌽","Harina":"🌾","Pan":"🍞","Carne molida":"🥩","Cerdo":"🥓","Espinaca":"🥬","Champiñones":"🍄","Limón":"🍋","Aguacate":"🥑","Plátano":"🍌","Yogur":"🥣","Pepino":"🥒","Repollo":"🥬","Mantequilla":"🧈","Perejil":"🌿","Alubias":"🫘","Pescado blanco":"🐟","Calabacín":"🥒","Garbanzos":"🫘","Chorizo":"🌭","Caldo":"🍲","Harina de maíz":"🌽","Berenjena":"🍆","Guisantes":"🟢","Cuscús":"🌾","Tofu":"🧊","Lechuga":"🥬","Yuca":"🍠","Calabaza":"🎃","Azúcar":"🍬","Aceite de oliva":"🫒"};
 const allNames=[...new Set(dishes.flatMap(d=>d[6].split(",")))];
-const amount=(name,i)=>({Arroz:["1 taza","300 g","½ taza","2 tazas"][i%4],Pollo:["400 g","300 g","2 pechugas"][i%3],Tomate:["2 medianos","1 taza picado"][i%2],Cebolla:["1 mediana","½ unidad"][i%2],Ajo:["2 dientes","1 diente"][i%2],Patata:["3 medianas","2 unidades"][i%2],Queso:["100 g","½ taza"][i%2],Huevos:["2 unidades","3 unidades"][i%2],Harina:["200 g","1 taza"][i%2],Leche:["200 ml","½ taza"][i%2],Limón:["1 unidad","½ unidad"][i%2]}[name]||"1 porción / al gusto");
+const amount=(name,i)=>({"Carne de res":["350 g","400 g"][i%2],"Salmón":"2 lomos","Almidón de tapioca":"200 g","Chocolate":"100 g",Arroz:["1 taza","300 g","½ taza","2 tazas"][i%4],Pollo:["400 g","300 g","2 pechugas"][i%3],Tomate:["2 medianos","1 taza picado"][i%2],Cebolla:["1 mediana","½ unidad"][i%2],Ajo:["2 dientes","1 diente"][i%2],Patata:["3 medianas","2 unidades"][i%2],Queso:["100 g","½ taza"][i%2],Huevos:["2 unidades","3 unidades"][i%2],Harina:["200 g","1 taza"][i%2],Leche:["200 ml","½ taza"][i%2],Limón:["1 unidad","½ unidad"][i%2]}[name]||"1 porción / al gusto");
 const steps={
 rice:["Lava y prepara los ingredientes; corta las verduras y la proteína en piezas uniformes.","Sofríe la cebolla y el ajo con un poco de aceite; incorpora las verduras y la proteína.","Añade el arroz y el líquido caliente en la proporción adecuada; mezcla una sola vez.","Cocina tapado a fuego bajo hasta que el arroz esté tierno y la proteína completamente cocida; reposa antes de servir."],
 stew:["Corta los ingredientes en trozos regulares y prepara un sofrito con cebolla y ajo.","Dora la proteína o las verduras principales en una olla; añade tomate y condimentos.","Incorpora el resto de ingredientes y agua o caldo suficiente para cubrir parcialmente.","Tapa y cocina a fuego suave hasta que todo esté tierno y bien cocido; ajusta la sazón."],
