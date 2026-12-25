@@ -1,27 +1,47 @@
 # ¿Qué Cocino Hoy?
 
-Aplicación web progresiva para descubrir recetas con los ingredientes disponibles en casa, guardar favoritas y planificar comidas.
+Aplicación web progresiva para descubrir qué cocinar con los ingredientes disponibles en casa. Está pensada primero para móviles y se puede probar desde el navegador antes de empaquetarla para Android con Capacitor.
 
-## Desarrollo
-Es una aplicación estática basada en HTML, CSS y JavaScript ES Modules. No necesita instalar dependencias para ejecutarse.
+## Funciones actuales
+- Catálogo inicial de 16 recetas con ingredientes, cantidades y pasos.
+- Despensa con selección de ingredientes y alta de ingredientes personalizados.
+- Búsqueda de recetas por nombre, descripción, categoría o ingrediente.
+- Coincidencia de recetas según lo que ya hay en la despensa.
+- Filtros de tiempo, dificultad y presupuesto.
+- Botón «Sorpréndeme».
+- Fichas con cantidades ajustables por porciones.
+- Lista de compras manual y generación de faltantes desde una receta.
+- Planificador semanal de lunes a domingo.
+- Favoritos.
+- Datos guardados localmente en el dispositivo.
+- Diseño responsive, manifiesto PWA y caché básica offline.
 
-1. Clona el repositorio.
-2. Abre la carpeta con un servidor local (por ejemplo, Live Server en VS Code).
-3. Abre la dirección local que te proporciona el servidor.
+## Probar en local
+La aplicación utiliza JavaScript ES Modules. No abras `index.html` como archivo local: utiliza un servidor HTTP.
 
-No abras el HTML directamente como archivo: los módulos JavaScript y el service worker necesitan HTTP/HTTPS.
+Con Node.js instalado:
+```bash
+npx serve .
+``
+Abre la URL local que muestre el servidor.
 
-## Publicación
-Se puede publicar desde GitHub Pages usando la rama `main` y la carpeta raíz. La aplicación está preparada para ejecutarse en una ruta de proyecto de GitHub Pages.
+## Publicación web
+El workflow `.github/workflows/pages.yml` despliega la carpeta raíz a GitHub Pages al recibir cambios en `main`. En el repositorio, entra en **Settings → Pages** y selecciona **GitHub Actions** como Build and deployment source para habilitar la primera publicación.
 
-## PWA y Android
-Incluye manifiesto y service worker para instalación y caché básica. La integración con Capacitor se añadirá en una fase posterior, una vez validada la experiencia web.
+## Validación
+```bash
+npm run check
+npm test
+``
+Los workflows de GitHub Actions ejecutan estas comprobaciones en cada push.
 
-## Estado de la primera versión
-- Catálogo inicial de recetas.
-- Selección de ingredientes disponibles en la despensa.
-- Ordenación de recetas según coincidencia de ingredientes.
-- Categorías y filtros.
-- Favoritos persistentes en el dispositivo.
-- Fichas con ingredientes y preparación paso a paso.
-- Diseño responsive y base PWA.
+## Próximas etapas
+1. Probar y corregir la experiencia en móvil.
+2. Ampliar el recetario con contenido revisado y fotografías consistentes.
+3. Añadir preferencias alimentarias, alergias y control de caducidad.
+4. Incorporar planificación con lista de compra consolidada.
+5. Evaluar sincronización en la nube y funciones de IA sin hacer que la app dependa de servicios de pago.
+6. Empaquetar la versión estable para Android con Capacitor.
+
+## Privacidad
+En esta primera versión, despensa, favoritos, plan y lista de compras se guardan en el almacenamiento local del navegador. No se envían a un servidor.
