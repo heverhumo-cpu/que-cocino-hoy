@@ -1,4 +1,4 @@
-const CACHE_NAME = "que-cocino-hoy-v17";
+const CACHE_NAME = "que-cocino-hoy-v18";
 const APP_SHELL = ["./","./index.html","./css/styles.css","./js/app.js","./js/kitchen-lab.js","./js/baby-food.js","./data/recipes.js","./manifest.json","./assets/icon.svg","./assets/food-ingredients-recipes.webp","./assets/food-world-recipes.webp"];
 
 self.addEventListener("install", event => {
