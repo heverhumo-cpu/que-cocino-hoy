@@ -80,8 +80,12 @@ function visibleRecipes() {
   if(state.filter==="quick") list=list.filter(r=>r.time<=30);
   if(state.filter==="easy") list=list.filter(r=>r.difficulty==="Fácil");
   if(state.filter==="budget") list=list.filter(r=>r.budget);
-  if(state.filter==="match") list=list.filter(r=>state.pantry.size>0).sort((a,b)=>scoreRecipe(b).ratio-scoreRecipe(a).ratio);
-  else if(state.pantry.size) list.sort((a,b)=>scoreRecipe(b).ratio-scoreRecipe(a).ratio);
+  const byPantryMatch=(a,b)=>{
+    const left=scoreRecipe(a),right=scoreRecipe(b);
+    return right.ratio-left.ratio || right.matched-left.matched || a.time-b.time;
+  };
+  if(state.filter==="match") list=list.filter(r=>scoreRecipe(r).matched>0).sort(byPantryMatch);
+  else if(state.pantry.size) list.sort(byPantryMatch);
   return list;
 }
 function renderRecipes() {
