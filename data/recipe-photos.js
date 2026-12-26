@@ -4,7 +4,6 @@ const pexels = (id, slug, credit, source) => ({
 });
 export const recipePhotos = {
  "arroz-pollo": pexels("21821575","free-photo-of-chicken-with-rice-served-on-plate","Andres Alaniz","https://www.pexels.com/photo/chicken-with-rice-served-on-plate-21821575/"),
- "pasta-tomate": pexels("18315986","free-photo-of-pasta-with-tomato-sauce-on-a-plate","Oss Leos","https://www.pexels.com/photo/pasta-with-tomato-sauce-on-a-plate-18315986/"),
  "tortilla-patata": pexels("20416752","free-photo-of-spanish-omelette-on-a-plate","Agustina Tolosa","https://www.pexels.com/photo/spanish-omelette-on-a-plate-20416752/"),
  "lentejas": pexels("29850843","free-photo-of-warm-and-hearty-lentil-soup-in-terra-cotta-bowl","Snappr","https://www.pexels.com/photo/warm-and-hearty-lentil-soup-in-terra-cotta-bowl-29850843/"),
  "pancakes-avena": {url:"https://images.pexels.com/photos/9428259/pexels-photo-9428259.jpeg?auto=compress&dpr=1&h=750&w=1260",credit:"Micheile Henderson",source:"https://www.pexels.com/photo/pancakes-with-bananas-on-top-9428259/",license:"Pexels License — uso gratuito."},
