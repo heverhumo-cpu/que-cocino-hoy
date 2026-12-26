@@ -73,3 +73,12 @@ Las fotografías se sirven desde los CDN de sus respectivas plataformas. La disp
 | Feijoada brasileña | José Roberto Oliveira | https://www.pexels.com/photo/traditional-brazilian-feijoada-with-sides-34195320/ | Pexels License | 4582 × 3055 |
 | Pozole mexicano | Gonzalo Guzmán García | https://www.pexels.com/photo/soup-in-a-ceramic-bowl-14179982/ | Pexels License | 2500 × 1667 |
 | Chilaquiles mexicanos | Alexis Alv | https://www.pexels.com/photo/traditional-mexican-breakfast-with-chilaquiles-30238058/ | Pexels License | 4000 × 6000 |
+
+## Cuarta tanda: cocina de Colombia, India, Marruecos y Japón
+
+| Receta | Fotógrafo | Fuente | Licencia | Resolución publicada |
+|---|---|---|---|---|
+| Ajiaco colombiano | Christian Bolaños | https://www.pexels.com/photo/traditional-colombian-meal-with-ajiaco-soup-37039787/ | Pexels License | 4500 × 3000 |
+| Dal tadka | Muhammad Khawar Nazir | https://www.pexels.com/photo/authentic-indian-dal-tadka-in-traditional-bowl-38108860/ | Pexels License | 4000 × 2252 |
+| Cuscús marroquí | BOCHRA bouneb | https://www.pexels.com/photo/traditional-moroccan-couscous-with-lamb-and-vegetables-36916123/ | Pexels License | 4928 × 3264 |
+| Pollo teriyaki | Zak H | https://www.pexels.com/photo/delicious-teriyaki-chicken-with-rice-and-vegetables-39083061/ | Pexels License | 3000 × 4000 |
