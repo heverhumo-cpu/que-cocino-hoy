@@ -14,10 +14,10 @@ const dishes = [
 ["carbonara","Pasta a la carbonara","Italia","Italianas","Cena",25,"Pasta,Huevos,Queso,Cerdo","pasta"],
 ["pizza-margarita","Pizza margarita casera","Italia","Italianas","Cena",55,"Harina,Tomate,Queso","bake"],
 ["gnocchi-patata","Ñoquis de patata con salsa de tomate","Italia","Italianas","Almuerzo",50,"Patata,Harina,Huevos,Tomate,Queso","pasta"],
-["minestrone","Sopa minestrone","Italia","Sopas","Cena",40,"Alubias,Tomate,Zanahoria,Calabacín,Cebolla,Pasta,Caldo","soup"],
+["minestrone","Sopa minestrone","Italia","Sopas","Cena",40,"Alubias,Tomate,Zanahoria,Calabacín,Cebolla,Ajo,Pasta,Caldo,Queso","soup"],
 ["pollo-parmesana","Pollo a la parmesana","Italia","Italianas","Almuerzo",45,"Pechuga de pollo,Harina,Huevo,Pan rallado,Tomate triturado,Queso,Aceite de oliva","bake"],
 ["bruschetta","Bruschetta de tomate","Italia","Italianas","Desayuno · Cena",12,"Pan,Tomate,Ajo,Aceite de oliva","cold"],
-["moussaka","Musaka griega","Grecia","Griegas","Almuerzo",90,"Carne molida,Berenjena,Tomate,Cebolla,Leche,Harina","bake"],
+["moussaka","Musaka griega","Grecia","Griegas","Almuerzo",90,"Carne molida,Berenjena,Tomate,Cebolla,Ajo,Leche,Harina","bake"],
 ["souvlaki-pollo","Souvlaki de pollo","Grecia","Griegas","Almuerzo",30,"Pollo,Limón,Ajo,Yogur,Pepino","grill"],
 ["tzatziki","Tzatziki griego","Grecia","Griegas","Acompañamiento",10,"Yogur,Pepino,Ajo,Limón","cold"],
 ["pierogi-carne","Pierogi polacos de carne","Polonia","Polacas","Almuerzo · Cena",75,"Harina,Carne molida,Cebolla,Huevos","dumpling"],
@@ -31,14 +31,14 @@ const dishes = [
 ["quiche-verduras","Quiche casera de verduras","Francia","Europeas","Cena",55,"Harina,Huevos,Leche,Queso,Espinaca,Cebolla","bake"],
 ["crepes","Crepes caseros","Francia","Desayunos","Desayuno",25,"Harina,Leche,Huevos,Mantequilla","pancake"],
 ["fish-pie","Pastel británico de pescado","Reino Unido","Europeas","Cena",55,"Pescado blanco,Patata,Leche,Mantequilla,Guisantes","bake"],
-["manti","Manti turcos con yogur","Turquía","Árabes","Almuerzo",70,"Harina,Carne molida,Yogur,Ajo","dumpling"],
+["manti","Manti turcos con yogur","Turquía","Árabes","Almuerzo",70,"Harina,Carne molida,Cebolla,Huevos,Yogur,Ajo","dumpling"],
 ["falafel","Falafel casero de garbanzos","Líbano","Árabes","Almuerzo · Cena",35,"Garbanzos,Cebolla,Ajo,Perejil,Harina","fry"],
 ["hummus","Hummus tradicional","Líbano","Árabes","Acompañamiento",10,"Garbanzos,Limón,Ajo,Aceite de oliva","cold"],
 ["shakshuka-verde","Shakshuka verde de espinacas","Túnez","Árabes","Desayuno",25,"Huevos,Espinaca,Cebolla,Ajo,Queso","stew"],
 ["couscous","Cuscús marroquí con verduras","Marruecos","Árabes","Almuerzo",40,"Cuscús,Zanahoria,Calabacín,Garbanzo,Cebolla,Caldo","steam"],
 ["tajine-pollo","Tajín marroquí de pollo y limón","Marruecos","Árabes","Almuerzo",65,"Pollo,Limón,Cebolla,Ajo,Zanahoria","stew"],
 ["biryani","Biryani de pollo","India","Asiáticas","Almuerzo",60,"Arroz,Pollo,Yogur,Cebolla,Ajo","rice"],
-["butter-chicken","Pollo mantequilla indio","India","Asiáticas","Almuerzo",45,"Pollo,Tomate,Yogur,Mantequilla,Ajo","stew"],
+["butter-chicken","Pollo mantequilla indio","India","Asiáticas","Almuerzo",45,"Pollo,Tomate,Yogur,Mantequilla,Ajo,Cebolla,Arroz","stew"],
 ["dal-tadka","Dal tadka de lentejas","India","Asiáticas","Almuerzo · Cena",35,"Lentejas,Tomate,Cebolla,Ajo","stew"],
 ["naan","Pan naan casero","India","Asiáticas","Acompañamiento",40,"Harina,Yogur,Leche","bake"],
 ["pad-thai","Pad thai casero de pollo","Tailandia","Asiáticas","Almuerzo",30,"Pasta,Pollo,Huevos,Zanahoria,Cebolla","stir"],
@@ -51,21 +51,21 @@ const dishes = [
 ["pho","Pho vietnamita de pollo","Vietnam","Asiáticas","Almuerzo",90,"Pollo,Arroz,Cebolla,Ajo,Caldo","soup"],
 ["spring-rolls","Rollitos vietnamitas frescos","Vietnam","Asiáticas","Cena",25,"Pollo,Zanahoria,Pepino,Lechuga,Arroz","cold"],
 ["tacos-pollo","Tacos mexicanos de pollo","México","Mexicanas","Almuerzo · Cena",25,"Pollo,Tomate,Cebolla,Limón,Maíz","taco"],
-["enchiladas","Enchiladas rojas de pollo","México","Mexicanas","Almuerzo",45,"Pollo,Tomate,Cebolla,Queso,Maíz","bake"],
+["enchiladas","Enchiladas rojas de pollo","México","Mexicanas","Almuerzo",45,"Pollo,Tomate,Cebolla,Ajo,Queso,Maíz","bake"],
 ["chilaquiles","Chilaquiles rojos con huevo","México","Mexicanas","Desayuno",25,"Maíz,Huevos,Tomate,Cebolla,Queso","stew"],
 ["pozole","Pozole rojo casero","México","Mexicanas","Almuerzo",120,"Cerdo,Maíz,Tomate,Ajo,Cebolla","soup"],
 ["pico-gallo","Pico de gallo","México","Mexicanas","Acompañamiento",10,"Tomate,Cebolla,Limón,Perejil","cold"],
-["bandeja-paisa","Bandeja paisa casera","Colombia","Colombianas","Almuerzo",100,"Frijoles,Arroz,Carne molida,Huevos,Plátano,Tomate","plate"],
-["ajiaco","Ajiaco colombiano","Colombia","Colombianas","Almuerzo",90,"Pollo,Patata,Maíz,Cebolla,Ajo","soup"],
-["sancocho","Sancocho de pollo","Colombia","Colombianas","Almuerzo",75,"Pollo,Patata,Yuca,Plátano,Maíz,Cebolla","soup"],
+["bandeja-paisa","Bandeja paisa casera","Colombia","Colombianas","Almuerzo",100,"Frijoles,Arroz,Carne molida,Huevos,Plátano,Tomate,Cebolla,Ajo,Aguacate","plate"],
+["ajiaco","Ajiaco colombiano","Colombia","Colombianas","Almuerzo",90,"Pechuga de pollo,Papa sabanera,Papa criolla,Papa pastusa,Mazorca de maíz,Cebolla larga,Ajo,Guascas,Crema de leche,Alcaparras,Aguacate,Sal","soup"],
+["sancocho","Sancocho de pollo","Colombia","Colombianas","Almuerzo",110,"Muslos de pollo,Yuca,Plátano verde,Mazorca de maíz,Patata,Cebolla larga,Ajo,Cilantro,Caldo,Sal","soup"],
 ["patacones","Patacones colombianos","Colombia","Colombianas","Acompañamiento",25,"Plátano,Ajo,Aceite de oliva","fry"],
 ["arepa-rellena","Arepa colombiana rellena de queso","Colombia","Colombianas","Desayuno",20,"Harina de maíz,Queso,Leche","grill"],
-["aji-gallina","Ají de gallina peruano","Perú","Peruanas","Almuerzo",45,"Pollo,Leche,Pan,Ajo,Cebolla,Arroz","stew"],
+["aji-gallina","Ají de gallina peruano","Perú","Peruanas","Almuerzo",45,"Pollo,Leche,Pan,Ajo,Cebolla,Arroz,Patata","stew"],
 ["lomo-saltado","Lomo saltado peruano","Perú","Peruanas","Almuerzo",25,"Carne de res,Patata,Tomate,Cebolla,Arroz","stir"],
 ["ceviche","Ceviche peruano de pescado","Perú","Peruanas","Almuerzo",25,"Pescado blanco,Limón,Cebolla,Perejil","cold"],
 ["arroz-chaufa","Arroz chaufa peruano","Perú","Peruanas","Almuerzo",25,"Arroz,Huevos,Pollo,Cebolla,Zanahoria","stir"],
 ["pabellon","Pabellón criollo venezolano","Venezuela","Latinoamericanas","Almuerzo",90,"Frijoles,Arroz,Carne de res,Plátano,Cebolla","plate"],
-["hallacas","Hallacas venezolanas sencillas","Venezuela","Latinoamericanas","Almuerzo",120,"Harina de maíz,Pollo,Cerdo,Tomate,Cebolla","steam"],
+["hallacas","Hallacas venezolanas sencillas","Venezuela","Latinoamericanas","Almuerzo",120,"Harina de maíz,Pollo,Cerdo,Tomate,Cebolla,Ajo","steam"],
 ["feijoada","Feijoada brasileña","Brasil","Latinoamericanas","Almuerzo",150,"Frijoles,Cerdo,Chorizo,Cebolla,Ajo,Arroz","stew"],
 ["pao-queijo","Pão de queijo brasileño","Brasil","Latinoamericanas","Desayuno",35,"Almidón de tapioca,Queso,Huevos,Leche","bake"],
 ["asado-empanadas","Empanadas argentinas de carne","Argentina","Latinoamericanas","Almuerzo · Cena",55,"Harina,Carne molida,Cebolla,Huevos","bake"],
@@ -483,6 +483,54 @@ Object.assign(recipeSpecificSteps,{
 "Prueba y ajusta la sal y la pimienta. Deja reposar 5 minutos antes de servir. La ratatouille debe quedar jugosa y con las verduras reconocibles, no convertida en puré."
 ]
 });
+Object.assign(recipeSpecificSteps,{
+"kotlet-mielony":[
+"Pon el pan en remojo con un poco de agua durante 2 minutos y escúrrelo bien. Pica la cebolla muy fina; si prefieres un sabor suave, sofríela 3 minutos y deja que se enfríe.",
+"Mezcla la carne molida con el huevo, el pan escurrido, la cebolla, sal y pimienta. Integra sin amasar en exceso para que los filetes no queden duros.",
+"Divide en porciones y forma óvalos ligeramente aplanados. Pásalos por una capa fina de harina si deseas una superficie uniforme; sacude el exceso.",
+"Calienta una fina capa de aceite en una sartén a fuego medio. Dora los filetes 3–4 minutos por lado. Baja el fuego, tapa y cocina otros 4–6 minutos, según el grosor.",
+"Comprueba que el centro alcance 71 °C. Retira y deja reposar 2 minutos. Deben quedar dorados por fuera y completamente cocidos por dentro."
+],
+"manti":[
+"Mezcla la harina con el huevo, agua tibia y una pizca de sal. Amasa 8 minutos, tapa y deja reposar 20 minutos. Mezcla la carne molida con la cebolla muy picada, sal y pimienta.",
+"Estira la masa muy fina y corta cuadrados pequeños. Coloca una pequeña porción de carne en el centro de cada uno; junta las esquinas y pellizca los bordes para sellar bien.",
+"Coloca los manti en una vaporera aceitada, sin amontonarlos, y cocina al vapor 20–25 minutos, hasta que la carne alcance 71 °C en el centro. También pueden hervirse suavemente en agua, por tandas.",
+"Mezcla el yogur con el ajo machacado y una pizca de sal. Sirve los manti calientes cubiertos con el yogur; evita que el yogur hierva para que no se corte."
+],
+"pad-thai":[
+"Hidrata los tallarines de arroz según el paquete hasta que estén flexibles pero firmes; escúrrelos. Corta el pollo y las verduras en tiras y deja preparada la salsa antes de encender el wok.",
+"Saltea el pollo en un wok muy caliente con aceite, en tandas, hasta que esté completamente cocido. Retíralo si el wok es pequeño para evitar que hierva en su jugo.",
+"Añade un poco de aceite y cocina el huevo removiendo hasta cuajarlo. Incorpora la zanahoria y la cebolla y saltea brevemente para conservar su textura.",
+"Añade los tallarines y la salsa preparada. Voltea y mezcla para impregnarlos sin romperlos; devuelve el pollo y calienta todo junto.",
+"Sirve enseguida. Los fideos deben quedar flexibles y ligeramente húmedos, no apelmazados."
+],
+"pasta-verduras":[
+"Pon agua abundante a hervir, añade sal y cuece la pasta según el paquete hasta que quede al dente. Reserva media taza del agua antes de escurrir.",
+"Mientras tanto, corta el calabacín y el pimiento en dados pequeños y pica la cebolla. Calienta aceite en una sartén amplia a fuego medio.",
+"Sofríe la cebolla 3 minutos. Añade el pimiento y cocina 4 minutos; incorpora el calabacín y saltea 4–5 minutos más, hasta que esté tierno pero conserve la forma.",
+"Añade el tomate picado o triturado y cocina 5 minutos para formar una salsa ligera. Sazona con sal y pimienta.",
+"Incorpora la pasta y un poco del agua reservada. Mezcla 1 minuto hasta que la salsa se adhiera y sirve caliente."
+],
+"ajiaco":[
+"Coloca las pechugas en una olla grande con 2 litros de agua, la cebolla larga, el ajo y sal. Lleva a ebullición, retira la espuma y cocina a fuego medio-bajo 25 minutos, hasta que el pollo esté completamente cocido.",
+"Saca el pollo, deja que se temple y desmenúzalo. Mantén el caldo en la olla y añade la papa sabanera y la papa pastusa en rodajas, la papa criolla entera y la mazorca cortada en trozos. Cocina a hervor suave 25–30 minutos, hasta que las papas estén tiernas y la criolla empiece a espesar el caldo.",
+"Agrega las guascas y cocina 5–8 minutos más. Devuelve el pollo desmenuzado a la olla y calienta 2 minutos. Si el caldo se reduce demasiado, añade agua caliente poco a poco.",
+"Sirve caliente. Ofrece la crema de leche, las alcaparras y el aguacate por separado para que cada persona los añada a su gusto."
+],
+"sancocho":[
+"Pon los muslos de pollo en una olla grande con el caldo, la cebolla larga, el ajo y la mitad del cilantro. Lleva a ebullición, retira la espuma y cocina a fuego medio 15 minutos.",
+"Añade la mazorca en trozos y el plátano verde en rodajas gruesas. Cocina 10 minutos; incorpora después la yuca y las patatas en trozos grandes.",
+"Continúa la cocción a hervor suave durante 20–25 minutos, hasta que las verduras estén tiernas y el pollo completamente cocido. Añade agua caliente si hace falta mantener las piezas parcialmente cubiertas.",
+"Prueba y ajusta la sal. Añade el cilantro restante picado, apaga el fuego y deja reposar 5 minutos. Sirve cada porción con pollo, mazorca, yuca, plátano y patata."
+],
+"bandeja-paisa":[
+"Prepara cada componente por separado: frijoles, arroz, carne molida, plátano maduro, huevo y aguacate. La bandeja se monta al final, no se cocina todo junto.",
+"Para los frijoles, sofríe cebolla, ajo y tomate; incorpora los frijoles cocidos con parte de su caldo y cocina a fuego bajo hasta espesar.",
+"Dora la carne molida y añade un hogao de tomate y cebolla. Cocina hasta que esté completamente hecha, jugosa y suelta.",
+"Corta el plátano maduro en tajadas y dóralas a fuego medio hasta caramelizar ambos lados. Fríe el huevo aparte hasta cuajar la clara.",
+"Sirve en una bandeja amplia con porciones separadas de arroz, frijoles, carne, tajadas, huevo y aguacate."
+]
+});
 const recipeAmountOverrides={
  "gazpacho-andaluz":{"Limón":"2 cucharadas de zumo"},
  "souvlaki-pollo":{"Limón":"1 unidad (zumo y ralladura)"},
@@ -494,7 +542,7 @@ const recipeAmountOverrides={
  "milanesa":{"Limón":"1 unidad (en gajos)"},
  "jerk-chicken":{"Limón":"1 unidad (zumo)"},
  "salmon-horno":{"Limón":"1 unidad (zumo y rodajas)"},
- "ensalada-quinoa":{"Aguacate":"1 unidad mediana","Limón":"1 unidad (zumo)"}
+ "ensalada-quinoa":{"Aguacate":"1 unidad mediana","Limón":"1 unidad (zumo)"},"minestrone":{"Ajo":"2 dientes","Queso":"40 g rallado"},"moussaka":{"Ajo":"2 dientes"},"manti":{"Cebolla":"½ unidad pequeña","Huevos":"1 unidad"},"butter-chicken":{"Cebolla":"1 mediana","Arroz":"250 g"},"enchiladas":{"Ajo":"2 dientes"},"bandeja-paisa":{"Cebolla":"1 mediana","Ajo":"2 dientes","Aguacate":"1 unidad"},"ajiaco":{"Pechuga de pollo":"2 unidades (600 g)","Papa sabanera":"4 unidades (600 g)","Papa criolla":"2 unidades (200 g)","Papa pastusa":"2 unidades (300 g)","Mazorca de maíz":"1 unidad","Cebolla larga":"1 tallo","Ajo":"2 dientes","Guascas":"1 cucharada","Crema de leche":"100 ml","Alcaparras":"2 cucharadas","Aguacate":"1 unidad","Sal":"al gusto"},"sancocho":{"Muslos de pollo":"4 unidades (800 g)","Yuca":"350 g","Plátano verde":"1 unidad","Mazorca de maíz":"1 unidad","Patata":"2 medianas (350 g)","Cebolla larga":"1 tallo","Ajo":"2 dientes","Cilantro":"½ manojo","Caldo":"1,5 litros","Sal":"al gusto"},"aji-gallina":{"Patata":"2 medianas (350 g)"},"hallacas":{"Ajo":"2 dientes"}
 };
 export const expandedRecipes=dishes.map(([id,name,country,category,meal,time,ingredientText,kind],index)=>{
  const names=ingredientText.split(",");
