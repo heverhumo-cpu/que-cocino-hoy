@@ -5,6 +5,6 @@
   "type": "module",
   "scripts": {
     "test": "node --test",
-    "check": "node --check data/recipes-expanded.js && node --check js/baby-food.js && node --check js/recipe-matching.js && node --check js/app.js && node --check js/baby-food.js && node --check data/recipes.js && node --check data/baby-food.js"
+    "check": "node --check data/recipe-photos.js && node --check data/recipes-expanded.js && node --check js/baby-food.js && node --check js/recipe-matching.js && node --check js/app.js && node --check js/baby-food.js && node --check data/recipes.js && node --check data/baby-food.js"
   }
 }
