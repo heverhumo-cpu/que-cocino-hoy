@@ -5,6 +5,7 @@ import { expandedRecipes, expandedIngredients, expandedCategories } from "../dat
 import { recipePhotos } from "../data/recipe-photos.js";
 import { excludedRecipeIds, curatedRecipes, curatedIngredients } from "../data/recipe-curation.js";
 const recipes=[...baseRecipes,...expandedRecipes].filter(recipe=>!excludedRecipeIds.has(recipe.id)).concat(curatedRecipes);
+recipes.forEach(recipe=>{if(recipePhotos[recipe.id])recipe.image=recipePhotos[recipe.id].url;});
 const ingredients=[...baseIngredients,...expandedIngredients,...curatedIngredients].filter((x,i,a)=>a.findIndex(y=>y.name===x.name)===i);
 const categories=[...baseCategories,...expandedCategories];
 
