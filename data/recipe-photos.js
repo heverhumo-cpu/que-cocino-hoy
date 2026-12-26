@@ -11,7 +11,8 @@ export const recipePhotos = {
  "bandeja-paisa": pexels("37024910","free-photo-of-traditional-colombian-bandeja-paisa-with-grilled-meat","Christian Bolaños","https://www.pexels.com/photo/traditional-colombian-bandeja-paisa-with-grilled-meat-37024910/"),
  "salmon-horno": pexels("34624944","free-photo-of-baked-salmon-with-onions-and-potatoes-in-oven","Ayşe Nur","https://www.pexels.com/photo/baked-salmon-with-onions-and-potatoes-in-oven-34624944/"),
  "sopa-verduras": pexels("33626558","free-photo-of-delicious-vegetable-soup-with-fresh-herbs","DΛVΞ GΛRCIΛ","https://www.pexels.com/photo/delicious-vegetable-soup-with-fresh-herbs-33626558/"),
- "lentejas-caseras-verduras": pexels("29850843","free-photo-of-warm-and-hearty-lentil-soup-in-terra-cotta-bowl","Snappr","https://www.pexels.com/photo/warm-and-hearty-lentil-soup-in-terra-cotta-bowl-29850843/"),
  "pollo-guisado-patatas": pexels("35156472","free-photo-of-delicious-chicken-stew-with-potatoes-and-herbs","Muhammad Khawar Nazir","https://www.pexels.com/photo/delicious-chicken-stew-with-potatoes-and-herbs-35156472/"),
+ "arepas-maiz": pexels("37025263","free-photo-of-traditional-colombian-arepas-with-cheese","Christian Bolaños","https://www.pexels.com/photo/traditional-colombian-arepas-with-cheese-37025263/"),
+ "minestrone": {url:"https://cdn.pixabay.com/photo/2023/05/27/13/49/soup-8021564_1280.jpg",credit:"MichWich",source:"https://pixabay.com/photos/soup-vegetable-soup-minestrone-8021564/",license:"Pixabay Content License — uso gratuito."},
  "pierogi-carne": {url:"https://images.unsplash.com/photo-1788603377815-fd9f7ed95fd7?auto=format&fit=crop&fm=jpg&ixlib=rb-4.1.0&q=60&w=1400",credit:"Zoshua Colah",source:"https://unsplash.com/photos/pierogi-with-caramelized-onions-and-dill-9zgj7soTsFg",license:"Unsplash License"}
 };
