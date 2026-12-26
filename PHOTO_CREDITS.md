@@ -23,3 +23,24 @@ Las imágenes de este catálogo son fotografías reales seleccionadas para plato
 | Pierogi | Zoshua Colah | https://unsplash.com/photos/pierogi-with-caramelized-onions-and-dill-9zgj7soTsFg | Unsplash License |
 
 Las fotografías se sirven desde los CDN de sus respectivas plataformas. La disponibilidad de cada archivo y las condiciones de licencia deben revisarse periódicamente. No se utilizan imágenes de Unsplash+ ni fotografías que indiquen una licencia de pago.
+
+
+## Nueva selección editorial de recetas
+
+| Receta | Fotógrafo | Fuente | Licencia indicada | Resolución publicada |
+|---|---|---|---|---|
+| Ajiaco santafereño | Christian Bolaños | https://www.pexels.com/photo/traditional-colombian-meal-with-ajiaco-soup-37039787/ | Pexels License | 4500 × 3000 |
+| Empanadas colombianas | Christian Bolaños | https://www.pexels.com/photo/colombian-empanadas-traditional-snack-37025258/ | Pexels License | 3000 × 4500 |
+| Paella valenciana | Mounir Salah | https://www.pexels.com/photo/photo-of-a-paella-14709739/ | Pexels License | 3376 × 3712 |
+| Paella de mariscos | Marcelo Verfe | https://www.pexels.com/photo/paella-served-in-wok-16743489/ | Pexels License | 4928 × 3264 |
+| Pizza napolitana | Willians Huerta | https://www.pexels.com/photo/delicious-neapolitan-margherita-pizza-close-up-35760006/ | Pexels License | 6000 × 3376 |
+| Butter chicken | Kunal Lakhotia | https://www.pexels.com/photo/delicious-indian-butter-chicken-in-copper-pan-29685054/ | Pexels License | 4911 × 4911 |
+| Biryani de pollo | Dhiraj Jain | https://www.pexels.com/photo/biryani-rice-in-a-bowl-12737656/ | Pexels License | 3577 × 3577 |
+| Pad thai | Augustinus Martinus Noppé | https://www.pexels.com/photo/chicken-pad-thai-in-close-up-shot-12561890/ | Pexels License | 5151 × 3062 |
+| Phở (pollo) | RDNE Stock project | https://www.pexels.com/photo/cooked-food-in-the-bowl-6646034/ | Pexels License | 6324 × 4216 |
+| Phở bò | Nam Phong Bùi | https://www.pexels.com/photo/pho-soup-noodles-in-white-ceramic-bowl-4153908/ | Pexels License | 5061 × 3374 |
+| Risotto de setas | Gourav Sarkar | https://www.pexels.com/photo/risotto-in-pan-15667778/ | Pexels License | 3840 × 2400 |
+| Enchiladas rojas | Allan González | https://www.pexels.com/photo/authentic-mexican-enchiladas-with-fresh-salsa-31822995/ | Pexels License | 6000 × 4000 |
+| Bibimbap | Luis Becerra | https://www.pexels.com/photo/egg-on-top-of-a-bibimbap-5773960/ | Pexels License | 6000 × 4000 |
+| Ramen japonés | Caio Pezzo | https://www.pexels.com/photo/traditional-japanese-ramen-with-chopsticks-31264126/ | Pexels License | 5673 × 3782 |
+| Sopa de cebolla francesa | Sara Free | https://www.pexels.com/photo/delicious-homemade-french-onion-soup-in-black-bowls-34583386/ | Pexels License | 3456 × 5184 |
