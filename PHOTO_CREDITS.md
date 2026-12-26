@@ -91,3 +91,12 @@ Las fotografías se sirven desde los CDN de sus respectivas plataformas. La disp
 | Falafel | Nataliya Vaitkevich | https://www.pexels.com/photo/close-up-photo-of-fried-falafels-6275180/ | Pexels License | 3843 × 5764 |
 | Ratatouille | Merve Gülhan | https://www.pexels.com/photo/colorful-ratatouille-in-rustic-baking-dish-36863876/ | Pexels License | 2268 × 4032 |
 | Souvlaki griego | nikos apostolopoulos | https://www.pexels.com/photo/food-on-plat-17849254/ | Pexels License | 3871 × 6000 |
+
+## Sexta tanda: postres y pasta italiana
+
+| Receta | Fotógrafo | Fuente | Licencia | Resolución publicada |
+|---|---|---|---|---|
+| Flan de huevo | Caio Niceas | https://www.pexels.com/photo/delicious-flan-with-caramel-and-prune-topping-36616786/ | Pexels License | 4898 × 3265 |
+| Pan de banano | alleksana | https://www.pexels.com/photo/bananas-and-banana-bread-4114142/ | Pexels License | 3957 × 5936 |
+| Ñoquis de patata | Maria Bortolotto | https://www.pexels.com/photo/tasty-gnocchi-with-tomatoes-and-herbs-on-plate-6240973/ | Pexels License | 6533 × 4355 |
+| Brownies | Bethany Hicks | https://www.pexels.com/photo/close-up-shot-of-brownies-14576527/ | Pexels License | 2000 × 3000 |
