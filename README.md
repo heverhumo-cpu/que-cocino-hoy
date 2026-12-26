@@ -102,12 +102,15 @@ Se mantienen los créditos de los autores y las condiciones de atribución y com
 
 La colección visible se revisa con criterios editoriales: se ocultan recetas de un solo paso, combinaciones triviales y salsas o guarniciones sin entidad de plato independiente. La lista de exclusiones está centralizada en `data/recipe-curation.js`, sin borrar el historial de los datos originales.
 
-Se añadieron seis recetas completas con cantidades para cuatro raciones y pasos propios:
+Se añadieron siete recetas completas con cantidades para cuatro raciones y pasos propios:
 - Ajiaco santafereño colombiano.
 - Empanadas colombianas de carne y papa.
 - Phở bò vietnamita.
 - Ramen japonés de pollo, huevo y setas.
 - Sopa de cebolla francesa gratinada.
+- Kotlet schabowy polaco con patatas.
 - Paella de mariscos.
 
 La nueva tanda incorpora además fotografías Pexels de alta resolución y licencia gratuita para platos ya existentes: paella valenciana, pizza napolitana, butter chicken, biryani, pad thai, phở, risotto, enchiladas y bibimbap. Los autores, enlaces originales y resoluciones publicadas se documentan en `PHOTO_CREDITS.md`.
+
+La sección polaca también dispone ahora de fotografías específicas para bigos, gołąbki, pierogi y kotlet schabowy.
