@@ -99,4 +99,19 @@ export const curatedRecipes = [
    "Sirve con gajos de limón. El arroz debe quedar seco y separado, no caldoso; si el caldo se consume demasiado pronto, baja el fuego para evitar que se queme antes de terminar."
   ]
  }
+ ,
+ {
+  id:"kotlet-schabowy",name:"Kotlet schabowy polaco con patatas",country:"Polonia",category:"Polacas",meal:"Almuerzo",time:50,difficulty:"Media",budget:false,servings:4,emoji:"🍽️",
+  description:"Filetes de lomo de cerdo empanados y fritos hasta quedar dorados, servidos con patatas y ensalada de col.",
+  ingredients:["Cerdo","Huevos","Harina","Pan rallado","Patata","Repollo","Limón","Mantequilla","Sal","Pimienta"],
+  amounts:{"Cerdo":"4 filetes de lomo de 150 g","Huevos":"2 unidades","Harina":"70 g","Pan rallado":"120 g","Patata":"800 g","Repollo":"300 g finamente cortado","Limón":"1 unidad","Mantequilla":"30 g","Sal":"al gusto","Pimienta":"al gusto"},
+  steps:[
+   "Aplana los filetes entre dos hojas de papel hasta obtener un grosor uniforme de 5–7 mm. Sazona ambos lados con sal y pimienta; sécalos con papel para que el empanado se adhiera.",
+   "Prepara tres platos: harina, huevos batidos y pan rallado. Pasa cada filete por harina sacudiendo el exceso, luego por huevo y finalmente por pan rallado, presionando ligeramente para formar una capa uniforme.",
+   "Pela las patatas, córtalas en trozos regulares y cuécelas en agua con sal 15–18 minutos, hasta que estén tiernas. Escurre, añade mantequilla y aplasta ligeramente con un tenedor.",
+   "Calienta una capa de aceite de 5–7 mm en una sartén amplia a fuego medio. Fríe los filetes de uno en uno o de dos en dos, 2–3 minutos por lado, hasta que el rebozado quede dorado y crujiente.",
+   "Comprueba que el centro del cerdo alcance 63 °C y deja reposar al menos 3 minutos. Si los filetes son gruesos, termina la cocción a fuego bajo para que el empanado no se queme.",
+   "Aliña el repollo cortado fino con zumo de limón, sal y pimienta y masajea brevemente para ablandarlo. Sirve el kotlet con las patatas y la ensalada de col."
+  ]
+ }
 ];
