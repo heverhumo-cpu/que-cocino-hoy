@@ -10,7 +10,7 @@ export const recipePhotos = {
  "pancakes-avena": pexels("9428259","pexels-photo-9428259","Micheile Henderson","https://www.pexels.com/photo/pancakes-with-bananas-on-top-9428259/"),
  "bandeja-paisa": pexels("37024910","free-photo-of-traditional-colombian-bandeja-paisa-with-grilled-meat","Christian Bolaños","https://www.pexels.com/photo/traditional-colombian-bandeja-paisa-with-grilled-meat-37024910/"),
  "salmon-horno": pexels("34624944","free-photo-of-baked-salmon-with-onions-and-potatoes-in-oven","Ayşe Nur","https://www.pexels.com/photo/baked-salmon-with-onions-and-potatoes-in-oven-34624944/"),
- "sopa-verduras": pexels("33626558","pexels-photo-33626558","DΛVΞ GΛRCIΛ","https://www.pexels.com/photo/delicious-vegetable-soup-with-fresh-herbs-33626558/"),
+ "sopa-verduras": pexels("33626558","free-photo-of-delicious-vegetable-soup-with-fresh-herbs","DΛVΞ GΛRCIΛ","https://www.pexels.com/photo/delicious-vegetable-soup-with-fresh-herbs-33626558/"),
  "lentejas-caseras-verduras": pexels("29850843","free-photo-of-warm-and-hearty-lentil-soup-in-terra-cotta-bowl","Snappr","https://www.pexels.com/photo/warm-and-hearty-lentil-soup-in-terra-cotta-bowl-29850843/"),
  "pollo-guisado-patatas": pexels("35156472","free-photo-of-delicious-chicken-stew-with-potatoes-and-herbs","Muhammad Khawar Nazir","https://www.pexels.com/photo/delicious-chicken-stew-with-potatoes-and-herbs-35156472/"),
  "pierogi-carne": {url:"https://images.unsplash.com/photo-1788603377815-fd9f7ed95fd7?auto=format&fit=crop&fm=jpg&ixlib=rb-4.1.0&q=60&w=1400",credit:"Zoshua Colah",source:"https://unsplash.com/photos/pierogi-with-caramelized-onions-and-dill-9zgj7soTsFg",license:"Unsplash License"}
