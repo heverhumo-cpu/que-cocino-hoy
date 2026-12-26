@@ -43,3 +43,7 @@ Las fotografías se sirven desde los CDN de sus respectivas plataformas. La disp
 | Bibimbap | Luis Becerra | https://www.pexels.com/photo/egg-on-top-of-a-bibimbap-5773960/ | Pexels License | 6000 × 4000 |
 | Ramen japonés | Caio Pezzo | https://www.pexels.com/photo/traditional-japanese-ramen-with-chopsticks-31264126/ | Pexels License | 5673 × 3782 |
 | Sopa de cebolla francesa | Sara Free | https://www.pexels.com/photo/delicious-homemade-french-onion-soup-in-black-bowls-34583386/ | Pexels License | 3456 × 5184 |
+| Kotlet schabowy | Labskiii | https://www.pexels.com/photo/sliced-breaded-pork-on-a-chopping-board-8998352/ | Pexels License | 4000 × 6000 |
+| Bigos polaco | Anh Nguyen | https://www.pexels.com/photo/traditional-polish-bread-bowl-bigos-in-breslau-37645620/ | Pexels License | 2000 × 3000 |
+| Gołąbki | José Antonio Otegui Auzmendi | https://www.pexels.com/photo/delicious-stuffed-cabbage-rolls-with-sauce-31372400/ | Pexels License | 6720 × 4480 |
+| Pierogi polacos (nueva selección) | Anh Nguyen | https://www.pexels.com/photo/plate-of-traditional-polish-pierogi-with-garnish-37616031/ | Pexels License | 4996 × 6245 |
