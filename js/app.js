@@ -196,6 +196,70 @@ $("#todayLabel").textContent=new Intl.DateTimeFormat(window.QCH_LOCALE?.language
 renderAll();
 navigateTo("inicio");
 if("serviceWorker" in navigator && location.protocol!=="file:")window.addEventListener("load",()=>navigator.serviceWorker.register("./service-worker.js").catch(console.warn));
-let installPrompt;
-window.addEventListener("beforeinstallprompt",event=>{event.preventDefault();installPrompt=event;$("#installButton").hidden=false;});
-$("#installButton").addEventListener("click",async()=>{if(!installPrompt)return;installPrompt.prompt();await installPrompt.userChoice;installPrompt=null;$("#installButton").hidden=true;});
+// Instalación PWA: Android usa el diálogo nativo; iOS recibe instrucciones de Safari.
+let installPrompt = null;
+const installButton = $("#installButton");
+const isIOS = /iphone|ipad|ipod/i.test(navigator.userAgent) ||
+  (navigator.platform === "MacIntel" && navigator.maxTouchPoints > 1);
+const isStandalone = window.matchMedia("(display-mode: standalone)").matches ||
+  window.navigator.standalone === true;
+const isSafari = /^((?!chrome|crios|android|edg|opr|firefox).)*safari/i.test(navigator.userAgent);
+
+function hideInstallButton() {
+  installButton.hidden = true;
+  installButton.setAttribute("aria-hidden", "true");
+}
+function showInstallButton() {
+  installButton.hidden = false;
+  installButton.removeAttribute("aria-hidden");
+}
+function showIOSInstallHelp() {
+  const existing = document.getElementById("iosInstallDialog");
+  if (existing) { existing.showModal(); return; }
+  const dialog = document.createElement("dialog");
+  dialog.id = "iosInstallDialog";
+  dialog.className = "install-dialog";
+  dialog.setAttribute("aria-labelledby", "iosInstallTitle");
+  const content = isSafari
+    ? `<div class="install-dialog-icon" aria-hidden="true">📲</div>
+       <h2 id="iosInstallTitle">Instala ¿Qué Cocino Hoy?</h2>
+       <ol><li>En Safari, pulsa <strong>Compartir</strong> <span class="share-symbol" aria-label="Compartir">↑</span> en la barra inferior.</li>
+       <li>Desplázate y selecciona <strong>Añadir a pantalla de inicio</strong>.</li>
+       <li>Confirma pulsando <strong>Añadir</strong>.</li></ol>
+       <p>La app aparecerá junto a tus otras aplicaciones y podrás abrirla desde su icono.</p>`
+    : `<div class="install-dialog-icon" aria-hidden="true">🧭</div>
+       <h2 id="iosInstallTitle">Abre esta página en Safari</h2>
+       <p>Para instalar ¿Qué Cocino Hoy? en tu iPhone o iPad, abre esta misma dirección en <strong>Safari</strong>.</p>
+       <ol><li>Pulsa <strong>Compartir</strong>.</li><li>Elige <strong>Añadir a pantalla de inicio</strong>.</li><li>Confirma con <strong>Añadir</strong>.</li></ol>`;
+  dialog.innerHTML = `${content}<button type="button" class="primary-button install-dialog-close">Entendido</button>`;
+  document.body.append(dialog);
+  dialog.querySelector(".install-dialog-close").addEventListener("click", () => dialog.close());
+  dialog.addEventListener("click", event => { if (event.target === dialog) dialog.close(); });
+  dialog.showModal();
+}
+if (isStandalone) {
+  hideInstallButton();
+} else if (isIOS) {
+  showInstallButton();
+}
+window.addEventListener("beforeinstallprompt", event => {
+  event.preventDefault();
+  installPrompt = event;
+  if (!isStandalone) showInstallButton();
+});
+window.addEventListener("appinstalled", () => {
+  installPrompt = null;
+  hideInstallButton();
+});
+installButton.addEventListener("click", async () => {
+  if (isStandalone) { hideInstallButton(); return; }
+  if (isIOS) { showIOSInstallHelp(); return; }
+  if (installPrompt) {
+    installPrompt.prompt();
+    const choice = await installPrompt.userChoice;
+    installPrompt = null;
+    if (choice?.outcome === "accepted") hideInstallButton();
+    return;
+  }
+  toast("Busca «Instalar aplicación» o «Añadir a pantalla de inicio» en el menú del navegador.");
+});
