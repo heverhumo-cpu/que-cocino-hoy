@@ -3,7 +3,7 @@ import { expandedRecipes, expandedIngredients, expandedCategories } from "../dat
 const recipes=[...baseRecipes,...expandedRecipes];
 // Recomendaciones de portada: selección variada por sesión, no las tres primeras del catálogo.
 function chooseHomeFeatured(){
-  const eligible=recipes.filter(r=>(r.ingredients?.length||0)>=4&&(r.steps?.length||0)>=4&&(r.time||0)>=20&&!/guarnici[oó]n sencilla|acompa[nñ]amiento|solo .* y /.test(normalize(r.description||"")));
+  const eligible=recipes.filter(r=>(r.ingredients?.length||0)>=4&&(r.steps?.length||0)>=4&&(r.time||0)>=20&&!/guarnici[oó]n sencilla|acompa[nñ]amiento|solo .* y /.test(normalizeIngredient(r.description||"")));
   const pool=[...eligible];
   for(let i=pool.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[pool[i],pool[j]]=[pool[j],pool[i]];}
   const chosen=[],meals=new Set();
