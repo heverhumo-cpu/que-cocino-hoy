@@ -168,3 +168,6 @@ Las fotografías se sirven desde los CDN de sus respectivas plataformas. La disp
 | Huevos pericos | Markus Winkler | https://www.pexels.com/photo/delicious-homemade-scrambled-eggs-with-tomatoes-30855418/ | Pexels License | No indicada en ficha consultada |
 | Kotlet mielony | Rafał Nawrocki | https://www.pexels.com/photo/grilled-meat-with-sauce-and-potato-wedges-on-white-ceramic-plate-8878345/ | Pexels License | 1920 × 2560 |
 | Sancocho de pollo (referencia visual de sopa de pollo con maíz) | Nano Erdozain | https://www.pexels.com/photo/delicious-chicken-soup-with-corn-and-vegetables-29538430/ | Pexels License | 6000 × 7500 |
+
+| Sancocho trifásico | Dorian C.G. | https://commons.wikimedia.org/wiki/File:SANCOCHO_TRIFASICO_O_DE_LAS_CARNES.jpg | CC BY-SA 4.0 |
+| Frijoles guisados | Mustafa Akın | https://www.pexels.com/photo/plate-of-cooked-beans-with-vegetables-36912393/ | Pexels License |
