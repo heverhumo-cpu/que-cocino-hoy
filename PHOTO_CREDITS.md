@@ -142,3 +142,12 @@ Las fotografías se sirven desde los CDN de sus respectivas plataformas. La disp
 | Pasta cremosa con champiñones | mustafa türkeri | https://www.pexels.com/photo/delicious-pasta-with-creamy-mushroom-sauce-34380282/ | Pexels License | 5616 × 3744 |
 | Sopa casera de pollo | Anhelina Vasylyk | https://www.pexels.com/photo/warm-chicken-soup-on-wooden-table-34326227/ | Pexels License | 4000 × 6000 |
 | Pollo asado con patatas | Mahmoud Salem | https://www.pexels.com/photo/succulent-roasted-chicken-with-vegetables-31233881/ | Pexels License | 3333 × 5000 |
+
+## Duodécima tanda: cocina turca, centroeuropea y postres
+
+| Receta | Fotógrafo | Fuente | Licencia | Resolución publicada |
+|---|---|---|---|---|
+| Mantı turco | Mavi Yıldız Restoran Cumalıkızık Bursa | https://www.pexels.com/photo/traditional-turkish-manti-with-yogurt-sauce-37206711/ | Pexels License | 5543 × 3746 |
+| Arroz con leche | Hilal Bülbül | https://www.pexels.com/photo/bowls-of-baked-turkish-rice-pudding-with-powdered-hazelnuts-8053828/ | Pexels License | 3840 × 5120 |
+| Schnitzel | Gonzalo Ruiz | https://www.pexels.com/photo/meat-and-lemons-18275671/ | Pexels License | 5472 × 3648 |
+| Goulash de ternera | Novkov Visuals | https://www.pexels.com/photo/delicious-beef-stew-with-vegetables-on-plate-34636462/ | Pexels License | 3200 × 2136 |
