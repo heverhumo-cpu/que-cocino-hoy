@@ -40,9 +40,44 @@ function esc(v){return String(v).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",
 function currentStage(){const age=Number(state.age)||6;return age<=8?"6-8":age<=11?"9-11":"12-24";}
 function activeStage(){return $("#babyModule")?.dataset.stage||"all";}
 function filtered(){const stage=activeStage();return recipes.filter(r=>stage==="all"||r.age===stage);}
-function renderRecipes(){const method=$("#babyMethod").value;$("#babyRecipes").innerHTML=filtered().map(r=>{const steps=r[method]||r.spoon;return `<article class="baby-recipe-card" data-baby-card="${r.id}"><div class="baby-recipe-art"><img src="${r.image||("https://que-cocino-hoy-ai.cze-amigo-hever.workers.dev/recipe-images/"+r.id)}" alt="${esc(r.name)}" loading="lazy" onerror="this.style.display='none';this.parentElement.textContent='${r.emoji}'"></div><div class="baby-recipe-body"><div class="baby-tags"><span class="baby-tag">${r.age==="6-8"?"6–8":r.age==="9-11"?"9–11":"12–24"} meses</span><span class="baby-tag">${esc(r.texture)}</span></div><h3>${esc(r.name)}</h3><p>${esc(r.months)}</p><button type="button" data-baby-detail="${r.id}">Ver preparación ↓</button><div class="baby-recipe-detail"><strong>Ingredientes</strong><ul>${r.ingredients.map(x=>`<li>${esc(x)}</li>`).join("")}</ul><strong>Preparación · ${method==="blw"?"BLW":"Cuchara"}</strong><ol>${steps.map(x=>`<li>${esc(x)}</li>`).join("")}</ol><strong>Alérgenos</strong><p>${r.allergens.length?esc(r.allergens.join(", ")):"No se indican alérgenos principales en esta receta; revisa siempre los ingredientes y etiquetas."}</p><p><b>Importante:</b> la edad es orientativa. Adapta tamaño y textura a las habilidades del bebé.</p></div></div></article>`;}).join("")||'<p class="baby-empty">No hay recetas en esta etapa todavía.</p>';}
+function renderRecipes(){
+ const method=$("#babyMethod").value;
+ $("#babyRecipes").innerHTML=filtered().map(r=>`<article class="baby-recipe-card" data-baby-card="${r.id}">
+  <div class="baby-recipe-art"><img src="${r.image||("https://que-cocino-hoy-ai.cze-amigo-hever.workers.dev/recipe-images/"+r.id)}" alt="${esc(r.name)}" loading="lazy" onerror="this.style.display='none';this.parentElement.textContent='${r.emoji}'"></div>
+  <div class="baby-recipe-body"><div class="baby-tags"><span class="baby-tag">${r.age==="6-8"?"6–8":r.age==="9-11"?"9–11":"12–24"} meses</span><span class="baby-tag">${esc(r.texture)}</span></div>
+  <h3>${esc(r.name)}</h3><p>${esc(r.months)}</p><button type="button" data-baby-detail="${r.id}">Ver receta →</button></div></article>`).join("")||'<p class="baby-empty">No hay recetas en esta etapa todavía.</p>';
+}
+function ensureBabyDialog(){
+ let dialog=$("#babyRecipeDialog");
+ if(dialog)return dialog;
+ dialog=document.createElement("dialog");
+ dialog.id="babyRecipeDialog";
+ dialog.className="recipe-dialog baby-recipe-dialog";
+ dialog.innerHTML='<button type="button" class="dialog-close" data-baby-close aria-label="Volver a recetas">← <span>Volver</span></button><div id="babyRecipeDetail"></div>';
+ document.body.append(dialog);
+ dialog.addEventListener("click",e=>{if(e.target===dialog)dialog.close();});
+ dialog.querySelector("[data-baby-close]").addEventListener("click",()=>dialog.close());
+ return dialog;
+}
+function showBabyRecipe(id){
+ const r=recipes.find(x=>x.id===id);if(!r)return;
+ const method=$("#babyMethod").value;
+ const steps=r[method]||r.spoon;
+ const methodName=method==="blw"?"Alimentos para agarrar (BLW)":"Cuchara / triturado";
+ const detail=$("#babyRecipeDetail");
+ detail.innerHTML=`<div class="detail-image baby-detail-image"><img src="${r.image||("https://que-cocino-hoy-ai.cze-amigo-hever.workers.dev/recipe-images/"+r.id)}" alt="${esc(r.name)}" onerror="this.style.display='none'"></div>
+ <div class="detail-content baby-detail-content"><span class="eyebrow">PEQUEÑOS COMENSALES · ${r.age==="6-8"?"6–8":r.age==="9-11"?"9–11":"12–24"} MESES</span>
+ <h2>${esc(r.emoji)} ${esc(r.name)}</h2><p class="muted">${esc(r.months)}</p>
+ <div class="baby-detail-facts"><span><b>Textura</b>${esc(r.texture)}</span><span><b>Preparación</b>${esc(methodName)}</span></div>
+ <h3>Ingredientes</h3><ul>${r.ingredients.map(x=>`<li>${esc(x)}</li>`).join("")}</ul>
+ <h3>Preparación paso a paso</h3><ol class="baby-detail-steps">${steps.map(x=>`<li>${esc(x)}</li>`).join("")}</ol>
+ <h3>Alérgenos</h3><p>${r.allergens.length?esc(r.allergens.join(", ")):"No se indican alérgenos principales. Revisa siempre los ingredientes y las etiquetas."}</p>
+ <div class="baby-detail-safety"><b>Seguridad y textura</b><p>La edad es orientativa. Adapta siempre el tamaño, la consistencia y la forma de ofrecer este alimento a las habilidades reales del bebé. Debe comer sentado y bajo supervisión directa. No añadas sal, azúcar ni miel antes de los 12 meses.</p></div>
+ </div>`;
+ ensureBabyDialog().showModal();
+}
 function renderPlanner(){const days=["Lunes","Martes","Miércoles","Jueves","Viernes","Sábado","Domingo"];$("#babyPlanner").innerHTML=days.map(day=>`<label class="baby-day"><b>${day}</b><select data-baby-plan="${day}"><option value="">Sin planificar</option>${recipes.map(r=>`<option value="${r.id}" ${state.plan[day]===r.id?"selected":""}>${esc(r.name)}</option>`).join("")}</select><small>${state.plan[day]?esc(recipes.find(r=>r.id===state.plan[day])?.age||"Idea guardada"):"Idea opcional"}</small></label>`).join("");}
 function renderLogs(){$("#babyLogList").innerHTML=state.logs.length?state.logs.slice().reverse().map(log=>`<article class="baby-log-item"><div><b>${esc(log.name)}</b><small> · ${esc(log.date)}</small><p>${esc(log.notes||"Sin observaciones añadidas.")}</p></div><button type="button" data-baby-delete="${log.id}" aria-label="Eliminar registro">×</button></article>`).join(""):'<p class="muted">Todavía no hay alimentos registrados. Puedes empezar cuando quieras.</p>';}
 function setStage(stage){$("#babyModule").dataset.stage=stage;document.querySelectorAll("[data-baby-stage]").forEach(b=>b.classList.toggle("active",b.dataset.babyStage===stage));renderRecipes();}
-function init(){const root=$("#babyModule");if(!root)return;$("#babyAge").value=state.age;$("#babyAge").addEventListener("change",e=>{state.age=Math.max(6,Math.min(24,Number(e.target.value)||6));e.target.value=state.age;save();setStage(currentStage());});document.querySelectorAll("[data-baby-stage]").forEach(b=>b.addEventListener("click",()=>setStage(b.dataset.babyStage)));$("#babyMethod").addEventListener("change",renderRecipes);$("#babyRecipes").addEventListener("click",e=>{const b=e.target.closest("[data-baby-detail]");if(b){const card=b.closest(".baby-recipe-card");card.classList.toggle("expanded");b.textContent=card.classList.contains("expanded")?"Ocultar preparación ↑":"Ver preparación ↓";}});$("#babyPlanner").addEventListener("change",e=>{const day=e.target.dataset.babyPlan;if(day){state.plan[day]=e.target.value;save();renderPlanner();}});$("#babyLogForm").addEventListener("submit",e=>{e.preventDefault();const name=$("#babyFoodName").value.trim();if(!name)return;state.logs.push({id:Date.now().toString(36),name,date:$("#babyFoodDate").value,notes:$("#babyFoodNotes").value.trim()});save();e.target.reset();$("#babyFoodDate").value=new Date().toISOString().slice(0,10);renderLogs();});$("#babyLogList").addEventListener("click",e=>{const b=e.target.closest("[data-baby-delete]");if(!b)return;state.logs=state.logs.filter(x=>x.id!==b.dataset.babyDelete);save();renderLogs();});$("#babyFoodDate").value=new Date().toISOString().slice(0,10);setStage(currentStage());renderPlanner();renderLogs();}
+function init(){const root=$("#babyModule");if(!root)return;$("#babyAge").value=state.age;$("#babyAge").addEventListener("change",e=>{state.age=Math.max(6,Math.min(24,Number(e.target.value)||6));e.target.value=state.age;save();setStage(currentStage());});document.querySelectorAll("[data-baby-stage]").forEach(b=>b.addEventListener("click",()=>setStage(b.dataset.babyStage)));$("#babyMethod").addEventListener("change",renderRecipes);$("#babyRecipes").addEventListener("click",e=>{const b=e.target.closest("[data-baby-detail]");if(b)showBabyRecipe(b.dataset.babyDetail);});$("#babyPlanner").addEventListener("change",e=>{const day=e.target.dataset.babyPlan;if(day){state.plan[day]=e.target.value;save();renderPlanner();}});$("#babyLogForm").addEventListener("submit",e=>{e.preventDefault();const name=$("#babyFoodName").value.trim();if(!name)return;state.logs.push({id:Date.now().toString(36),name,date:$("#babyFoodDate").value,notes:$("#babyFoodNotes").value.trim()});save();e.target.reset();$("#babyFoodDate").value=new Date().toISOString().slice(0,10);renderLogs();});$("#babyLogList").addEventListener("click",e=>{const b=e.target.closest("[data-baby-delete]");if(!b)return;state.logs=state.logs.filter(x=>x.id!==b.dataset.babyDelete);save();renderLogs();});$("#babyFoodDate").value=new Date().toISOString().slice(0,10);setStage(currentStage());renderPlanner();renderLogs();}
 init();
