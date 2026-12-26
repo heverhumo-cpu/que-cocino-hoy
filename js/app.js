@@ -1,6 +1,8 @@
 import { recipes as baseRecipes, ingredients as baseIngredients, categories as baseCategories } from "../data/recipes.js?v=20";
+import { recipePhotos } from "../data/recipe-photos.js?v=1";
 import { expandedRecipes, expandedIngredients, expandedCategories } from "../data/recipes-expanded.js?v=11";
 const recipes=[...baseRecipes,...expandedRecipes];
+recipes.forEach(recipe => { const photo = recipePhotos[recipe.id]; if (photo) { recipe.image = photo.url; recipe.photoCredit = photo; } });
 // Recomendaciones de portada: selección variada por sesión, no las tres primeras del catálogo.
 function chooseHomeFeatured(){
   const eligible=recipes.filter(r=>(r.ingredients?.length||0)>=4&&(r.steps?.length||0)>=4&&(r.time||0)>=20&&!/guarnici[oó]n sencilla|acompa[nñ]amiento|solo .* y /.test(normalizeIngredient(r.description||"")));
