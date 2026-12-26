@@ -3,7 +3,7 @@ import { expandedRecipes, expandedIngredients, expandedCategories } from "../dat
 const recipes=[...baseRecipes,...expandedRecipes];
 const ingredients=[...baseIngredients,...expandedIngredients.filter(x=>!baseIngredients.some(y=>y.name===x.name))];
 const categories=[...baseCategories,...expandedCategories.filter(x=>!baseCategories.some(y=>y.name===x.name))];
-import { normalizeIngredient, scoreRecipe as scorePantryRecipe, rankRecipes } from "./recipe-matching.js";
+import { normalizeIngredient, scoreRecipe as scorePantryRecipe, rankRecipes, formatRecipeAmount } from "./recipe-matching.js";
 
 const $ = (selector) => document.querySelector(selector);
 const readStore = (key, fallback) => { try { const value = JSON.parse(localStorage.getItem(key)); return value ?? fallback; } catch { return fallback; } };
