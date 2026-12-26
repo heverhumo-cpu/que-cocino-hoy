@@ -113,3 +113,10 @@ test("visible expanded recipes never reuse generic cooking templates",()=>{
 });
 
 test("ingredient adjective and noun agree in singular and plural",()=>{assert.equal(formatRecipeAmount("1 mediano","Tomate",2,2),"1 tomate mediano");assert.equal(formatRecipeAmount("2 medianos","Tomate",2,2),"2 tomates medianos");});
+
+test("all visible expanded recipes have recipe-specific steps and ingredients with quantities",()=>{
+ const visible=expandedRecipes.filter(recipe=>!excludedRecipeIds.has(recipe.id));
+ assert.ok(visible.every(recipe=>recipe.steps.length>=4), "Every visible recipe needs at least four steps");
+ assert.ok(visible.every(recipe=>recipe.steps.every(step=>step.trim().length>=45)), "Every visible recipe needs complete instructions");
+ assert.ok(visible.every(recipe=>recipe.ingredients.every(name=>recipe.amounts?.[name] && recipe.amounts[name]!=="1 unidad")), "No visible recipe may rely on a generic fallback quantity");
+});
