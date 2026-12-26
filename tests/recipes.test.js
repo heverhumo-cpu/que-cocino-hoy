@@ -132,6 +132,28 @@ test("recipe instructions do not use key vegetables absent from the ingredient l
   }
  }
 });
+test("base recipe methods do not introduce unlisted vegetables or sides",()=>{
+ const checks=[
+  [/\\bberenjen(?:a|as)\\b/i,["Berenjena"]],
+  [/\\bcalabac(?:ín|ines)\\b/i,["Calabacín"]],
+  [/\\bpepino(?:s)?\\b/i,["Pepino"]],
+  [/\\bzanahoria(?:s)?\\b/i,["Zanahoria"]],
+  [/\\bpimiento(?:s)?\\b/i,["Pimiento"]],
+  [/\\bpatata(?:s)?\\b/i,["Patata"]],
+  [/\\barroz\\b/i,["Arroz"]],
+  [/\\bcebolla(?:s)?\\b/i,["Cebolla"]],
+  [/\\bajo(?:s)?\\b/i,["Ajo"]],
+  [/\\btomate(?:s)?\\b/i,["Tomate"]],
+  [/\\bpollo\\b/i,["Pollo"]],
+  [/\\bchampiñones?\\b/i,["Champiñones"]]
+ ];
+ for(const recipe of baseRecipes){
+  const method=recipe.steps.join(" ");
+  for(const [pattern,names] of checks){
+   if(pattern.test(method))assert.ok(recipe.ingredients.some(name=>names.includes(name)),recipe.name+" mentions "+names[0]+" without listing it");
+  }
+ }
+});
 test("ingredient adjective and noun agree in singular and plural",()=>{assert.equal(formatRecipeAmount("1 mediano","Tomate",2,2),"1 tomate mediano");assert.equal(formatRecipeAmount("2 medianos","Tomate",2,2),"2 tomates medianos");});
 
 test("all visible expanded recipes have recipe-specific steps and ingredients with quantities",()=>{
