@@ -136,8 +136,8 @@ function showRecipe(id) {
   $("#recipeDialog").showModal();
 }
 function renderIngredientAmounts(recipe,servings) {
-  const factor=servings/2;
-  return recipe.ingredients.map(name=>{const base=recipe.amounts[name]||"Al gusto";const scaled=base.replace(/^(\d+(?:[.,]\d+)?)/,n=>{const value=Number(n.replace(",","."))*factor;return Number.isInteger(value)?String(value):value.toFixed(1).replace(".",",");});return `<li>${escapeHTML(scaled)} de ${escapeHTML(name)}</li>`;}).join("");
+  const baseServings=Number(recipe.servings)||2;
+  return recipe.ingredients.map(name=>`<li>${escapeHTML(formatRecipeAmount(recipe.amounts?.[name],name,servings,baseServings))}</li>`).join("");
 }
 function updateStepProgress() {
   const total=$("#recipeDetail .cooking-steps")?.querySelectorAll("[data-step]").length||0;
