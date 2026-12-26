@@ -142,4 +142,4 @@
 
 
 /* Créditos discretos de las fotografías de recetas */
-.photo-credit{display:block;padding:7px 12px;color:var(--muted,#7b8178);font-size:.68rem;line-height:1.35}.photo-credit a{color:inherit;text-decoration:underline;text-underline-offset:2px}.detail-image .photo-credit{text-align:right;background:#fff}
+.photo-credit{display:block;padding:7px 12px;color:var(--muted,#7b8178);font-size:.68rem;line-height:1.35}.photo-credit a{color:inherit;text-decoration:underline;text-underline-offset:2px}.detail-image{position:relative}.detail-image .photo-credit{position:absolute;right:0;bottom:0;text-align:right;background:rgba(255,255,255,.94);border-radius:8px 0 0 0}
