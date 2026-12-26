@@ -1,5 +1,5 @@
 import { recipes as baseRecipes, ingredients as baseIngredients, categories as baseCategories } from "../data/recipes.js?v=19";
-import { expandedRecipes, expandedIngredients, expandedCategories } from "../data/recipes-expanded.js?v=7";
+import { expandedRecipes, expandedIngredients, expandedCategories } from "../data/recipes-expanded.js?v=8";
 const recipes=[...baseRecipes,...expandedRecipes];
 // Recomendaciones de portada: selección variada por sesión, no las tres primeras del catálogo.
 function chooseHomeFeatured(){
