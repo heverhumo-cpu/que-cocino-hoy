@@ -111,5 +111,5 @@ export const expandedCategories=categories.map(name=>({name,emoji:({Españolas:"
 export const expandedIngredients=allNames.map(name=>({name,emoji:emoji[name]||"🥬"}));
 export const expandedRecipes=dishes.map(([id,name,country,category,meal,time,ingredientText,kind],index)=>{
  const names=ingredientText.split(",");
- return {id,name,country,category,meal,time,difficulty:time>70?"Media":"Fácil",budget:time<60,emoji:emoji[names[0]]||"🍽️",description:"Receta casera de "+country+", explicada paso a paso con ingredientes accesibles y sabor tradicional.",ingredients:names,amounts:Object.fromEntries(names.map((n,i)=>[n,amount(n)])),steps:steps[kind],servings:4,image:"https://que-cocino-hoy-ai.cze-amigo-hever.workers.dev/recipe-images/"+id};
+ return {id,name,country,category,meal,time,difficulty:time>70?"Media":"Fácil",budget:time<60,emoji:emoji[names[0]]||"🍽️",description:"Receta casera de "+country+", explicada paso a paso con ingredientes accesibles y sabor tradicional.",ingredients:names,amounts:Object.fromEntries(names.map((n,i)=>[n,amount(n)])),steps:steps[kind],servings:4,image:"https://que-cocino-hoy-ai.cze-amigo-hever.workers.dev/recipe-images/"+id+"?v=2"};
 });
