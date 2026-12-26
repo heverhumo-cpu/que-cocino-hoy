@@ -3,12 +3,13 @@ import assert from "node:assert/strict";
 import { recipes as baseRecipes, ingredients as baseIngredients, categories as baseCategories } from "../data/recipes.js";
 import { expandedRecipes, expandedIngredients, expandedCategories } from "../data/recipes-expanded.js";
 import { recipePhotos } from "../data/recipe-photos.js";
-const recipes=[...baseRecipes,...expandedRecipes];
-const ingredients=[...baseIngredients,...expandedIngredients];
+import { excludedRecipeIds, curatedRecipes, curatedIngredients } from "../data/recipe-curation.js";
+const recipes=[...baseRecipes,...expandedRecipes].filter(recipe=>!excludedRecipeIds.has(recipe.id)).concat(curatedRecipes);
+const ingredients=[...baseIngredients,...expandedIngredients,...curatedIngredients].filter((x,i,a)=>a.findIndex(y=>y.name===x.name)===i);
 const categories=[...baseCategories,...expandedCategories];
 
 test("recipe catalog has unique ids and useful content", () => {
-  assert.ok(recipes.length >= 100, "The catalog should contain at least 100 complete recipes");
+  assert.ok(recipes.length >= 105, "The curated catalog should retain a substantial collection of complete recipes");
   const ids = recipes.map(recipe => recipe.id);
   assert.equal(new Set(ids).size, ids.length, "Recipe ids must be unique");
   for (const recipe of recipes) {
@@ -29,7 +30,7 @@ test("every recipe category exists", () => {
   assert.ok(recipes.every(recipe => names.has(recipe.category)));
 });
 
-test("the pantry has recipes that need only chicken and potatoes", () => {
+test("the pantry has substantial recipes that need only chicken and potatoes", () => {
   const simple = recipes.filter(recipe =>
     recipe.ingredients.length === 2 &&
     recipe.ingredients.includes("Pollo") &&
@@ -46,7 +47,9 @@ test("every recipe has an image and curated photo credits point to real catalog 
     assert.ok(photo.source.startsWith("https://"));
     assert.ok(photo.credit && photo.license);
   }
-  assert.ok(Object.keys(recipePhotos).length >= 10, "Keep a useful set of curated real photos");
+  assert.ok(Object.keys(recipePhotos).length >= 25, "Keep a useful set of curated real photos");
+  assert.ok(curatedRecipes.length >= 6, "Add a substantial new set of complete recipes");
+  assert.ok([...excludedRecipeIds].every(id=>!recipes.some(r=>r.id===id)), "Editorial exclusions must not appear in the visible catalogue");
 });
 
 import { babyRecipes } from "../data/baby-food.js";
