@@ -1,5 +1,5 @@
-const CACHE_NAME = "que-cocino-hoy-v59";
-const APP_SHELL = ["./","./index.html","./css/styles.css","./js/app.js","./js/locale.js","./js/recipe-matching.js","./js/kitchen-lab.js","./js/baby-food.js","./data/recipes.js","./data/recipes-expanded.js","./data/recipe-photos.js?v=14","./data/recipe-curation.js?v=2","./manifest.json","./assets/icon.svg","./assets/food-ingredients-recipes.webp","./assets/food-world-recipes.webp","./assets/infant-choking-first-aid.svg"];
+const CACHE_NAME = "que-cocino-hoy-v60";
+const APP_SHELL = ["./","./index.html","./css/styles.css","./js/app.js","./js/locale.js","./js/recipe-matching.js","./js/kitchen-lab.js","./js/baby-food.js","./data/recipes.js","./data/recipes-expanded.js","./data/recipe-photos.js?v=15","./data/recipe-curation.js?v=2","./manifest.json","./assets/icon.svg","./assets/food-ingredients-recipes.webp","./assets/food-world-recipes.webp","./assets/infant-choking-first-aid.svg"];
 
 self.addEventListener("install", event => {
   event.waitUntil(caches.open(CACHE_NAME).then(cache => cache.addAll(APP_SHELL)));
