@@ -139,3 +139,7 @@
 .baby-detail-safety b{color:#855b25}
 .baby-detail-safety p{margin:8px 0 0;line-height:1.6;color:#695c49;font-size:13px}
 @media(max-width:600px){.baby-detail-facts{grid-template-columns:1fr}.baby-recipe-dialog .baby-detail-image{height:240px}}
+
+
+/* Créditos discretos de las fotografías de recetas */
+.photo-credit{display:block;padding:7px 12px;color:var(--muted,#7b8178);font-size:.68rem;line-height:1.35}.photo-credit a{color:inherit;text-decoration:underline;text-underline-offset:2px}.detail-image .photo-credit{text-align:right;background:#fff}
