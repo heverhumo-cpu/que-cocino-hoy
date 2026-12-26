@@ -99,3 +99,15 @@ test("ingredient quantities scale from each recipe's own serving base and read n
   assert.equal(formatRecipeAmount("1½ tazas","Lentejas",2,4),"¾ tazas de lentejas");
   assert.equal(formatRecipeAmount("2","Huevos",4,2),"4 huevos");
 });
+
+test("visible expanded recipes never reuse generic cooking templates",()=>{
+  const visibleExpanded=expandedRecipes.filter(recipe=>!excludedRecipeIds.has(recipe.id));
+  const stepArrays=visibleExpanded.map(recipe=>recipe.steps);
+  assert.equal(new Set(stepArrays).size,stepArrays.length,
+    "Each visible expanded recipe must have its own recipe-specific preparation; shared generic templates are not acceptable");
+  for(const recipe of visibleExpanded){
+    assert.ok(recipe.steps.length>=4,recipe.name+" needs a complete, recipe-specific method");
+    assert.ok(recipe.steps.every(step=>step.trim().length>=45),recipe.name+" contains an overly generic or incomplete step");
+    assert.ok(recipe.ingredients.every(name=>recipe.amounts?.[name]),recipe.name+" has an ingredient without a quantity");
+  }
+});
