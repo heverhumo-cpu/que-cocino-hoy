@@ -1,6 +1,21 @@
 import { recipes as baseRecipes, ingredients as baseIngredients, categories as baseCategories } from "../data/recipes.js?v=18";
 import { expandedRecipes, expandedIngredients, expandedCategories } from "../data/recipes-expanded.js?v=4";
 const recipes=[...baseRecipes,...expandedRecipes];
+// Recomendaciones de portada: selección variada por sesión, no las tres primeras del catálogo.
+function chooseHomeFeatured(){
+  const eligible=recipes.filter(r=>(r.ingredients?.length||0)>=4&&(r.steps?.length||0)>=4&&(r.time||0)>=20&&!/guarnici[oó]n sencilla|acompa[nñ]amiento|solo .* y /.test(normalize(r.description||"")));
+  const pool=[...eligible];
+  for(let i=pool.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[pool[i],pool[j]]=[pool[j],pool[i]];}
+  const chosen=[],meals=new Set();
+  for(const recipe of pool){
+    const meal=recipe.meal||"Flexible";
+    if(!meals.has(meal)){chosen.push(recipe);meals.add(meal);}
+    if(chosen.length===3)break;
+  }
+  for(const recipe of pool){if(chosen.length===3)break;if(!chosen.some(x=>x.id===recipe.id))chosen.push(recipe);}
+  return chosen;
+}
+const homeFeatured=chooseHomeFeatured();
 const ingredients=[...baseIngredients,...expandedIngredients.filter(x=>!baseIngredients.some(y=>y.name===x.name))];
 const categories=[...baseCategories,...expandedCategories.filter(x=>!baseCategories.some(y=>y.name===x.name))];
 import { normalizeIngredient, scoreRecipe as scorePantryRecipe, rankRecipes, formatRecipeAmount } from "./recipe-matching.js";
@@ -97,7 +112,7 @@ function renderRecipes() {
   } else {
     $("#recipeResults").innerHTML=list.map(recipeCard).join("")||'<div class="empty-state">No hay recetas con este filtro. Prueba otra categoría o marca ingredientes.</div>';
   }
-  $("#featuredRecipes").innerHTML=rankRecipes([...recipes],state.pantry).slice(0,3).map(recipeCard).join("");
+  $("#featuredRecipes").innerHTML=homeFeatured.map(recipeCard).join("");
   $("#favoriteResults").innerHTML=[...state.favorites].map(id=>recipes.find(r=>r.id===id)).filter(Boolean).map(recipeCard).join("")||'<div class="empty-state">Aún no tienes recetas guardadas. Pulsa ♡ en cualquier receta para añadirla aquí.</div>';
 }
 const days = ["Lunes","Martes","Miércoles","Jueves","Viernes","Sábado","Domingo"];
