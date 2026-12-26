@@ -125,3 +125,11 @@ Las fotografías se sirven desde los CDN de sus respectivas plataformas. La disp
 | Shakshuka | Nunun Dy | https://www.pexels.com/photo/delicious-shakshuka-breakfast-in-skillet-31708382/ | Pexels License | 6144 × 8192 |
 | Sopa miso | makafood | https://www.pexels.com/photo/miso-soup-on-ceramic-bowl-8982387/ | Pexels License | Ficha sin dimensiones visibles |
 | Dumplings chinos | Mackenzie Ryder | https://www.pexels.com/photo/plate-with-dumplings-6440086/ | Pexels License | 5131 × 3421 |
+
+## Décima tanda: cocina latinoamericana
+
+| Receta | Fotógrafo | Fuente | Licencia | Resolución publicada |
+|---|---|---|---|---|
+| Arepa rellena de carne | Nano Erdozain | https://www.pexels.com/photo/traditional-colombian-arepas-with-shredded-beef-29465176/ | Pexels License | 5798 × 7248 |
+| Arroz chaufa peruano | Luigie Guissepe Marin Astete | https://www.pexels.com/photo/food-on-plate-17025344/ | Pexels License | 4000 × 6000 |
+| Pollo jerk caribeño | Snappr | https://www.pexels.com/photo/traditional-caribbean-cuisine-27556985/ | Pexels License | 7360 × 4912 |
