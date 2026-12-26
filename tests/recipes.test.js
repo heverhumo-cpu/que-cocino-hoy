@@ -48,7 +48,7 @@ test("every recipe has an image and curated photo credits point to real catalog 
     assert.ok(photo.source.startsWith("https://"));
     assert.ok(photo.credit && photo.license);
   }
-  assert.ok(Object.keys(recipePhotos).length >= 66, "Keep a useful set of curated real photos");
+  assert.ok(Object.keys(recipePhotos).length >= 69, "Keep a useful set of curated real photos");
   assert.ok(curatedRecipes.length >= 6, "Add a substantial new set of complete recipes");
   assert.ok([...excludedRecipeIds].every(id=>!recipes.some(r=>r.id===id)), "Editorial exclusions must not appear in the visible catalogue");
 });
