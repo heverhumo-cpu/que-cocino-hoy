@@ -111,3 +111,5 @@ test("visible expanded recipes never reuse generic cooking templates",()=>{
     assert.ok(recipe.ingredients.every(name=>recipe.amounts?.[name]),recipe.name+" has an ingredient without a quantity");
   }
 });
+
+test("ingredient adjective and noun agree in singular and plural",()=>{assert.equal(formatRecipeAmount("1 mediano","Tomate",2,2),"1 tomate mediano");assert.equal(formatRecipeAmount("2 medianos","Tomate",2,2),"2 tomates medianos");});
