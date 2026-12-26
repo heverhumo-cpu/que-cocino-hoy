@@ -41,7 +41,7 @@ const dishes = [
 ["butter-chicken","Pollo mantequilla indio","India","Asiáticas","Almuerzo",45,"Pollo,Tomate,Yogur,Mantequilla,Ajo,Cebolla,Arroz","stew"],
 ["dal-tadka","Dal tadka de lentejas","India","Asiáticas","Almuerzo · Cena",35,"Lentejas,Tomate,Cebolla,Ajo","stew"],
 ["naan","Pan naan casero","India","Asiáticas","Acompañamiento",40,"Harina,Yogur,Leche","bake"],
-["pad-thai","Pad thai casero de pollo","Tailandia","Asiáticas","Almuerzo",30,"Pasta,Pollo,Huevos,Zanahoria,Cebolla","stir"],
+["pad-thai","Pad thai casero de pollo","Tailandia","Asiáticas","Almuerzo",30,"Fideos de arroz,Pollo,Huevos,Zanahoria,Cebolla","stir"],
 ["fried-rice","Arroz frito chino con verduras","China","Asiáticas","Almuerzo",20,"Arroz,Huevos,Zanahoria,Guisantes,Cebolla","stir"],
 ["dumplings","Dumplings chinos de cerdo","China","Asiáticas","Cena",55,"Harina,Cerdo,Repollo,Cebolla,Ajo","dumpling"],
 ["teriyaki","Pollo teriyaki japonés","Japón","Asiáticas","Almuerzo",30,"Pollo,Arroz,Ajo,Limón","stew"],
@@ -531,6 +531,27 @@ Object.assign(recipeSpecificSteps,{
 "Sirve en una bandeja amplia con porciones separadas de arroz, frijoles, carne, tajadas, huevo y aguacate."
 ]
 });
+Object.assign(recipeSpecificSteps,{
+"bruschetta":[
+"Corta el pan en rebanadas de 1–1,5 cm. Tuéstalas en una sartén seca o en el horno a 200 °C hasta que estén doradas por fuera y aún ligeramente tiernas en el centro.",
+"Lava los tomates, retira la parte dura y córtalos en dados pequeños. Pica el ajo muy fino.",
+"Mezcla el tomate con aceite de oliva y una pizca de sal. Déjalo reposar 5 minutos para que suelte un poco de jugo.",
+"Frota ligeramente una cara del pan tostado con el ajo. Reparte encima el tomate aliñado y sirve de inmediato para que el pan no se ablande."
+],
+"tzatziki":[
+"Lava el pepino y rállalo con un rallador grueso. Colócalo en un paño limpio y exprime bien para retirar el exceso de agua.",
+"Pica o machaca el ajo hasta dejarlo muy fino. Exprime el limón y reserva el zumo.",
+"Mezcla el yogur con el pepino escurrido, el ajo, el zumo de limón, aceite de oliva, sal y pimienta hasta integrar.",
+"Refrigera 20–30 minutos para que se mezclen los sabores. Remueve y prueba antes de servir frío."
+],
+"crepes":[
+"Coloca la harina en un bol. Añade los huevos y la mitad de la leche; bate hasta obtener una mezcla lisa sin grumos.",
+"Incorpora el resto de la leche y la mantequilla derretida y mezcla. La masa debe quedar fluida, similar a una nata ligera.",
+"Deja reposar la masa 15–20 minutos. Si se espesa demasiado, añade una cucharada de leche y vuelve a mezclar.",
+"Calienta una sartén antiadherente a fuego medio y engrasa ligeramente con mantequilla. Vierte un cucharón pequeño y gira la sartén para cubrir el fondo con una capa fina.",
+"Cocina 45–60 segundos, hasta que los bordes se despeguen; voltea y cocina 20–30 segundos más. Repite con el resto de la masa."
+]
+});
 const recipeAmountOverrides={
  "gazpacho-andaluz":{"Limón":"2 cucharadas de zumo"},
  "souvlaki-pollo":{"Limón":"1 unidad (zumo y ralladura)"},
@@ -542,7 +563,7 @@ const recipeAmountOverrides={
  "milanesa":{"Limón":"1 unidad (en gajos)"},
  "jerk-chicken":{"Limón":"1 unidad (zumo)"},
  "salmon-horno":{"Limón":"1 unidad (zumo y rodajas)"},
- "ensalada-quinoa":{"Aguacate":"1 unidad mediana","Limón":"1 unidad (zumo)"},"minestrone":{"Ajo":"2 dientes","Queso":"40 g rallado"},"moussaka":{"Ajo":"2 dientes"},"manti":{"Cebolla":"½ unidad pequeña","Huevos":"1 unidad"},"butter-chicken":{"Cebolla":"1 mediana","Arroz":"250 g"},"enchiladas":{"Ajo":"2 dientes"},"bandeja-paisa":{"Cebolla":"1 mediana","Ajo":"2 dientes","Aguacate":"1 unidad"},"ajiaco":{"Pechuga de pollo":"2 unidades (600 g)","Papa sabanera":"4 unidades (600 g)","Papa criolla":"2 unidades (200 g)","Papa pastusa":"2 unidades (300 g)","Mazorca de maíz":"1 unidad","Cebolla larga":"1 tallo","Ajo":"2 dientes","Guascas":"1 cucharada","Crema de leche":"100 ml","Alcaparras":"2 cucharadas","Aguacate":"1 unidad","Sal":"al gusto"},"sancocho":{"Muslos de pollo":"4 unidades (800 g)","Yuca":"350 g","Plátano verde":"1 unidad","Mazorca de maíz":"1 unidad","Patata":"2 medianas (350 g)","Cebolla larga":"1 tallo","Ajo":"2 dientes","Cilantro":"½ manojo","Caldo":"1,5 litros","Sal":"al gusto"},"aji-gallina":{"Patata":"2 medianas (350 g)"},"hallacas":{"Ajo":"2 dientes"}
+ "ensalada-quinoa":{"Aguacate":"1 unidad mediana","Limón":"1 unidad (zumo)"},"minestrone":{"Ajo":"2 dientes","Queso":"40 g rallado"},"moussaka":{"Ajo":"2 dientes"},"manti":{"Cebolla":"½ unidad pequeña","Huevos":"1 unidad"},"butter-chicken":{"Cebolla":"1 mediana","Arroz":"250 g"},"enchiladas":{"Ajo":"2 dientes"},"bandeja-paisa":{"Cebolla":"1 mediana","Ajo":"2 dientes","Aguacate":"1 unidad"},"ajiaco":{"Pechuga de pollo":"2 unidades (600 g)","Papa sabanera":"4 unidades (600 g)","Papa criolla":"2 unidades (200 g)","Papa pastusa":"2 unidades (300 g)","Mazorca de maíz":"1 unidad","Cebolla larga":"1 tallo","Ajo":"2 dientes","Guascas":"1 cucharada","Crema de leche":"100 ml","Alcaparras":"2 cucharadas","Aguacate":"1 unidad","Sal":"al gusto"},"sancocho":{"Muslos de pollo":"4 unidades (800 g)","Yuca":"350 g","Plátano verde":"1 unidad","Mazorca de maíz":"1 unidad","Patata":"2 medianas (350 g)","Cebolla larga":"1 tallo","Ajo":"2 dientes","Cilantro":"½ manojo","Caldo":"1,5 litros","Sal":"al gusto"},"aji-gallina":{"Patata":"2 medianas (350 g)"},"hallacas":{"Ajo":"2 dientes"},"tzatziki":{"Limón":"1 cucharada de zumo"},"hummus":{"Limón":"2 cucharadas de zumo"},"pico-gallo":{"Limón":"1 cucharada de zumo"},"bandeja-paisa":{"Aguacate":"1 mediano"},"ajiaco":{"Mazorca de maíz":"1 unidad (250–300 g)","Aguacate":"1 mediano"},"sancocho":{"Plátano verde":"1 unidad (250–300 g)","Mazorca de maíz":"1 unidad (250–300 g)"},"manti":{"Huevos":"1 huevo"},"pad-thai":{"Fideos de arroz":"250 g"}
 };
 export const expandedRecipes=dishes.map(([id,name,country,category,meal,time,ingredientText,kind],index)=>{
  const names=ingredientText.split(",");
