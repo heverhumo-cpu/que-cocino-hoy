@@ -8,7 +8,7 @@ function chooseHomeFeatured(){
   for(let i=pool.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[pool[i],pool[j]]=[pool[j],pool[i]];}
   const chosen=[],meals=new Set();
   for(const recipe of pool){
-    const meal=recipe.meal||"Flexible";
+    const meal=(recipe.meal||"Flexible").split(/[·,]/)[0].trim();
     if(!meals.has(meal)){chosen.push(recipe);meals.add(meal);}
     if(chosen.length===3)break;
   }
