@@ -24,3 +24,36 @@ export function rankRecipes(recipes, pantry) {
     return right.matched - left.matched || left.missing.length - right.missing.length || right.ratio - left.ratio || a.time - b.time;
   });
 }
+
+const FRACTIONS={"½":0.5,"¼":0.25,"¾":0.75};
+function formatQuantity(value){
+  const n=Number(value);
+  if(!Number.isFinite(n))return String(value);
+  const rounded=Math.round(n*100)/100;
+  const whole=Math.floor(rounded),fraction=Math.round((rounded-whole)*4)/4;
+  if(whole===0&&fraction===0.25)return "¼";
+  if(whole===0&&fraction===0.5)return "½";
+  if(whole===0&&fraction===0.75)return "¾";
+  if(fraction===0.25)return whole+"¼";
+  if(fraction===0.5)return whole+"½";
+  if(fraction===0.75)return whole+"¾";
+  return String(rounded).replace(".",",");
+}
+export function formatRecipeAmount(amount,name,servings=2,baseServings=2){
+  let text=String(amount||"Al gusto").trim();
+  const factor=Math.max(0.25,Math.min(10,Number(servings)||2))/(Number(baseServings)||2);
+  const match=text.match(/^(\d+(?:[.,]\d+)?|½|¼|¾)(?=\s|$)/);
+  if(match){
+    const raw=FRACTIONS[match[1]]??Number(match[1].replace(",","."));
+    text=formatQuantity(raw*factor)+text.slice(match[0].length);
+  }
+  const adjective=text.match(/^(\d+(?:[,.]\d+)?|½|¼|¾)\s+(grande|grandes|mediana|mediano|medianas|medianos|pequeña|pequeño|pequeñas|pequeños)(\s*\([^)]*\))?$/i);
+  if(adjective){
+    const noun=String(name).toLocaleLowerCase("es");
+    const gendered=adjective[2].toLowerCase();
+    return adjective[1]+" "+noun+" "+gendered+(adjective[3]||"");
+  }
+  if(/^\d+(?:[,.]\d+)?$|^[½¼¾]$/.test(text))return text+" "+String(name).toLocaleLowerCase("es");
+  if(/\b(taza|tazas|cucharada|cucharadas|cucharadita|cucharaditas|gramos?|kg|ml|litros?|diente|dientes|rebanadas?|filetes?|unidades?|puñados|lonchas|tortillas|raciones)\b/i.test(text))return text+" de "+String(name).toLocaleLowerCase("es");
+  return text+" de "+String(name).toLocaleLowerCase("es");
+}
