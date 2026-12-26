@@ -151,3 +151,10 @@ Las fotografías se sirven desde los CDN de sus respectivas plataformas. La disp
 | Arroz con leche | Hilal Bülbül | https://www.pexels.com/photo/bowls-of-baked-turkish-rice-pudding-with-powdered-hazelnuts-8053828/ | Pexels License | 3840 × 5120 |
 | Schnitzel | Gonzalo Ruiz | https://www.pexels.com/photo/meat-and-lemons-18275671/ | Pexels License | 5472 × 3648 |
 | Goulash de ternera | Novkov Visuals | https://www.pexels.com/photo/delicious-beef-stew-with-vegetables-on-plate-34636462/ | Pexels License | 3200 × 2136 |
+
+## Decimotercera tanda: ensaladas y comida reconfortante
+
+| Receta | Fotógrafo | Fuente | Licencia | Resolución publicada |
+|---|---|---|---|---|
+| Ensalada de quinoa | Karen Laårk Boshoff | https://www.pexels.com/photo/quinoa-salad-on-ceramic-bowl-9893176/ | Pexels License | 4272 × 2848 |
+| Macarrones con queso | Ronmar Lacamiento | https://www.pexels.com/photo/close-up-photography-of-baked-mac-806357/ | Pexels License | 4928 × 3264 |
