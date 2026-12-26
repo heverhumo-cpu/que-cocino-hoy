@@ -133,3 +133,12 @@ Las fotografías se sirven desde los CDN de sus respectivas plataformas. La disp
 | Arepa rellena de carne | Nano Erdozain | https://www.pexels.com/photo/traditional-colombian-arepas-with-shredded-beef-29465176/ | Pexels License | 5798 × 7248 |
 | Arroz chaufa peruano | Luigie Guissepe Marin Astete | https://www.pexels.com/photo/food-on-plate-17025344/ | Pexels License | 4000 × 6000 |
 | Pollo jerk caribeño | Snappr | https://www.pexels.com/photo/traditional-caribbean-cuisine-27556985/ | Pexels License | 7360 × 4912 |
+
+## Undécima tanda: desayunos y platos caseros
+
+| Receta | Fotógrafo | Fuente | Licencia | Resolución publicada |
+|---|---|---|---|---|
+| Tostadas francesas con canela | Manuel Mouzo | https://www.pexels.com/photo/french-toasts-with-cinnamon-15820912/ | Pexels License | 2000 × 3000 |
+| Pasta cremosa con champiñones | mustafa türkeri | https://www.pexels.com/photo/delicious-pasta-with-creamy-mushroom-sauce-34380282/ | Pexels License | 5616 × 3744 |
+| Sopa casera de pollo | Anhelina Vasylyk | https://www.pexels.com/photo/warm-chicken-soup-on-wooden-table-34326227/ | Pexels License | 4000 × 6000 |
+| Pollo asado con patatas | Mahmoud Salem | https://www.pexels.com/photo/succulent-roasted-chicken-with-vegetables-31233881/ | Pexels License | 3333 × 5000 |
