@@ -93,7 +93,7 @@ const dishes = [
 ["tortilla-calabacin","Tortilla casera de calabacín y cebolla","España","Caseras","Cena",25,"Huevos,Calabacín,Cebolla","pancake"],
 ["patatas-pobres","Patatas a lo pobre con pimiento y cebolla","España","Caseras","Cena",35,"Patata,Cebolla,Pimiento,Ajo","stew"],
 ["sopa-pollo-casera","Sopa casera de pollo y verduras","Casera","Sopas","Cena",45,"Pollo,Zanahoria,Patata,Cebolla,Ajo,Caldo","soup"],
-["arroz-verduras-casero","Arroz casero con verduras","Casera","Caseras","Almuerzo",35,"Arroz,Zanahoria,Guisantes,Pimiento,Tomate,Cebolla","rice"]
+["arroz-verduras-casero","Arroz casero con verduras","Casera","Caseras","Almuerzo",35,"Arroz,Zanahoria,Guisantes,Pimiento,Tomate,Cebolla","rice"],
 ["lentejas-caseras-verduras","Lentejas caseras con verduras","Casera","Caseras","Almuerzo · Cena",40,"Lentejas,Zanahoria,Patata,Tomate,Cebolla,Ajo","stew"],
 ["pollo-sudado-colombiano","Pollo sudado casero","Colombia","Colombianas","Almuerzo",50,"Pollo,Patata,Tomate,Cebolla,Ajo,Zanahoria","stew"],
 ["carne-molida-papas","Carne molida guisada con papas","Casera","Caseras","Almuerzo",30,"Carne molida,Patata,Tomate,Cebolla,Ajo","stew"],
