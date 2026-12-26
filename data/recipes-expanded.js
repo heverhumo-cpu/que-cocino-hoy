@@ -83,7 +83,7 @@ const dishes = [
 ["sopa-calabaza","Crema de calabaza","Global","Sopas","Cena",30,"Calabaza,Cebolla,Ajo,Leche","soup"],
 ["ensalada-quinoa","Ensalada de quinoa y verduras","Global","Vegetarianas","Almuerzo · Cena",25,"Quinoa,Tomate,Pepino,Aguacate,Limón","cold"],
 ["brownies","Brownies caseros de chocolate","Estados Unidos","Postres","Postre",40,"Harina,Huevos,Leche,Mantequilla,Chocolate","bake"],
-["flan-huevo","Flan casero de huevo","España","Postres","Postre",55,"Huevos,Leche,Azúcar","dessert"]
+["flan-huevo","Flan casero de huevo","España","Postres","Postre",55,"Huevos,Leche,Azúcar","dessert"],
 ["albondigas-tomate","Albóndigas caseras en salsa de tomate","España","Caseras","Almuerzo",45,"Carne molida,Huevos,Pan,Tomate,Cebolla,Ajo","stew"],
 ["pollo-guisado-patatas","Pollo guisado con patatas","Casera","Caseras","Almuerzo",50,"Pollo,Patata,Zanahoria,Tomate,Cebolla,Ajo","stew"],
 ["judias-patata-huevo","Judías verdes con patatas y huevo","España","Caseras","Almuerzo · Cena",30,"Judías verdes,Patata,Huevos,Ajo","stew"],
