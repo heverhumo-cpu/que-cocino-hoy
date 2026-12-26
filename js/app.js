@@ -1,7 +1,7 @@
 import { recipes as baseRecipes, ingredients as baseIngredients, categories as baseCategories } from "../data/recipes.js?v=20";
-import { recipePhotos } from "../data/recipe-photos.js?v=2";
+import { recipePhotos } from "../data/recipe-photos.js?v=3";
 import { expandedRecipes, expandedIngredients, expandedCategories } from "../data/recipes-expanded.js?v=11";
-import { excludedRecipeIds, curatedRecipes, curatedIngredients } from "../data/recipe-curation.js?v=1";
+import { excludedRecipeIds, curatedRecipes, curatedIngredients } from "../data/recipe-curation.js?v=2";
 const recipes=[...baseRecipes,...expandedRecipes].filter(recipe=>!excludedRecipeIds.has(recipe.id)).concat(curatedRecipes);
 recipes.forEach(recipe => { const photo = recipePhotos[recipe.id]; if (photo) { recipe.image = photo.url; recipe.photoCredit = photo; } });
 // Recomendaciones de portada: selección variada por sesión, no las tres primeras del catálogo.
