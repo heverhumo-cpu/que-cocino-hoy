@@ -52,7 +52,7 @@ test("baby food module has independent stage-based recipes and safe preparation 
   assert.ok(babyRecipes.every(r => r.ingredients.length > 0));
 });
 
-import { normalizeIngredient, scoreRecipe, rankRecipes } from "../js/recipe-matching.js";
+import { normalizeIngredient, scoreRecipe, rankRecipes, formatRecipeAmount } from "../js/recipe-matching.js";
 test("pantry matching normalizes accents, singulars and potato synonyms", () => {
   assert.equal(normalizeIngredient("PAPAS"), "patata");
   assert.equal(normalizeIngredient("limón"), "limon");
@@ -71,4 +71,20 @@ test("pantry ranking prioritizes complete recipes and then the closest matches",
     { id: "exact", ingredients: ["Arroz", "Tomate"], time: 30 }
   ];
   assert.deepEqual(rankRecipes(items, pantry).map(r => r.id), ["exact", "close", "far"]);
+});
+
+test("every recipe ingredient has a defined amount and specific cooking steps",()=>{
+  for(const recipe of recipes){
+    assert.ok(recipe.amounts && typeof recipe.amounts==="object",recipe.name+" needs an amounts map");
+    for(const name of recipe.ingredients)assert.ok(recipe.amounts[name],recipe.name+" is missing an amount for "+name);
+    assert.ok(Array.isArray(recipe.steps)&&recipe.steps.length>=3,recipe.name+" needs complete steps");
+    assert.ok(recipe.steps.every(step=>typeof step==="string"&&step.trim().length>=20),recipe.name+" has an incomplete step");
+    assert.ok(recipe.image&&recipe.image.includes("/recipe-images/"),recipe.name+" is missing its recipe image");
+  }
+});
+test("ingredient quantities scale from each recipe's own serving base and read naturally",()=>{
+  assert.equal(formatRecipeAmount("2 tazas cocidas","Arroz",4,4),"2 tazas cocidas de arroz");
+  assert.equal(formatRecipeAmount("1 grande (250–300 g)","Patata",2,2),"1 patata grande (250–300 g)");
+  assert.equal(formatRecipeAmount("1½ tazas","Lentejas",2,4),"¾ tazas de lentejas");
+  assert.equal(formatRecipeAmount("2","Huevos",4,2),"4 huevos");
 });
