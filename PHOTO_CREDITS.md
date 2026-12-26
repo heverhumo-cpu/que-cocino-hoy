@@ -63,3 +63,13 @@ Las fotografías se sirven desde los CDN de sus respectivas plataformas. La disp
 | Gazpacho | Firefly | https://www.pexels.com/photo/delicious-gazpacho-soup-with-croutons-37273396/ | Pexels License | 2304 × 3308 |
 | Sopa de tomate polaca | Jitendra Tamang | https://www.pexels.com/photo/traditional-polish-tomato-soup-with-noodles-34323310/ | Pexels License | 4592 × 3448 |
 | Pollo guisado con verduras | Muhammad Khawar Nazir | https://www.pexels.com/photo/delicious-spicy-chicken-stew-with-vegetables-35156477/ | Pexels License | 4000 × 2252 |
+
+## Tercera tanda: cocina latinoamericana
+
+| Receta | Fotógrafo | Fuente | Licencia | Resolución publicada |
+|---|---|---|---|---|
+| Lomo saltado peruano | Nano Erdozain | https://www.pexels.com/photo/delicious-peruvian-lomo-saltado-dish-close-up-30766457/ | Pexels License | 6000 × 4000 |
+| Pabellón criollo | Nano Erdozain | https://www.pexels.com/photo/traditional-venezuelan-pabellon-criollo-dish-29450672/ | Pexels License | No indicada en ficha consultada |
+| Feijoada brasileña | José Roberto Oliveira | https://www.pexels.com/photo/traditional-brazilian-feijoada-with-sides-34195320/ | Pexels License | 4582 × 3055 |
+| Pozole mexicano | Gonzalo Guzmán García | https://www.pexels.com/photo/soup-in-a-ceramic-bowl-14179982/ | Pexels License | 2500 × 1667 |
+| Chilaquiles mexicanos | Alexis Alv | https://www.pexels.com/photo/traditional-mexican-breakfast-with-chilaquiles-30238058/ | Pexels License | 4000 × 6000 |
