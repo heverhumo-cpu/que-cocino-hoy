@@ -416,6 +416,40 @@ Object.assign(recipeSpecificSteps,{
 ]
 });
 
+
+Object.assign(recipeSpecificSteps,{
+"schnitzel":[
+"Coloca los filetes de pollo entre dos hojas de papel y aplánalos hasta un grosor uniforme de 1–1,5 cm. Sazona con sal y pimienta. Prepara tres platos: harina, huevo batido y pan rallado.",
+"Pasa cada filete por harina, sacude el exceso, cubre con huevo y termina con pan rallado presionando suavemente. Deja reposar 5 minutos para que el empanado se adhiera.",
+"Calienta una capa de aceite en una sartén a fuego medio. Fríe los filetes sin amontonarlos, aproximadamente 3–4 minutos por lado, regulando el fuego para dorar sin quemar.",
+"Comprueba que el centro del pollo alcance 74 °C. Escurre sobre una rejilla o papel y sirve con limón."
+],
+"milanesa":[
+"Seca las pechugas y aplánalas entre dos hojas de papel hasta un grosor uniforme. Sazona con sal, pimienta y unas gotas de limón.",
+"Prepara tres platos: harina, huevos batidos y pan rallado. Pasa cada filete por harina, luego huevo y finalmente pan rallado, presionando para que quede bien cubierto.",
+"Calienta una capa de aceite en una sartén a fuego medio. Fríe las milanesas por tandas 3–4 minutos por lado, hasta que el rebozado esté dorado y el pollo completamente cocido.",
+"Comprueba 74 °C en el centro del filete, escurre y sirve con limón. No reutilices utensilios que hayan tocado pollo crudo."
+],
+"pupusas":[
+"Mezcla la harina de maíz precocida con agua tibia y una pizca de sal, añadiendo el agua poco a poco hasta obtener una masa suave que no se agriete. Deja reposar 5 minutos.",
+"Mezcla el queso rallado con los frijoles cocidos y machacados para preparar el relleno. Divide la masa en bolas y cubre las manos con un poco de agua para evitar que se pegue.",
+"Abre cada bola formando un disco grueso, coloca una cucharada de relleno en el centro y cierra la masa alrededor. Aplana con cuidado hasta formar una tortita de 1 cm, sellando cualquier grieta.",
+"Calienta una plancha o sartén a fuego medio y cocina las pupusas 4–5 minutos por lado, hasta que estén doradas y el queso del interior se haya fundido. Sirve calientes."
+],
+"pao-queijo":[
+"Precalienta el horno a 190 °C y forra una bandeja con papel de horno. Calienta la leche con una pizca de sal hasta que esté a punto de hervir; retira del fuego.",
+"Coloca el almidón de tapioca en un cuenco resistente al calor. Vierte la leche caliente poco a poco mientras mezclas; deja templar hasta que puedas tocar la masa sin quemarte.",
+"Incorpora los huevos uno a uno y después el queso rallado. Mezcla hasta obtener una masa pegajosa y homogénea; si está demasiado blanda, refrigera 15 minutos.",
+"Con las manos ligeramente húmedas forma bolas pequeñas y colócalas separadas en la bandeja. Hornea 18–25 minutos, hasta que se inflen y estén ligeramente doradas. Sirve tibias."
+],
+"mac-cheese":[
+"Pon una olla con abundante agua a hervir. Añade sal y cuece la pasta hasta que quede un minuto menos que el tiempo indicado en el paquete. Reserva una taza del agua y escurre.",
+"En una olla aparte derrite la mantequilla a fuego medio. Añade la harina y remueve 1–2 minutos para cocinarla sin dorarla. Vierte la leche poco a poco, batiendo para evitar grumos.",
+"Cocina la bechamel 4–6 minutos, removiendo, hasta que espese y cubra ligeramente la cuchara. Retira del fuego y añade el queso rallado en tandas, mezclando hasta fundir.",
+"Incorpora la pasta y mezcla. Añade un poco del agua reservada si la salsa queda demasiado espesa. Prueba, ajusta sal y pimienta y sirve caliente."
+]
+});
+
 export const expandedRecipes=dishes.map(([id,name,country,category,meal,time,ingredientText,kind],index)=>{
  const names=ingredientText.split(",");
  return {id,name,country,category,meal,time,difficulty:time>90?"Alta":time>40?"Media":"Fácil",budget:time<60,emoji:emoji[names[0]]||"🍽️",description:({"albondigas-tomate":"Albóndigas tiernas cocinadas en una salsa de tomate y cebolla hecha en casa.","pollo-guisado-patatas":"Pollo dorado y guisado lentamente con patatas, zanahoria y un sofrito sencillo.","judias-patata-huevo":"Verduras cocidas con un refrito suave de ajo y huevo: comida cotidiana y económica.","pasta-verduras":"Macarrones con verduras de sartén y una salsa ligera de tomate.","crema-calabacin":"Crema suave de calabacín y patata, sin técnicas complicadas ni ingredientes difíciles.","arroz-cubana":"Arroz blanco con tomate casero y huevo frito, un clásico sencillo de diario.","tortilla-calabacin":"Tortilla jugosa de calabacín y cebolla, hecha en una sola sartén.","patatas-pobres":"Patatas, cebolla y pimiento cocinados lentamente hasta quedar tiernos y sabrosos.","sopa-pollo-casera":"Caldo casero con pollo, patata y zanahoria, sencillo y reconfortante.","arroz-verduras-casero":"Arroz de cazuela con verduras habituales y un sofrito casero."}[id]||"Preparación casera de "+country+" con ingredientes cotidianos y pasos sencillos."),ingredients:names,amounts:Object.fromEntries(names.map((n,i)=>[n,amount(n)])),steps:recipeSpecificSteps[id]||steps[kind],servings:4,image:({"lentejas-caseras-verduras":"./assets/recipes/lentejas-caseras-con-verduras.jpg","pollo-sudado-colombiano":"./assets/recipes/pollo-sudado-colombiano.jpg","carne-molida-papas":"./assets/recipes/carne-molida-con-papas.jpg","huevos-pericos":"./assets/recipes/huevos-pericos.jpg","kotlet-mielony":"./assets/recipes/kotlet-mielony-polaco.jpg","sopa-tomate-arroz":"./assets/recipes/sopa-de-tomate-con-arroz.jpg","albondigas-tomate":"https://cdn.pixabay.com/photo/2015/02/08/10/31/albondigas-628290_1280.jpg","arroz-cubana":"./assets/recipes/arroz-a-la-cubana.jpg","crema-calabacin":"./assets/recipes/crema-de-calabacin.jpg","pasta-verduras":"./assets/recipes/macarrones-con-verduras.jpg","judias-patata-huevo":"./assets/recipes/judias-verdes-con-patatas-y-huevo.jpg","tortilla-calabacin":"./assets/recipes/tortilla-de-calabacin.jpg","patatas-pobres":"./assets/recipes/patatas-a-lo-pobre.jpg","sopa-pollo-casera":"./assets/recipes/sopa-casera-de-pollo.jpg","arroz-verduras-casero":"./assets/recipes/arroz-con-verduras-hd.jpg"})[id]||("https://que-cocino-hoy-ai.cze-amigo-hever.workers.dev/recipe-images/"+id+"?v=4")};
