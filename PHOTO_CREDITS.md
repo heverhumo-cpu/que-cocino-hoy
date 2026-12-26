@@ -47,3 +47,19 @@ Las fotografías se sirven desde los CDN de sus respectivas plataformas. La disp
 | Bigos polaco | Anh Nguyen | https://www.pexels.com/photo/traditional-polish-bread-bowl-bigos-in-breslau-37645620/ | Pexels License | 2000 × 3000 |
 | Gołąbki | José Antonio Otegui Auzmendi | https://www.pexels.com/photo/delicious-stuffed-cabbage-rolls-with-sauce-31372400/ | Pexels License | 6720 × 4480 |
 | Pierogi polacos (nueva selección) | Anh Nguyen | https://www.pexels.com/photo/plate-of-traditional-polish-pierogi-with-garnish-37616031/ | Pexels License | 4996 × 6245 |
+
+
+## Segunda tanda de fotografías Pexels verificadas
+
+| Receta | Fotógrafo | Fuente | Licencia | Resolución publicada |
+|---|---|---|---|---|
+| Żurek polaco | Rafał Nawrocki | https://www.pexels.com/photo/overhead-shot-of-a-soup-dish-8878618/ | Pexels License | 2736 × 3648 |
+| Placki ziemniaczane | Anh Nguyen | https://www.pexels.com/photo/polish-potato-pancakes-with-sour-cream-37645636/ | Pexels License | 2400 × 3000 |
+| Carbonara | Nadin Sh | https://www.pexels.com/photo/spaghetti-carbonara-on-a-plate-19062760/ | Pexels License | 6336 × 8448 |
+| Merluza en salsa verde | Ali Akdemir | https://www.pexels.com/photo/gourmet-fish-dish-with-vibrant-green-sauce-30240460/ | Pexels License | 4001 × 6002 |
+| Tajín de pollo | zhor abdellkader | https://www.pexels.com/photo/exquisite-moroccan-meal-with-chicken-tagine-36939716/ | Pexels License | 3024 × 4032 |
+| Pollo a la parmesana | Zak H | https://www.pexels.com/photo/delicious-italian-chicken-parmesan-dish-on-plate-36872654/ | Pexels License | Resolución no indicada en ficha |
+| Ceviche peruano | Nano Erdozain | https://www.pexels.com/photo/exquisite-peruvian-ceviche-on-decorative-plate-31495669/ | Pexels License | 6000 × 4000 |
+| Gazpacho | Firefly | https://www.pexels.com/photo/delicious-gazpacho-soup-with-croutons-37273396/ | Pexels License | 2304 × 3308 |
+| Sopa de tomate polaca | Jitendra Tamang | https://www.pexels.com/photo/traditional-polish-tomato-soup-with-noodles-34323310/ | Pexels License | 4592 × 3448 |
+| Pollo guisado con verduras | Muhammad Khawar Nazir | https://www.pexels.com/photo/delicious-spicy-chicken-stew-with-vegetables-35156477/ | Pexels License | 4000 × 2252 |
