@@ -125,3 +125,17 @@
 .install-dialog .primary-button{width:100%;margin-top:8px}
 .share-symbol{display:inline-grid;place-items:center;border:1.5px solid currentColor;border-radius:5px;width:19px;height:21px;font-weight:800;line-height:1;color:#526b9b}
 @media(max-width:420px){.install-dialog{padding:23px;border-radius:21px}.install-dialog h2{font-size:21px}}
+
+/* Individual baby recipe detail */
+.baby-recipe-card [data-baby-detail]{border:0;background:var(--green);color:#fff;border-radius:12px;padding:11px 15px;font-weight:700;margin-top:8px}
+.baby-recipe-dialog .baby-detail-image{height:clamp(220px,38vh,390px)}
+.baby-recipe-dialog .baby-detail-image img{object-fit:cover}
+.baby-detail-content{max-width:820px;margin:0 auto;padding-bottom:calc(50px + env(safe-area-inset-bottom))}
+.baby-detail-facts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin:20px 0;padding:14px;background:#eef3e7;border-radius:14px}
+.baby-detail-facts span{display:flex;flex-direction:column;gap:5px;color:var(--green-dark);font-size:13px}
+.baby-detail-facts b{font-size:10px;text-transform:uppercase;letter-spacing:1px;color:#718071}
+.baby-detail-steps li{padding:10px 0;border-bottom:1px solid var(--line);line-height:1.6}
+.baby-detail-safety{background:#fff5e6;border:1px solid #f1dfbf;border-radius:15px;padding:16px;margin-top:22px}
+.baby-detail-safety b{color:#855b25}
+.baby-detail-safety p{margin:8px 0 0;line-height:1.6;color:#695c49;font-size:13px}
+@media(max-width:600px){.baby-detail-facts{grid-template-columns:1fr}.baby-recipe-dialog .baby-detail-image{height:240px}}
