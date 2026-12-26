@@ -84,7 +84,15 @@ Se mantienen los créditos de los autores y las condiciones de atribución y com
 ## Ampliación del recetario (diciembre de 2026)
 
 - Catálogo ampliado a más de 100 recetas caseras de distintas cocinas y países, con desayuno, almuerzo, cena, sopas, acompañamientos, panes y postres.
-- Cada receta tiene un identificador de imagen propio. El Worker de Cloudflare Workers AI genera la fotografía con FLUX.1 Schnell usando el nombre concreto del plato y una instrucción para respetar sus ingredientes y presentación.
+- El catálogo conserva imágenes de respaldo para las recetas aún no revisadas. Se está sustituyendo progresivamente ese material por fotografías gastronómicas reales, seleccionadas por coincidencia con el plato y procedentes de bancos con licencia gratuita.
 - El módulo independiente Pequeños Comensales incorpora 30 ideas para 6–8, 9–11 y 12–24 meses, con preparación a cuchara y BLW cuando corresponde, advertencias de textura, alérgenos y supervisión.
 - Las imágenes infantiles se generan con una indicación visual específica para mostrar purés, machacados o alimentos blandos apropiados al plato descrito.
 - Las fotografías se sirven desde el Worker con caché de larga duración; no se publican claves de IA en el frontend.
+
+
+## Fotografías reales seleccionadas (diciembre de 2026)
+
+- Se incorporó un catálogo independiente en `data/recipe-photos.js` que sustituye la imagen de respaldo solo cuando existe una fotografía real seleccionada para esa receta.
+- La primera selección incluye 15 recetas: arroz con pollo, pasta con tomate, tortilla española, lentejas, tortitas de plátano, bandeja paisa, salmón al horno, sopa de verduras, pollo guisado, arepas de queso, minestrone, pierogi, lasaña, arroz frito y empanadas.
+- Se muestran créditos del fotógrafo en la ficha de receta y se documentan fuente y licencia en `PHOTO_CREDITS.md`.
+- Las fotos proceden de Pexels, Pixabay y Unsplash. El resto del catálogo se revisará por tandas; no se asigna una foto genérica a un plato que no corresponda.
