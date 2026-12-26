@@ -42,9 +42,10 @@ function formatQuantity(value){
 export function formatRecipeAmount(amount,name,servings=2,baseServings=2){
   let text=String(amount||"Al gusto").trim();
   const factor=Math.max(0.25,Math.min(10,Number(servings)||2))/(Number(baseServings)||2);
-  const match=text.match(/^(\d+(?:[.,]\d+)?|½|¼|¾)(?=\s|$)/);
+  const match=text.match(/^(\d+(?:[.,]\d+)?(?:[½¼¾])?|½|¼|¾)(?=\s|$)/);
   if(match){
-    const raw=FRACTIONS[match[1]]??Number(match[1].replace(",","."));
+    const mixed=match[1].match(/^(\d+)([½¼¾])$/);
+    const raw=mixed?Number(mixed[1])+FRACTIONS[mixed[2]]:(FRACTIONS[match[1]]??Number(match[1].replace(",",".")));
     text=formatQuantity(raw*factor)+text.slice(match[0].length);
   }
   const adjective=text.match(/^(\d+(?:[,.]\d+)?|½|¼|¾)\s+(grande|grandes|mediana|mediano|medianas|medianos|pequeña|pequeño|pequeñas|pequeños)(\s*\([^)]*\))?$/i);
