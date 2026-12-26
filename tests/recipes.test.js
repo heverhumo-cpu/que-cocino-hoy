@@ -114,16 +114,16 @@ test("visible expanded recipes never reuse generic cooking templates",()=>{
 
 test("recipe instructions do not use key vegetables absent from the ingredient list",()=>{
  const checks=[
-  [/\\bberenjen(?:a|as)\\b/i,"Berenjena"],
-  [/\\bcalabac(?:ín|ines)\\b/i,"Calabacín"],
-  [/\\bpepino(?:s)?\\b/i,"Pepino"],
-  [/\\baguacate(?:s)?\\b/i,"Aguacate"],
-  [/\\bzanahoria(?:s)?\\b/i,"Zanahoria"],
-  [/\\bpimiento(?:s)?\\b/i,"Pimiento"],
-  [/\\bguisantes\\b/i,"Guisantes"],
-  [/\\bespinaca\\b/i,"Espinaca"],
-  [/\\bchampiñones\\b/i,"Champiñones"],
-  [/\\bpatata(?:s)?\\b/i,"Patata"]
+  [/\bberenjen(?:a|as)\b/i,"Berenjena"],
+  [/\bcalabac(?:ín|ines)\b/i,"Calabacín"],
+  [/\bpepino(?:s)?\b/i,"Pepino"],
+  [/\baguacate(?:s)?\b/i,"Aguacate"],
+  [/\bzanahoria(?:s)?\b/i,"Zanahoria"],
+  [/\bpimiento(?:s)?\b/i,"Pimiento"],
+  [/\bguisantes\b/i,"Guisantes"],
+  [/\bespinaca\b/i,"Espinaca"],
+  [/\bchampiñones\b/i,"Champiñones"],
+  [/\bpatata(?:s)?\b/i,"Patata"]
  ];
  for(const recipe of recipes){
   const text=recipe.steps.join(" ");
