@@ -2,6 +2,7 @@ import test from "node:test";
 import assert from "node:assert/strict";
 import { recipes as baseRecipes, ingredients as baseIngredients, categories as baseCategories } from "../data/recipes.js";
 import { expandedRecipes, expandedIngredients, expandedCategories } from "../data/recipes-expanded.js";
+import { recipePhotos } from "../data/recipe-photos.js";
 const recipes=[...baseRecipes,...expandedRecipes];
 const ingredients=[...baseIngredients,...expandedIngredients];
 const categories=[...baseCategories,...expandedCategories];
@@ -36,10 +37,16 @@ test("the pantry has recipes that need only chicken and potatoes", () => {
   );
   assert.ok(simple.length >= 2, "Chicken and potatoes alone should produce complete recipe ideas");
 });
-test("every recipe has its own generated food image endpoint", () => {
-  const urls = recipes.map(recipe => recipe.image);
-  assert.ok(urls.every(url => url && url.includes("/recipe-images/")));
-  assert.equal(new Set(urls).size, urls.length, "Each recipe must use its own image endpoint");
+test("every recipe has an image and curated photo credits point to real catalog entries", () => {
+  assert.ok(recipes.every(recipe => typeof recipe.image === "string" && recipe.image.length > 0));
+  const recipeIds = new Set(recipes.map(recipe => recipe.id));
+  for (const [id, photo] of Object.entries(recipePhotos)) {
+    assert.ok(recipeIds.has(id), `Photo mapping ${id} must reference a recipe`);
+    assert.ok(photo.url.startsWith("https://"));
+    assert.ok(photo.source.startsWith("https://"));
+    assert.ok(photo.credit && photo.license);
+  }
+  assert.ok(Object.keys(recipePhotos).length >= 10, "Keep a useful set of curated real photos");
 });
 
 import { babyRecipes } from "../data/baby-food.js";
@@ -79,7 +86,7 @@ test("every recipe ingredient has a defined amount and specific cooking steps",(
     for(const name of recipe.ingredients)assert.ok(recipe.amounts[name],recipe.name+" is missing an amount for "+name);
     assert.ok(Array.isArray(recipe.steps)&&recipe.steps.length>=3,recipe.name+" needs complete steps");
     assert.ok(recipe.steps.every(step=>typeof step==="string"&&step.trim().length>=20),recipe.name+" has an incomplete step");
-    assert.ok(recipe.image&&recipe.image.includes("/recipe-images/"),recipe.name+" is missing its recipe image");
+    assert.ok(recipe.image && typeof recipe.image === "string",recipe.name+" is missing its recipe image");
   }
 });
 test("ingredient quantities scale from each recipe's own serving base and read naturally",()=>{
