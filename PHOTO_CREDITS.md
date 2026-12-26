@@ -100,3 +100,11 @@ Las fotografías se sirven desde los CDN de sus respectivas plataformas. La disp
 | Pan de banano | alleksana | https://www.pexels.com/photo/bananas-and-banana-bread-4114142/ | Pexels License | 3957 × 5936 |
 | Ñoquis de patata | Maria Bortolotto | https://www.pexels.com/photo/tasty-gnocchi-with-tomatoes-and-herbs-on-plate-6240973/ | Pexels License | 6533 × 4355 |
 | Brownies | Bethany Hicks | https://www.pexels.com/photo/close-up-shot-of-brownies-14576527/ | Pexels License | 2000 × 3000 |
+
+## Séptima tanda: cocina asiática, mexicana y griega
+
+| Receta | Fotógrafo | Fuente | Licencia | Resolución publicada |
+|---|---|---|---|---|
+| Rollitos vietnamitas | Chopsticks and Coffee | https://www.pexels.com/photo/spring-rolls-in-close-up-shot-9109745/ | Pexels License | 3456 × 5011 |
+| Moussaka griega | Nano Erdozain | https://www.pexels.com/photo/delicious-homemade-eggplant-moussaka-on-plate-29535638/ | Pexels License | 5430 × 6788 |
+| Tacos de pollo | ROMAN ODINTSOV | https://www.pexels.com/photo/mexican-tacos-4958645/ | Pexels License | 6000 × 4000 |
