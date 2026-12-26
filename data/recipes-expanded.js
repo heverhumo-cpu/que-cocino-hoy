@@ -27,7 +27,7 @@ const dishes = [
 ["golabki","Gołąbki (rollitos polacos de repollo)","Polonia","Polacas","Almuerzo",80,"Repollo,Carne molida,Arroz,Tomate,Cebolla","stew"],
 ["goulash","Goulash húngaro","Hungría","Europeas","Almuerzo",100,"Carne de res,Patata,Pimiento,Cebolla,Ajo,Tomate","stew"],
 ["schnitzel","Schnitzel de pollo","Austria","Europeas","Almuerzo",30,"Pollo,Huevos,Harina,Pan,Limón","fry"],
-["ratatouille","Ratatouille provenzal","Francia","Europeas","Cena",45,"Calabacín,Tomate,Pimiento,Cebolla,Ajo","bake"],
+["ratatouille","Ratatouille provenzal","Francia","Europeas","Cena",55,"Berenjena,Calabacín,Tomate,Pimiento,Cebolla,Ajo","bake"],
 ["quiche-verduras","Quiche casera de verduras","Francia","Europeas","Cena",55,"Harina,Huevos,Leche,Queso,Espinaca,Cebolla","bake"],
 ["crepes","Crepes caseros","Francia","Desayunos","Desayuno",25,"Harina,Leche,Huevos,Mantequilla","pancake"],
 ["fish-pie","Pastel británico de pescado","Reino Unido","Europeas","Cena",55,"Pescado blanco,Patata,Leche,Mantequilla,Guisantes","bake"],
@@ -474,6 +474,15 @@ Object.assign(recipeSpecificSteps,{
 ]
 });
 
+Object.assign(recipeSpecificSteps,{
+"ratatouille":[
+"Lava la berenjena, el calabacín, los tomates y el pimiento. Corta la berenjena y el calabacín en rodajas o medias lunas de grosor parecido; corta los tomates en dados, el pimiento en tiras y la cebolla en plumas. Pica el ajo.",
+"Calienta una cucharada de aceite de oliva en una cazuela amplia. Dora la berenjena por tandas durante 3–4 minutos y retírala; añade un poco más de aceite si hace falta. Repite con el calabacín para que las verduras se doren en vez de cocerse amontonadas.",
+"En la misma cazuela sofríe la cebolla y el pimiento 5–6 minutos. Añade el ajo y remueve 30 segundos. Incorpora el tomate y cocina 8–10 minutos, hasta que suelte el líquido y se forme una salsa espesa.",
+"Devuelve la berenjena y el calabacín a la cazuela. Mezcla con cuidado, tapa parcialmente y cocina a fuego bajo 15–20 minutos, removiendo suavemente una o dos veces, hasta que todas las verduras estén tiernas pero mantengan su forma.",
+"Prueba y ajusta la sal y la pimienta. Deja reposar 5 minutos antes de servir. La ratatouille debe quedar jugosa y con las verduras reconocibles, no convertida en puré."
+]
+});
 const recipeAmountOverrides={
  "gazpacho-andaluz":{"Limón":"2 cucharadas de zumo"},
  "souvlaki-pollo":{"Limón":"1 unidad (zumo y ralladura)"},
