@@ -51,8 +51,10 @@ export function formatRecipeAmount(amount,name,servings=2,baseServings=2){
   const adjective=text.match(/^(\d+(?:[,.]\d+)?|½|¼|¾)\s+(grande|grandes|mediana|mediano|medianas|medianos|pequeña|pequeño|pequeñas|pequeños)(\s*\([^)]*\))?$/i);
   if(adjective){
     const noun=String(name).toLocaleLowerCase("es");
-    const gendered=adjective[2].toLowerCase();
-    return adjective[1]+" "+noun+" "+gendered+(adjective[3]||"");
+    const qty=Number(adjective[1].replace(",",".")) || (FRACTIONS[adjective[1]] ?? 0);
+    const plural=qty!==1;
+    const forms={grande:plural?"grandes":"grande",grandes:"grandes",mediana:plural?"medianas":"mediana",medianas:"medianas",mediano:plural?"medianos":"mediano",medianos:"medianos",pequeña:plural?"pequeñas":"pequeña",pequeñas:"pequeñas",pequeño:plural?"pequeños":"pequeño",pequeños:"pequeños"};
+    return adjective[1]+" "+noun+" "+(forms[adjective[2].toLowerCase()]||adjective[2])+(adjective[3]||"");
   }
   if(/^\d+(?:[,.]\d+)?$|^[½¼¾]$/.test(text))return text+" "+String(name).toLocaleLowerCase("es");
   if(/\b(taza|tazas|cucharada|cucharadas|cucharadita|cucharaditas|gramos?|kg|ml|litros?|diente|dientes|rebanadas?|filetes?|unidades?|puñados|lonchas|tortillas|raciones)\b/i.test(text))return text+" de "+String(name).toLocaleLowerCase("es");
