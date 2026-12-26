@@ -113,3 +113,15 @@
 .locale-hint,.locale-status{font-size:12px;line-height:1.55;color:#778078}
 .locale-settings .primary-button{margin-top:5px}
 @media(max-width:520px){.locale-grid{grid-template-columns:1fr}.locale-settings{padding:17px}}
+
+/* Ayuda de instalación para iPhone y iPad */
+.install-dialog{width:min(440px,calc(100% - 32px));max-width:440px;border:0;border-radius:24px;padding:28px;background:#fff;color:var(--ink);box-shadow:0 24px 80px #1c302c35}
+.install-dialog::backdrop{background:rgba(20,35,27,.58);backdrop-filter:blur(3px)}
+.install-dialog-icon{width:54px;height:54px;border-radius:17px;background:#edf3e5;display:grid;place-items:center;font-size:27px;margin-bottom:16px}
+.install-dialog h2{font-size:23px;line-height:1.2;margin:0 0 16px}
+.install-dialog p,.install-dialog li{font-size:14px;line-height:1.6;color:#627064}
+.install-dialog ol{padding-left:22px;display:grid;gap:11px;margin:0 0 15px}
+.install-dialog li strong{color:var(--green-dark)}
+.install-dialog .primary-button{width:100%;margin-top:8px}
+.share-symbol{display:inline-grid;place-items:center;border:1.5px solid currentColor;border-radius:5px;width:19px;height:21px;font-weight:800;line-height:1;color:#526b9b}
+@media(max-width:420px){.install-dialog{padding:23px;border-radius:21px}.install-dialog h2{font-size:21px}}
