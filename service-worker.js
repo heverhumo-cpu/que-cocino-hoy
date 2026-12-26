@@ -1,5 +1,5 @@
-const CACHE_NAME = "que-cocino-hoy-v71";
-const APP_SHELL = ["./","./index.html","./css/styles.css","./js/app.js","./js/locale.js","./js/recipe-matching.js","./js/kitchen-lab.js","./js/baby-food.js","./data/recipes.js","./data/recipes-expanded.js","./data/recipe-photos.js?v=26","./data/recipe-curation.js?v=2","./manifest.json","./assets/icon.svg","./assets/food-ingredients-recipes.webp","./assets/food-world-recipes.webp","./assets/infant-choking-first-aid.svg"];
+const CACHE_NAME = "que-cocino-hoy-v72";
+const APP_SHELL = ["./","./index.html","./css/styles.css","./js/app.js","./js/locale.js","./js/recipe-matching.js","./js/kitchen-lab.js","./js/baby-food.js","./data/recipes.js","./data/recipes-expanded.js","./data/recipe-photos.js?v=27","./data/recipe-curation.js?v=2","./manifest.json","./assets/icon.svg","./assets/food-ingredients-recipes.webp","./assets/food-world-recipes.webp","./assets/infant-choking-first-aid.svg"];
 
 self.addEventListener("install", event => {
   event.waitUntil(caches.open(CACHE_NAME).then(cache => cache.addAll(APP_SHELL)));
@@ -14,7 +14,7 @@ self.addEventListener("activate", event => {
 self.addEventListener("fetch", event => {
   if (event.request.method !== "GET") return;
   const url = new URL(event.request.url);
-  const photoHost = ["images.pexels.com","images.unsplash.com","cdn.pixabay.com"].includes(url.hostname);
+  const photoHost = ["images.pexels.com","images.unsplash.com","cdn.pixabay.com","upload.wikimedia.org"].includes(url.hostname);
   if (url.origin !== self.location.origin) {
     if (!photoHost || !/\.(?:jpe?g|png|webp)$/i.test(url.pathname)) return;
     event.respondWith(caches.open(CACHE_NAME).then(async cache => {
