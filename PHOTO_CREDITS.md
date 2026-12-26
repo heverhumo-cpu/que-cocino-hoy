@@ -158,3 +158,13 @@ Las fotografías se sirven desde los CDN de sus respectivas plataformas. La disp
 |---|---|---|---|---|
 | Ensalada de quinoa | Karen Laårk Boshoff | https://www.pexels.com/photo/quinoa-salad-on-ceramic-bowl-9893176/ | Pexels License | 4272 × 2848 |
 | Macarrones con queso | Ronmar Lacamiento | https://www.pexels.com/photo/close-up-photography-of-baked-mac-806357/ | Pexels License | 4928 × 3264 |
+
+
+## Decimocuarta tanda: cocina casera y colombiana
+
+| Receta | Fotógrafo | Fuente | Licencia | Resolución publicada |
+|---|---|---|---|---|
+| Frijoles guisados con carne | Boryslav Shoot | https://www.pexels.com/photo/baked-beans-with-meat-19870148/ | Pexels License | 2761 × 4157 |
+| Huevos pericos | Markus Winkler | https://www.pexels.com/photo/delicious-homemade-scrambled-eggs-with-tomatoes-30855418/ | Pexels License | No indicada en ficha consultada |
+| Kotlet mielony | Rafał Nawrocki | https://www.pexels.com/photo/grilled-meat-with-sauce-and-potato-wedges-on-white-ceramic-plate-8878345/ | Pexels License | 1920 × 2560 |
+| Sancocho de pollo (referencia visual de sopa de pollo con maíz) | Nano Erdozain | https://www.pexels.com/photo/delicious-chicken-soup-with-corn-and-vegetables-29538430/ | Pexels License | 6000 × 7500 |
