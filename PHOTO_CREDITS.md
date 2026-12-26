@@ -108,3 +108,12 @@ Las fotografías se sirven desde los CDN de sus respectivas plataformas. La disp
 | Rollitos vietnamitas | Chopsticks and Coffee | https://www.pexels.com/photo/spring-rolls-in-close-up-shot-9109745/ | Pexels License | 3456 × 5011 |
 | Moussaka griega | Nano Erdozain | https://www.pexels.com/photo/delicious-homemade-eggplant-moussaka-on-plate-29535638/ | Pexels License | 5430 × 6788 |
 | Tacos de pollo | ROMAN ODINTSOV | https://www.pexels.com/photo/mexican-tacos-4958645/ | Pexels License | 6000 × 4000 |
+
+## Octava tanda: platos caseros y sopas
+
+| Receta | Fotógrafo | Fuente | Licencia | Resolución publicada |
+|---|---|---|---|---|
+| Albóndigas en tomate | ERIVELTO Martins | https://www.pexels.com/photo/delicious-meatballs-in-rich-tomato-sauce-34314421/ | Pexels License | 2872 × 2200 |
+| Crema de calabaza | AISHA SHAH | https://www.pexels.com/photo/creamy-pumpkin-soup-with-croutons-in-white-bowl-33212632/ | Pexels License | 3024 × 4032 |
+| Pollo cremoso con champiñones | Mahmoud Salem | https://www.pexels.com/photo/delicious-creamy-mushroom-chicken-dish-31233887/ | Pexels License | 5000 × 3333 |
+| Sopa de lentejas | Snappr | https://www.pexels.com/photo/warm-and-hearty-lentil-soup-in-terra-cotta-bowl-29850843/ | Pexels License | 3595 × 2400 |
