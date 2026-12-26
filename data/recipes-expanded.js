@@ -442,6 +442,18 @@ Object.assign(recipeSpecificSteps,{
 "Incorpora los huevos uno a uno y después el queso rallado. Mezcla hasta obtener una masa pegajosa y homogénea; si está demasiado blanda, refrigera 15 minutos.",
 "Con las manos ligeramente húmedas forma bolas pequeñas y colócalas separadas en la bandeja. Hornea 18–25 minutos, hasta que se inflen y estén ligeramente doradas. Sirve tibias."
 ],
+"miso-soup":[
+"Prepara el caldo en una olla y caliéntalo a fuego medio. Corta el tofu en cubos de 2 cm y la espinaca en tiras; pica la cebolla fina.",
+"Cuando el caldo esté caliente, añade la cebolla y cocina 4 minutos a hervor suave. Incorpora el tofu y cocina 3 minutos más, sin remover con fuerza para que no se rompa.",
+"Apaga el fuego. Pon la pasta de miso en un cuenco, añade un cucharón de caldo caliente y mezcla hasta disolverla; devuelve esa mezcla a la olla. No hiervas el miso después de incorporarlo.",
+"Añade la espinaca y remueve hasta que se ablande con el calor residual. Prueba antes de añadir sal, porque el miso ya es salado. Sirve de inmediato."
+],
+"gallo-pinto":[
+"Usa arroz blanco ya cocido y frío, y frijoles ya cocidos y escurridos. Pica la cebolla y el pimiento en cubos pequeños; ten todo preparado antes de encender el fuego.",
+"Calienta el aceite en una sartén amplia a fuego medio. Sofríe la cebolla y el pimiento durante 4–5 minutos, hasta que estén tiernos.",
+"Incorpora los frijoles con una o dos cucharadas de su líquido y mezcla con cuidado durante 2 minutos. Añade el arroz frío y separa los granos con una espátula para que se impregnen sin hacerse puré.",
+"Saltea 4–5 minutos hasta que todo esté bien caliente. Prueba y ajusta sal; el gallo pinto debe quedar suelto y húmedo, no caldoso. Sirve caliente."
+],
 "mac-cheese":[
 "Pon una olla con abundante agua a hervir. Añade sal y cuece la pasta hasta que quede un minuto menos que el tiempo indicado en el paquete. Reserva una taza del agua y escurre.",
 "En una olla aparte derrite la mantequilla a fuego medio. Añade la harina y remueve 1–2 minutos para cocinarla sin dorarla. Vierte la leche poco a poco, batiendo para evitar grumos.",
