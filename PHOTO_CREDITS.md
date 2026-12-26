@@ -5,7 +5,6 @@ Las imágenes de este catálogo son fotografías reales seleccionadas para plato
 | Receta | Fotógrafo | Fuente | Licencia indicada |
 |---|---|---|---|
 | Arroz con pollo | Andres Alaniz | https://www.pexels.com/photo/chicken-with-rice-served-on-plate-21821575/ | Pexels License |
-| Pasta con tomate | Oss Leos | https://www.pexels.com/photo/pasta-with-tomato-sauce-on-a-plate-18315986/ | Pexels License |
 | Tortilla española | Agustina Tolosa | https://www.pexels.com/photo/spanish-omelette-on-a-plate-20416752/ | Pexels License |
 | Lentejas | Snappr | https://www.pexels.com/photo/warm-and-hearty-lentil-soup-in-terra-cotta-bowl-29850843/ | Pexels License |
 | Tortitas de plátano | Micheile Henderson | https://www.pexels.com/photo/pancakes-with-bananas-on-top-9428259/ | Pexels License |
