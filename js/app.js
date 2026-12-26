@@ -1,7 +1,8 @@
 import { recipes as baseRecipes, ingredients as baseIngredients, categories as baseCategories } from "../data/recipes.js?v=20";
-import { recipePhotos } from "../data/recipe-photos.js?v=1";
+import { recipePhotos } from "../data/recipe-photos.js?v=2";
 import { expandedRecipes, expandedIngredients, expandedCategories } from "../data/recipes-expanded.js?v=11";
-const recipes=[...baseRecipes,...expandedRecipes];
+import { excludedRecipeIds, curatedRecipes, curatedIngredients } from "../data/recipe-curation.js?v=1";
+const recipes=[...baseRecipes,...expandedRecipes].filter(recipe=>!excludedRecipeIds.has(recipe.id)).concat(curatedRecipes);
 recipes.forEach(recipe => { const photo = recipePhotos[recipe.id]; if (photo) { recipe.image = photo.url; recipe.photoCredit = photo; } });
 // Recomendaciones de portada: selección variada por sesión, no las tres primeras del catálogo.
 function chooseHomeFeatured(){
@@ -18,7 +19,7 @@ function chooseHomeFeatured(){
   return chosen;
 }
 const homeFeatured=chooseHomeFeatured();
-const ingredients=[...baseIngredients,...expandedIngredients.filter(x=>!baseIngredients.some(y=>y.name===x.name))];
+const ingredients=[...baseIngredients,...expandedIngredients,...curatedIngredients].filter((x,i,a)=>a.findIndex(y=>y.name===x.name)===i);
 const categories=[...baseCategories,...expandedCategories.filter(x=>!baseCategories.some(y=>y.name===x.name))];
 import { normalizeIngredient, scoreRecipe as scorePantryRecipe, rankRecipes, formatRecipeAmount } from "./recipe-matching.js";
 
