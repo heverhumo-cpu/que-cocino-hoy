@@ -1,5 +1,5 @@
 const pexels = (id, slug, credit, source) => ({
- url: "https://images.pexels.com/photos/" + id + "/pexels-photo-" + id + "/" + slug + ".jpeg?auto=compress&dpr=1&h=750&w=1260",
+ url: "https://images.pexels.com/photos/" + id + "/pexels-photo-" + id + ".jpeg?auto=compress&cs=tinysrgb&w=1600",
  credit, source, license: "Pexels License — uso gratuito."
 });
 export const recipePhotos = {
@@ -35,4 +35,14 @@ export const recipePhotos = {
  "bigos": {url:"https://images.pexels.com/photos/37645620/pexels-photo-37645620.jpeg?auto=compress&cs=tinysrgb&w=1600",credit:"Anh Nguyen",source:"https://www.pexels.com/photo/traditional-polish-bread-bowl-bigos-in-breslau-37645620/",license:"Pexels License — uso gratuito."},
  "golabki": {url:"https://images.pexels.com/photos/31372400/pexels-photo-31372400.jpeg?auto=compress&cs=tinysrgb&w=1600",credit:"José Antonio Otegui Auzmendi",source:"https://www.pexels.com/photo/delicious-stuffed-cabbage-rolls-with-sauce-31372400/",license:"Pexels License — uso gratuito."},
  "kotlet-schabowy": {url:"https://images.pexels.com/photos/8998352/pexels-photo-8998352.jpeg?auto=compress&cs=tinysrgb&w=1600",credit:"Labskiii",source:"https://www.pexels.com/photo/sliced-breaded-pork-on-a-chopping-board-8998352/",license:"Pexels License — uso gratuito."}
+ "zurek": {url:"https://images.pexels.com/photos/8878618/pexels-photo-8878618.jpeg?cs=srgb&dl=pexels-rafal-nawrocki-80197728-8878618.jpg&fm=jpg",credit:"Rafał Nawrocki",source:"https://www.pexels.com/photo/overhead-shot-of-a-soup-dish-8878618/",license:"Pexels License — uso gratuito."},
+ "placki-ziemniaczane": {url:"https://images.pexels.com/photos/37645636/pexels-photo-37645636.png?cs=srgb&dl=pexels-anh-nguyen-517648218-37645636.jpg&fm=jpg",credit:"Anh Nguyen",source:"https://www.pexels.com/photo/polish-potato-pancakes-with-sour-cream-37645636/",license:"Pexels License — uso gratuito."},
+ "carbonara": {url:"https://images.pexels.com/photos/19062760/pexels-photo-19062760.jpeg?cs=srgb&dl=pexels-nadin-sh-78971847-19062760.jpg&fm=jpg",credit:"Nadin Sh",source:"https://www.pexels.com/photo/spaghetti-carbonara-on-a-plate-19062760/",license:"Pexels License — uso gratuito."},
+ "merluza-verde": {url:"https://images.pexels.com/photos/30240460/pexels-photo-30240460.jpeg?cs=srgb&dl=pexels-ali-akdemir-2055469759-30240460.jpg&fm=jpg",credit:"Ali Akdemir",source:"https://www.pexels.com/photo/gourmet-fish-dish-with-vibrant-green-sauce-30240460/",license:"Pexels License — uso gratuito."},
+ "tajine-pollo": {url:"https://images.pexels.com/photos/36939716/pexels-photo-36939716.jpeg?cs=srgb&dl=pexels-zhor-abdellkader-2157344860-36939716.jpg&fm=jpg",credit:"zhor abdellkader",source:"https://www.pexels.com/photo/exquisite-moroccan-meal-with-chicken-tagine-36939716/",license:"Pexels License — uso gratuito."},
+ "pollo-parmesana": {url:"https://images.pexels.com/photos/36872654/pexels-photo-36872654.jpeg?cs=srgb&dl=pexels-zakh-36872654.jpg&fm=jpg",credit:"Zak H",source:"https://www.pexels.com/photo/delicious-italian-chicken-parmesan-dish-on-plate-36872654/",license:"Pexels License — uso gratuito."},
+ "ceviche": {url:"https://images.pexels.com/photos/31495669/pexels-photo-31495669.jpeg?cs=srgb&dl=pexels-nano-erdozain-120534369-31495669.jpg&fm=jpg",credit:"Nano Erdozain",source:"https://www.pexels.com/photo/exquisite-peruvian-ceviche-on-decorative-plate-31495669/",license:"Pexels License — uso gratuito."},
+ "gazpacho-andaluz": {url:"https://images.pexels.com/photos/37273396/pexels-photo-37273396.jpeg?cs=srgb&dl=pexels-firefly-1587907-37273396.jpg&fm=jpg",credit:"Firefly",source:"https://www.pexels.com/photo/delicious-gazpacho-soup-with-croutons-37273396/",license:"Pexels License — uso gratuito."},
+ "sopa-tomate-arroz": {url:"https://images.pexels.com/photos/34323310/pexels-photo-34323310.jpeg?cs=srgb&dl=pexels-jitendra-tamang-2156673775-34323310.jpg&fm=jpg",credit:"Jitendra Tamang",source:"https://www.pexels.com/photo/traditional-polish-tomato-soup-with-noodles-34323310/",license:"Pexels License — uso gratuito."},
+ "pollo-chilindron": {url:"https://images.pexels.com/photos/35156477/pexels-photo-35156477.jpeg?cs=srgb&dl=pexels-drmkhawarnazir-35156477.jpg&fm=jpg",credit:"Muhammad Khawar Nazir",source:"https://www.pexels.com/photo/delicious-spicy-chicken-stew-with-vegetables-35156477/",license:"Pexels License — uso gratuito."}
 };
