@@ -117,3 +117,11 @@ Las fotografías se sirven desde los CDN de sus respectivas plataformas. La disp
 | Crema de calabaza | AISHA SHAH | https://www.pexels.com/photo/creamy-pumpkin-soup-with-croutons-in-white-bowl-33212632/ | Pexels License | 3024 × 4032 |
 | Pollo cremoso con champiñones | Mahmoud Salem | https://www.pexels.com/photo/delicious-creamy-mushroom-chicken-dish-31233887/ | Pexels License | 5000 × 3333 |
 | Sopa de lentejas | Snappr | https://www.pexels.com/photo/warm-and-hearty-lentil-soup-in-terra-cotta-bowl-29850843/ | Pexels License | 3595 × 2400 |
+
+## Novena tanda: desayunos y cocina asiática
+
+| Receta | Fotógrafo | Fuente | Licencia | Resolución publicada |
+|---|---|---|---|---|
+| Shakshuka | Nunun Dy | https://www.pexels.com/photo/delicious-shakshuka-breakfast-in-skillet-31708382/ | Pexels License | 6144 × 8192 |
+| Sopa miso | makafood | https://www.pexels.com/photo/miso-soup-on-ceramic-bowl-8982387/ | Pexels License | Ficha sin dimensiones visibles |
+| Dumplings chinos | Mackenzie Ryder | https://www.pexels.com/photo/plate-with-dumplings-6440086/ | Pexels License | 5131 × 3421 |
