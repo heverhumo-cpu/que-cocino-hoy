@@ -82,3 +82,12 @@ Las fotografías se sirven desde los CDN de sus respectivas plataformas. La disp
 | Dal tadka | Muhammad Khawar Nazir | https://www.pexels.com/photo/authentic-indian-dal-tadka-in-traditional-bowl-38108860/ | Pexels License | 4000 × 2252 |
 | Cuscús marroquí | BOCHRA bouneb | https://www.pexels.com/photo/traditional-moroccan-couscous-with-lamb-and-vegetables-36916123/ | Pexels License | 4928 × 3264 |
 | Pollo teriyaki | Zak H | https://www.pexels.com/photo/delicious-teriyaki-chicken-with-rice-and-vegetables-39083061/ | Pexels License | 3000 × 4000 |
+
+## Quinta tanda: cocina mediterránea
+
+| Receta | Fotógrafo | Fuente | Licencia | Resolución publicada |
+|---|---|---|---|---|
+| Quiche de espinacas | Nano Erdozain | https://www.pexels.com/photo/delicious-spinach-quiche-with-golden-crust-29538425/ | Pexels License | 5948 × 7434 |
+| Falafel | Nataliya Vaitkevich | https://www.pexels.com/photo/close-up-photo-of-fried-falafels-6275180/ | Pexels License | 3843 × 5764 |
+| Ratatouille | Merve Gülhan | https://www.pexels.com/photo/colorful-ratatouille-in-rustic-baking-dish-36863876/ | Pexels License | 2268 × 4032 |
+| Souvlaki griego | nikos apostolopoulos | https://www.pexels.com/photo/food-on-plat-17849254/ | Pexels License | 3871 × 6000 |
