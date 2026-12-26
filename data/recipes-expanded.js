@@ -220,6 +220,202 @@ recipeSpecificSteps["miso-soup"]=[
  "Apaga el fuego. Incorpora la mezcla de miso disuelto y remueve hasta integrarla. No hiervas la sopa después de añadir el miso, para conservar su aroma. Prueba antes de agregar sal, porque el miso ya es salado, y sirve inmediatamente."
 ];
 
+
+Object.assign(recipeSpecificSteps,{
+"empanada-gallega":[
+"Precalienta el horno a 190 °C. Corta el pollo en dados pequeños; pica cebolla, pimiento y tomate. Mezcla la harina con una pizca de sal, agua y aceite hasta formar una masa suave; amasa brevemente y deja reposar tapada 20 minutos.",
+"Sofríe la cebolla y el pimiento en una sartén con aceite durante 6 minutos. Añade el tomate y cocina hasta que pierda el exceso de agua. Incorpora el pollo y cocina hasta que alcance 74 °C en el centro. Deja enfriar el relleno.",
+"Divide la masa en dos partes y estira una base fina. Reparte el relleno frío dejando un borde libre. Cubre con la segunda lámina, sella los bordes y haz un pequeño orificio en el centro para que salga el vapor.",
+"Pinta con huevo batido y hornea 30–40 minutos, hasta que la masa esté dorada y cocida por debajo. Deja reposar 10 minutos antes de cortar."
+],
+"pollo-parmesana":[
+"Precalienta el horno a 200 °C. Abre las pechugas de pollo para obtener filetes de grosor uniforme y sécalos. Prepara tres platos: harina, huevo batido y pan rallado.",
+"Pasa el pollo por harina, huevo y pan rallado. Dora los filetes en una sartén con una capa fina de aceite, 2 minutos por lado; no es necesario que se cocinen por completo todavía.",
+"Coloca el pollo en una fuente. Cubre cada filete con tomate triturado o salsa de tomate y queso. Hornea 12–18 minutos, hasta que el centro del pollo alcance 74 °C y el queso esté fundido.",
+"Deja reposar 3 minutos y sirve con un poco más de salsa de tomate. No reutilices platos ni utensilios que hayan tocado pollo crudo."
+],
+"souvlaki-pollo":[
+"Corta el pollo en cubos de 3 cm. Mezcla yogur, zumo de limón, ajo picado, sal y pimienta; incorpora el pollo y refrigera 20–30 minutos. Corta el pepino en dados pequeños para acompañar.",
+"Ensarta el pollo en brochetas, dejando un pequeño espacio entre piezas. Retira el exceso de marinada para que se dore en vez de cocerse al vapor.",
+"Calienta una plancha o sartén a fuego medio-alto con una película de aceite. Cocina las brochetas girándolas cada pocos minutos hasta que el pollo alcance 74 °C en el centro.",
+"Deja reposar 2 minutos y sirve con el pepino y una cucharada de yogur aliñado con limón. Desecha la marinada que estuvo en contacto con el pollo crudo."
+],
+"goulash":[
+"Corta la carne de res en cubos de 3 cm y seca su superficie. Pica la cebolla y el ajo; corta el pimiento y la patata en trozos regulares.",
+"Dora la carne por tandas en una olla con aceite caliente y retírala. Sofríe la cebolla 6 minutos; añade el ajo y el pimiento. Aparta la olla del fuego antes de incorporar pimentón si lo utilizas, para que no se queme.",
+"Devuelve la carne a la olla, añade el tomate y agua o caldo hasta cubrir parcialmente. Tapa y cocina a fuego muy bajo 60–75 minutos, hasta que la carne empiece a ablandarse.",
+"Añade la patata y continúa 20–25 minutos, hasta que esté tierna y la carne se pueda cortar fácilmente. Ajusta sal y pimienta; deja reposar 5 minutos."
+],
+"quiche-verduras":[
+"Precalienta el horno a 180 °C. Mezcla la harina con mantequilla fría en cubos y una pizca de sal hasta obtener migas; añade agua fría poco a poco hasta unir. Estira la masa y forra un molde, pincha la base y refrigera 15 minutos.",
+"Hornea la base cubierta con papel y peso durante 12 minutos; retira el peso y hornea 5 minutos más. Mientras tanto, sofríe cebolla y espinaca hasta que pierdan humedad y deja enfriar.",
+"Bate los huevos con la leche, incorpora el queso rallado y las verduras salteadas. Vierte sobre la base precocida sin llenarla hasta el borde.",
+"Hornea 30–35 minutos, hasta que el centro esté cuajado y la superficie dorada. Reposa 10 minutos antes de cortar para que el relleno se asiente."
+],
+"fish-pie":[
+"Pela y corta las patatas; cuécelas en agua con sal 15–18 minutos, hasta que estén tiernas. Escurre y machaca con mantequilla y parte de la leche hasta obtener un puré suave.",
+"Corta el pescado blanco en trozos grandes y coloca en una fuente apta para horno junto con los guisantes. Calienta el resto de la leche en una olla; espesa con una pequeña mezcla de harina y agua fría, removiendo hasta obtener una salsa ligera.",
+"Vierte la salsa sobre el pescado y los guisantes, mezclando con cuidado para cubrirlos. Extiende el puré de patata por encima y marca la superficie con un tenedor.",
+"Hornea a 190 °C durante 25–30 minutos, hasta que burbujee en los bordes y el pescado esté opaco y se separe en lascas. Deja reposar 5 minutos antes de servir."
+],
+"manti":[
+"Mezcla la harina con agua tibia, una pizca de sal y un poco de huevo si la masa lo necesita. Amasa 8 minutos, tapa y deja reposar 20 minutos. Mezcla la carne molida con cebolla muy picada, sal y pimienta.",
+"Estira la masa muy fina y corta cuadrados pequeños. Coloca una pequeña porción de carne en el centro de cada uno; junta las esquinas y pellizca los bordes para sellar bien.",
+"Coloca los manti en una vaporera aceitada, sin amontonarlos, y cocina al vapor 20–25 minutos, hasta que la carne alcance 71 °C en el centro. También pueden hervirse suavemente en agua, por tandas.",
+"Mezcla el yogur con ajo machacado y una pizca de sal. Sirve los manti calientes cubiertos con el yogur; evita que el yogur hierva para que no se corte."
+],
+"shakshuka-verde":[
+"Lava la espinaca y córtala en tiras. Pica la cebolla y el ajo; ralla o desmenuza el queso. Ten los huevos listos para añadir al final.",
+"Calienta aceite en una sartén amplia. Sofríe la cebolla 4 minutos, añade el ajo 30 segundos y agrega la espinaca por tandas. Cocina hasta que se marchite y pierda el exceso de agua.",
+"Distribuye la mezcla en la sartén y forma pequeños huecos. Casca un huevo en cada hueco, tapa y cocina a fuego bajo hasta que las claras estén cuajadas y las yemas alcancen el punto deseado.",
+"Espolvorea el queso y sirve directamente desde la sartén. Para una cocción más segura, cocina hasta que clara y yema estén firmes."
+],
+"couscous":[
+"Corta la zanahoria y el calabacín en trozos medianos; pica la cebolla. Enjuaga y escurre los garbanzos cocidos. Calienta el caldo en una olla.",
+"Sofríe la cebolla en aceite 4 minutos. Añade la zanahoria y cocina 3 minutos; incorpora el calabacín y los garbanzos. Vierte el caldo, tapa y cocina suavemente hasta que las verduras estén tiernas.",
+"Coloca el cuscús en un cuenco amplio. Vierte encima caldo hirviendo en la proporción indicada en el paquete, tapa y deja hidratar 5 minutos. Separa los granos con un tenedor y un poco de aceite.",
+"Sirve el cuscús como base y reparte encima las verduras, los garbanzos y parte del caldo. Ajusta sal y pimienta."
+],
+"naan":[
+"Mezcla la harina con yogur, leche tibia, levadura si está disponible y una pizca de sal. Amasa 6–8 minutos hasta obtener una masa elástica y ligeramente pegajosa.",
+"Tapa y deja reposar en un lugar templado hasta que aumente de volumen, aproximadamente 45–60 minutos si utilizas levadura. Divide en porciones y forma bolas.",
+"Estira cada bola en un óvalo fino sobre una superficie ligeramente enharinada. Calienta una sartén pesada a fuego alto, sin aceite.",
+"Cocina cada naan 1–2 minutos por lado, hasta que aparezcan burbujas y manchas tostadas. Mantén los panes cubiertos con un paño limpio para que no se resequen."
+],
+"fried-rice":[
+"Utiliza arroz cocido y frío, preferiblemente del día anterior; separa los granos con un tenedor. Corta la zanahoria y la cebolla en cubos pequeños y descongela los guisantes si son congelados.",
+"Calienta un wok o sartén amplia a fuego alto con un poco de aceite. Añade los huevos batidos y remueve hasta que estén cuajados; retíralos a un plato limpio.",
+"Saltea la cebolla y la zanahoria 2–3 minutos. Añade los guisantes y cocina hasta que estén calientes. Incorpora el arroz frío y saltea, separando los grumos, hasta que esté muy caliente.",
+"Devuelve el huevo a la sartén, mezcla y ajusta sal. Sirve enseguida; no uses arroz cocido que haya permanecido a temperatura ambiente durante horas."
+],
+"dumplings":[
+"Pica muy fino el cerdo, el repollo, la cebolla y el ajo. Mezcla el relleno con sal y pimienta hasta que quede uniforme. Mantén el relleno refrigerado mientras preparas las obleas.",
+"Mezcla la harina con agua tibia y una pizca de sal; amasa hasta formar una masa lisa y deja reposar 20 minutos. Estira fina y corta círculos, o utiliza obleas preparadas.",
+"Pon una cucharadita de relleno en cada círculo. Humedece el borde, pliega y presiona firmemente para sellar. No llenes demasiado para evitar que se abran.",
+"Coloca los dumplings en una sartén con un poco de aceite y dóralos por la base. Añade agua hasta cubrir apenas el fondo, tapa y cocina al vapor 6–8 minutos, hasta que el cerdo alcance 71 °C. Destapa y deja evaporar el agua."
+],
+"teriyaki":[
+"Corta el pollo en tiras o cubos uniformes y seca la superficie. Prepara una salsa mezclando salsa de soja, ajo picado, un poco de agua y limón; si no hay azúcar en la lista, no añadas una cantidad obligatoria.",
+"Calienta una sartén a fuego medio-alto con una cucharadita de aceite. Dora el pollo en una sola capa por ambos lados; trabaja en tandas si es necesario.",
+"Vierte la mezcla de soja y ajo. Baja a fuego medio y cocina, volteando el pollo, hasta que alcance 74 °C en el centro y la salsa se reduzca ligeramente y lo cubra.",
+"Sirve el pollo con arroz cocido. Añade unas gotas de limón al final si deseas más acidez y utiliza la salsa de la sartén como acompañamiento."
+],
+"bibimbap":[
+"Prepara el arroz y mantenlo caliente. Corta la zanahoria y los champiñones en tiras; lava la espinaca y escúrrela bien.",
+"Saltea por separado la zanahoria y los champiñones en una sartén con unas gotas de aceite hasta que estén tiernos. Cocina la espinaca brevemente y escúrrela para que no moje el cuenco.",
+"Fríe los huevos en una sartén limpia hasta que las claras estén cuajadas. Si prefieres una cocción completa, tapa la sartén unos segundos para cuajar también la yema.",
+"Reparte el arroz en cuencos y coloca encima, en secciones, zanahoria, espinaca y champiñones. Corona con el huevo y sirve caliente; mezcla justo antes de comer."
+],
+"kimchi-pancake":[
+"Corta el repollo y la cebolla en tiras finas y ralla la zanahoria. Mezcla la harina con huevo y agua poco a poco hasta obtener una masa fluida pero capaz de cubrir las verduras.",
+"Incorpora el repollo, la cebolla y la zanahoria a la masa. Si utilizas kimchi, escúrrelo y córtalo antes de añadirlo; no es imprescindible para esta versión de verduras.",
+"Calienta una sartén amplia con una capa fina de aceite. Extiende la mezcla en una capa fina y uniforme y cocina a fuego medio 3–4 minutos, hasta que la base esté dorada.",
+"Voltea con ayuda de un plato y cocina otros 3–4 minutos. Comprueba que el centro esté hecho y sirve en porciones."
+],
+"pho":[
+"Coloca el pollo en una olla con el caldo, la cebolla cortada por la mitad y el ajo. Lleva a hervor suave, retira la espuma y cocina parcialmente tapado hasta que el pollo alcance 74 °C.",
+"Retira el pollo y cuela el caldo. Desmenuza la carne y devuélvela al caldo; mantén caliente a fuego bajo. Ajusta sal sin dejar que el caldo se reduzca demasiado.",
+"Prepara el arroz o los fideos de arroz según las instrucciones del paquete y escúrrelos. Reparte en cuencos individuales.",
+"Vierte el caldo hirviendo sobre los fideos y el pollo. Sirve inmediatamente; si la receta lleva hierbas frescas o limón como acompañamiento, se añaden al final."
+],
+"spring-rolls":[
+"Cocina el pollo en agua o a la plancha hasta que alcance 74 °C en el centro. Déjalo enfriar y córtalo en tiras finas. Corta la zanahoria y el pepino en bastones y lava y seca la lechuga.",
+"Hidrata una hoja de papel de arroz en agua tibia unos segundos, hasta que esté flexible. Colócala sobre una superficie limpia ligeramente húmeda.",
+"Pon una hoja de lechuga, pollo, zanahoria y pepino en el tercio inferior. Dobla los laterales hacia dentro y enrolla firmemente sin romper el papel. Repite con el resto.",
+"Sirve los rollitos frescos inmediatamente o mantenlos cubiertos con un paño húmedo en refrigeración por poco tiempo. No los dejes a temperatura ambiente."
+],
+"tacos-pollo":[
+"Corta el pollo en tiras finas y sazona con sal y pimienta. Pica el tomate y la cebolla; corta el limón en gajos. Si el maíz está en mazorcas, desgrana o cocina los granos.",
+"Calienta una sartén con un poco de aceite y cocina el pollo por tandas hasta que alcance 74 °C en el centro. Retira a un plato limpio y deja reposar 2 minutos.",
+"Calienta las tortillas de maíz en una sartén seca unos 20–30 segundos por lado, manteniéndolas envueltas en un paño para que sigan flexibles.",
+"Rellena las tortillas con pollo, tomate, cebolla y maíz. Termina con zumo de limón y sirve enseguida."
+],
+"chilaquiles":[
+"Corta las tortillas de maíz en triángulos y dóralas en el horno a 190 °C o fríelas hasta que estén crujientes. Escurre si las fríes.",
+"Prepara la salsa: sofríe tomate y cebolla picados con un poco de aceite hasta que estén blandos; tritura o aplasta hasta obtener una salsa espesa. Ajusta sal.",
+"Vierte la salsa en una sartén y calienta a fuego medio. Añade los totopos y mezcla brevemente para cubrirlos, manteniendo algo de textura crujiente.",
+"Prepara los huevos en una sartén aparte hasta que estén cuajados. Sirve sobre los chilaquiles y termina con queso desmenuzado y cebolla."
+],
+"pico-gallo":[
+"Lava y seca los tomates. Retira el exceso de semillas si tienen mucho líquido y córtalos en cubos pequeños.",
+"Pica la cebolla muy fina y el perejil. Exprime el limón y reserva el zumo.",
+"Mezcla tomate, cebolla y perejil en un cuenco. Añade zumo de limón, sal y pimienta y remueve.",
+"Deja reposar 5–10 minutos en refrigeración para integrar los sabores. Sirve fresco y escurrido si ha soltado demasiado líquido."
+],
+"arepa-rellena":[
+"Mezcla la harina de maíz precocida con leche tibia y una pizca de sal, incorporando el líquido poco a poco hasta obtener una masa suave que no se agriete. Deja reposar 5 minutos.",
+"Divide la masa en bolas y aplana formando discos de 1–1,5 cm. Coloca queso en el centro de cada disco y cubre con un poco más de masa, sellando bien los bordes.",
+"Calienta una plancha o sartén a fuego medio-bajo con una película de aceite. Cocina las arepas 5–7 minutos por lado, girándolas con cuidado para que se doren sin quemarse.",
+"Comprueba que el centro esté caliente y el queso fundido. Deja reposar 2 minutos y sirve."
+],
+"pabellon":[
+"Si utilizas frijoles secos, remójalos y cuécelos hasta que estén tiernos; si son cocidos, escúrrelos y reserva un poco de su caldo. Cocina el arroz por separado hasta que quede suelto.",
+"Corta la carne de res en trozos y cuécela en agua con sal a fuego suave hasta que esté tierna; desmenúzala en hebras. Sofríe cebolla picada y mezcla con la carne para formar la carne mechada.",
+"Calienta los frijoles con parte de su caldo y ajusta sal. Corta el plátano en tajadas y dóralo en una sartén con aceite por ambos lados.",
+"Sirve en el mismo plato arroz, frijoles, carne mechada y tajadas de plátano. Mantén cada componente separado para conservar la presentación tradicional."
+],
+"hallacas":[
+"Prepara el guiso con pollo y cerdo cortados pequeños, tomate, cebolla y ajo picados. Cocina las carnes completamente en el sofrito y deja enfriar el relleno antes de montar.",
+"Mezcla la harina de maíz precocida con agua tibia, sal y un poco de aceite hasta obtener una masa flexible. Amasa hasta que no tenga grietas y divide en porciones.",
+"Extiende cada porción sobre una hoja de plátano limpia y aceitada. Coloca el guiso en el centro, dobla la hoja formando un paquete y ata con hilo de cocina.",
+"Hierve las hallacas en abundante agua durante 45–60 minutos, según el tamaño. Comprueba que el centro esté muy caliente y las carnes completamente cocidas; deja escurrir antes de abrir."
+],
+"asado-empanadas":[
+"Prepara el relleno: sofríe cebolla picada en aceite hasta que esté transparente. Añade la carne molida, sal y pimienta y cocina hasta que esté completamente hecha. Deja enfriar y mezcla con huevo duro picado si así lo indica la cantidad de huevos de la receta.",
+"Mezcla la harina con agua, una pizca de sal y aceite o grasa hasta formar una masa lisa. Amasa brevemente, tapa y deja reposar 20 minutos.",
+"Estira la masa y corta discos. Coloca una cucharada de relleno frío en cada uno, humedece el borde, dobla y sella con repulgue o presionando con un tenedor.",
+"Hornea a 200 °C durante 18–25 minutos, hasta que estén doradas. Deja reposar unos minutos antes de servir para que el relleno no queme."
+],
+"jerk-chicken":[
+"Seca el pollo y haz pequeños cortes superficiales para que el aliño se adhiera. Pica el ajo y la cebolla; mezcla con zumo de limón, sal y pimienta. Frota el pollo por todas partes y refrigera al menos 30 minutos.",
+"Precalienta el horno a 200 °C. Coloca el pollo en una fuente, con la piel hacia arriba si la tiene, y añade la cebolla y el ajo del marinado alrededor. Desecha el líquido que haya tocado pollo crudo o hiérvelo completamente antes de usarlo como salsa.",
+"Hornea, dando la vuelta si son piezas sin piel, hasta que el centro alcance 74 °C. El tiempo depende del tamaño de las piezas; las piezas con hueso pueden necesitar 35–45 minutos.",
+"Deja reposar 5 minutos y sirve con los jugos de cocción. Ajusta el limón al final si deseas más frescura."
+],
+"pancakes":[
+"Mezcla la harina con una pizca de sal. En otro cuenco bate la leche con los huevos y la mantequilla derretida ya tibia; incorpora los líquidos a la harina sin batir en exceso.",
+"Deja reposar la masa 5–10 minutos. Si queda demasiado espesa, añade un poco de leche; debe caer de la cuchara en una cinta gruesa.",
+"Calienta una sartén antiadherente a fuego medio-bajo y engrasa ligeramente. Vierte pequeñas porciones de masa y cocina hasta que aparezcan burbujas y los bordes se vean firmes.",
+"Voltea y cocina 1–2 minutos más, hasta que el centro esté hecho. Repite con el resto de la masa y sirve calientes."
+],
+"chili":[
+"Pica la cebolla y el ajo. Calienta una olla con un poco de aceite y sofríe la cebolla 4 minutos; añade el ajo y cocina 30 segundos.",
+"Incorpora la carne molida y cocina, separándola con una cuchara, hasta que esté dorada y completamente hecha. Añade el tomate y mezcla.",
+"Agrega los frijoles cocidos escurridos y un poco de agua. Cocina destapado a fuego bajo 20–25 minutos, removiendo para que no se pegue y hasta que espese.",
+"Prueba y ajusta sal y pimienta. Sirve caliente; si queda demasiado espeso, añade un poco de agua y cocina unos minutos más."
+],
+"banana-bread":[
+"Precalienta el horno a 175 °C y engrasa un molde de pan. Machaca los plátanos maduros con un tenedor hasta obtener un puré; derrite la mantequilla y deja que se temple.",
+"Bate los huevos con la leche y la mantequilla. Incorpora el plátano machacado. Añade la harina tamizada y mezcla solo hasta que desaparezca la harina seca; no batas en exceso.",
+"Vierte la masa en el molde y alisa la superficie. Hornea 45–55 minutos, hasta que al insertar un palillo en el centro salga sin masa cruda.",
+"Deja reposar 10 minutos en el molde, desmolda y enfría sobre una rejilla antes de cortar."
+],
+"salmon-horno":[
+"Precalienta el horno a 200 °C. Corta la patata y la zanahoria en rodajas finas o bastones pequeños para que se cocinen en un tiempo parecido. Seca los filetes de salmón.",
+"Mezcla las verduras con aceite, sal y pimienta y extiéndelas en una bandeja. Hornea 15–20 minutos, hasta que empiecen a ablandarse.",
+"Coloca el salmón sobre las verduras, añade limón y hornea 10–14 minutos según el grosor, hasta que el pescado esté opaco y se separe en lascas. Evita sobrecocerlo.",
+"Sirve el salmón con las verduras asadas y unas gotas de limón. Mantén refrigerado el pescado hasta el momento de cocinar."
+],
+"sopa-calabaza":[
+"Pela la calabaza y retira semillas y fibras. Córtala en cubos; pica la cebolla y el ajo.",
+"Sofríe la cebolla en una olla con aceite 4 minutos. Añade el ajo 30 segundos e incorpora la calabaza; remueve 2 minutos.",
+"Cubre con agua o caldo y cocina a hervor suave 18–22 minutos, hasta que la calabaza esté muy tierna. Tritura con cuidado hasta obtener una crema lisa.",
+"Añade la leche poco a poco, calienta a fuego bajo sin hervir con fuerza y ajusta sal y pimienta. Sirve caliente."
+],
+"ensalada-quinoa":[
+"Enjuaga la quinoa bajo el grifo y cuécela en agua siguiendo la proporción del paquete, normalmente dos partes de agua por una de quinoa, hasta que se abra el germen. Escurre si queda líquido y deja enfriar.",
+"Lava y corta el tomate y el pepino en cubos. Corta el aguacate justo antes de mezclar para que no se oxide.",
+"Mezcla la quinoa fría con tomate, pepino y aguacate. Aliña con zumo de limón, aceite de oliva, sal y pimienta.",
+"Refrigera 10 minutos para servir fresca. Remueve suavemente antes de llevar a la mesa."
+],
+"brownies":[
+"Precalienta el horno a 175 °C y forra un molde cuadrado con papel de horno. Derrite la mantequilla y el chocolate juntos a fuego muy bajo o en intervalos cortos; deja templar.",
+"Bate los huevos con el azúcar hasta integrar, sin necesidad de montar mucho. Incorpora la mezcla de chocolate y mantequilla.",
+"Añade la harina tamizada y mezcla solo hasta que no queden restos secos. Vierte en el molde y alisa la superficie.",
+"Hornea 20–28 minutos: los bordes deben estar firmes y el centro ligeramente húmedo, pero sin masa líquida. Deja enfriar completamente antes de cortar."
+]
+});
+
 export const expandedRecipes=dishes.map(([id,name,country,category,meal,time,ingredientText,kind],index)=>{
  const names=ingredientText.split(",");
  return {id,name,country,category,meal,time,difficulty:time>90?"Alta":time>40?"Media":"Fácil",budget:time<60,emoji:emoji[names[0]]||"🍽️",description:({"albondigas-tomate":"Albóndigas tiernas cocinadas en una salsa de tomate y cebolla hecha en casa.","pollo-guisado-patatas":"Pollo dorado y guisado lentamente con patatas, zanahoria y un sofrito sencillo.","judias-patata-huevo":"Verduras cocidas con un refrito suave de ajo y huevo: comida cotidiana y económica.","pasta-verduras":"Macarrones con verduras de sartén y una salsa ligera de tomate.","crema-calabacin":"Crema suave de calabacín y patata, sin técnicas complicadas ni ingredientes difíciles.","arroz-cubana":"Arroz blanco con tomate casero y huevo frito, un clásico sencillo de diario.","tortilla-calabacin":"Tortilla jugosa de calabacín y cebolla, hecha en una sola sartén.","patatas-pobres":"Patatas, cebolla y pimiento cocinados lentamente hasta quedar tiernos y sabrosos.","sopa-pollo-casera":"Caldo casero con pollo, patata y zanahoria, sencillo y reconfortante.","arroz-verduras-casero":"Arroz de cazuela con verduras habituales y un sofrito casero."}[id]||"Preparación casera de "+country+" con ingredientes cotidianos y pasos sencillos."),ingredients:names,amounts:Object.fromEntries(names.map((n,i)=>[n,amount(n)])),steps:recipeSpecificSteps[id]||steps[kind],servings:4,image:({"lentejas-caseras-verduras":"./assets/recipes/lentejas-caseras-con-verduras.jpg","pollo-sudado-colombiano":"./assets/recipes/pollo-sudado-colombiano.jpg","carne-molida-papas":"./assets/recipes/carne-molida-con-papas.jpg","huevos-pericos":"./assets/recipes/huevos-pericos.jpg","kotlet-mielony":"./assets/recipes/kotlet-mielony-polaco.jpg","sopa-tomate-arroz":"./assets/recipes/sopa-de-tomate-con-arroz.jpg","albondigas-tomate":"https://cdn.pixabay.com/photo/2015/02/08/10/31/albondigas-628290_1280.jpg","arroz-cubana":"./assets/recipes/arroz-a-la-cubana.jpg","crema-calabacin":"./assets/recipes/crema-de-calabacin.jpg","pasta-verduras":"./assets/recipes/macarrones-con-verduras.jpg","judias-patata-huevo":"./assets/recipes/judias-verdes-con-patatas-y-huevo.jpg","tortilla-calabacin":"./assets/recipes/tortilla-de-calabacin.jpg","patatas-pobres":"./assets/recipes/patatas-a-lo-pobre.jpg","sopa-pollo-casera":"./assets/recipes/sopa-casera-de-pollo.jpg","arroz-verduras-casero":"./assets/recipes/arroz-con-verduras-hd.jpg"})[id]||("https://que-cocino-hoy-ai.cze-amigo-hever.workers.dev/recipe-images/"+id+"?v=4")};
