@@ -15,6 +15,8 @@ Las imágenes de este catálogo son fotografías reales seleccionadas para plato
 | Pollo guisado | Muhammad Khawar Nazir | https://www.pexels.com/photo/delicious-chicken-stew-with-potatoes-and-herbs-35156472/ | Pexels License |
 | Arepas de queso | Christian Bolaños | https://www.pexels.com/photo/traditional-colombian-arepas-with-cheese-37025263/ | Pexels License |
 | Minestrone | MichWich | https://pixabay.com/photos/soup-vegetable-soup-minestrone-8021564/ | Pixabay Content License |
+| Arepas de queso | Christian Bolaños | https://www.pexels.com/photo/traditional-colombian-arepas-with-cheese-37025263/ | Pexels License |
+| Minestrone | MichWich | https://pixabay.com/photos/soup-vegetable-soup-minestrone-8021564/ | Pixabay Content License |
 | Pierogi | Zoshua Colah | https://unsplash.com/photos/pierogi-with-caramelized-onions-and-dill-9zgj7soTsFg | Unsplash License |
 
 Las fotografías se sirven desde los CDN de sus respectivas plataformas. La disponibilidad de cada archivo y las condiciones de licencia deben revisarse periódicamente. No se utilizan imágenes de Unsplash+ ni fotografías que indiquen una licencia de pago.
