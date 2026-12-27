@@ -82,8 +82,30 @@ function recipeCard(recipe) {
   const missingNote=state.pantry.size&&score.missing.length?`<small class="match-missing">Te falta: ${score.missing.map(escapeHTML).join(", ")}</small>`:"";
   return `<article class="recipe-card"><div class="recipe-photo"><img src="${recipe.image}" alt="${escapeHTML(recipe.name)}" loading="lazy" onerror="this.style.display='none';this.nextElementSibling.hidden=false"><div class="placeholder" hidden>${recipe.emoji}</div><span class="time-tag">◷ ${recipe.time} min</span><button class="save-button ${saved?"saved":""}" data-save="${recipe.id}" aria-label="Guardar receta">${saved?"♥":"♡"}</button><span class="meal-tag meal-${normalize(recipe.meal||"Flexible").replace(/[^a-z]+/g,"-")}">${recipe.meal==="Desayuno"?"☀️":recipe.meal==="Almuerzo"?"🍽️":recipe.meal==="Cena"?"🌙":"✨"} ${escapeHTML(recipe.meal||"Flexible")}</span></div><div class="recipe-info"><span class="recipe-category">${escapeHTML(recipe.category)}</span><h3>${escapeHTML(recipe.name)}</h3><p>${escapeHTML(recipe.description)}</p><div class="recipe-meta"><span>✦ ${matchLabel}</span><span>${recipe.difficulty}</span></div>${missingNote}<button class="text-button open-recipe" data-recipe="${recipe.id}">Ver receta →</button></div></article>`;
 }
+function recipeMatchesCategory(recipe, category) {
+  const selected=normalize(category);
+  if(!selected||selected==="todas")return true;
+  const meals=String(recipe.meal||"").split(/[·,]/).map(value=>normalize(value.trim()));
+  const recipeCategory=normalize(recipe.category||"");
+  const country=normalize(recipe.country||"");
+  const name=normalize(recipe.name||"");
+  const items=(recipe.ingredients||[]).map(normalize);
+  if(["desayunos","almuerzos","cenas"].includes(selected))return meals.includes(selected.slice(0,-1));
+  if(selected==="polacas")return country.includes("polon")||recipeCategory.includes("polac");
+  if(selected==="colombianas")return country.includes("colomb")||recipeCategory.includes("colomb");
+  if(selected==="vegetarianas"){
+    if(recipeCategory===selected)return true;
+    const animalFoods=/\\b(carne|pollo|pavo|cerdo|ternera|res|cordero|conejo|pescado|atun|salmon|merluza|gamba|camaron|marisco|chorizo|jamon|tocino|bacon|anchoa|sardina|bacalao)\\b/;
+    return !items.some(item=>animalFoods.test(item));
+  }
+  if(selected==="pescados")return recipeCategory===selected||items.some(item=>/\\b(pescado|merluza|salmon|atun|bacalao|sardina|trucha|lubina|dorada|gamba|camaron|langostino|marisco)\\b/.test(item));
+  if(selected==="sopas")return recipeCategory===selected||/\\b(sopa|crema|caldo)\\b/.test(name);
+  if(selected==="postres")return recipeCategory===selected||/\\b(postre|tarta|bizcocho|flan|galleta|pudin|arroz con leche)\\b/.test(name);
+  return recipeCategory===selected||country===selected||recipeCategory.includes(selected);
+}
+function homeCategoryRecipes(){return recipes.filter(recipe=>recipeMatchesCategory(recipe,state.category));}
 function renderCategories() {
-  $("#categories").innerHTML=categories.map(c=>`<button class="category-chip ${state.category===c.name?"active":""}" data-category="${escapeHTML(c.name)}">${c.emoji} ${escapeHTML(c.name)}</button>`).join("");
+  $("#categories").innerHTML=categories.map(c=>`<button class="category-chip ${state.category===c.name?"active":""}" data-category="${escapeHTML(c.name)}" aria-pressed="${state.category===c.name}">${c.emoji} ${escapeHTML(c.name)}</button>`).join("");
 }
 function renderIngredients(query="") {
   const list=allIngredients().filter(i=>normalize(i.name).includes(normalize(query)));
@@ -91,7 +113,7 @@ function renderIngredients(query="") {
   $("#selectedCount").textContent=`${state.pantry.size} ingrediente${state.pantry.size===1?"":"s"} seleccionado${state.pantry.size===1?"":"s"}`;
 }
 function visibleRecipes() {
-  let list=recipes.filter(r=>state.category==="Todas"||r.category===state.category);
+  let list=recipes.filter(r=>recipeMatchesCategory(r,state.category));
   if(state.query){const q=normalize(state.query);list=list.filter(r=>normalize([r.name,r.description,r.category,...r.ingredients].join(" ")).includes(q));}
   if(state.filter==="quick") list=list.filter(r=>r.time<=30);
   if(state.filter==="easy") list=list.filter(r=>r.difficulty==="Fácil");
@@ -115,7 +137,10 @@ function renderRecipes() {
   } else {
     $("#recipeResults").innerHTML=list.map(recipeCard).join("")||'<div class="empty-state">No hay recetas con este filtro. Prueba otra categoría o marca ingredientes.</div>';
   }
-  $("#featuredRecipes").innerHTML=homeFeatured.map(recipeCard).join("");
+  const homeList=homeCategoryRecipes();
+  $("#featuredRecipes").innerHTML=homeList.map(recipeCard).join("")||'<div class="empty-state">Todavía no hay recetas en esta categoría. Prueba otra opción.</div>';
+  const homeCount=$("#homeRecipeCount");
+  if(homeCount)homeCount.textContent=homeList.length+" receta"+(homeList.length===1?"":"s")+" disponibles";
   $("#favoriteResults").innerHTML=[...state.favorites].map(id=>recipes.find(r=>r.id===id)).filter(Boolean).map(recipeCard).join("")||'<div class="empty-state">Aún no tienes recetas guardadas. Pulsa ♡ en cualquier receta para añadirla aquí.</div>';
 }
 const days = ["Lunes","Martes","Miércoles","Jueves","Viernes","Sábado","Domingo"];
