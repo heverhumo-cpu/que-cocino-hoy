@@ -709,7 +709,9 @@ const recipeAmountOverrides={
     "Azúcar": "1 cucharada",
     "Cacahuetes": "40 g tostados y picados",
     "Lima": "1 unidad en gajos",
-    const dishes = [
+    "Aceite vegetal": "2 cucharadas"
+  },
+  const dishes = [
 ["paella-valenciana","Paella valenciana","España","Españolas","Almuerzo",65,"Arroz,Pollo,Conejo,Judías verdes,Garrofón,Tomate,Agua,Aceite de oliva,Pimentón dulce,Azafrán,Sal","rice"],
 ["gazpacho-andaluz","Gazpacho andaluz","España","Españolas","Almuerzo · Cena",15,"Tomate,Pepino,Pimiento,Ajo,Pan,Aceite de oliva,Vinagre de Jerez,Agua,Sal","cold"],
 ["croquetas-pollo","Croquetas caseras de pollo","España","Españolas","Cena",50,"Pollo,Leche,Harina,Mantequilla,Huevos,Pan rallado,Aceite de oliva,Sal,Nuez moscada","fry"],
