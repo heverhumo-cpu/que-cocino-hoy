@@ -132,7 +132,7 @@ test("recipe instructions do not use key vegetables absent from the ingredient l
   }
  }
 });
-test("base recipe methods do not introduce unlisted vegetables or sides",()=>{
+test("base recipe methods do not introduce unlisted vegetables and cooking staples",()=>{
  const checks=[
   [/\\bberenjen(?:a|as)\\b/i,["Berenjena"]],
   [/\\bcalabac(?:ín|ines)\\b/i,["Calabacín"]],
@@ -145,9 +145,37 @@ test("base recipe methods do not introduce unlisted vegetables or sides",()=>{
   [/\\bajo(?:s)?\\b/i,["Ajo"]],
   [/\\btomate(?:s)?\\b/i,["Tomate"]],
   [/\\bpollo\\b/i,["Pollo"]],
-  [/\\bchampiñones?\\b/i,["Champiñones"]]
+  [/\\bchampiñones?\\b/i,["Champiñones"]],
+  [/\\baceite\\b/i,["Aceite de oliva"]],
+  [/\\bsal\\b/i,["Sal"]],
+  [/\\bpimienta\\b/i,["Pimienta","Pimienta negra"]],
+  [/\\bpiment[oó]n\\b/i,["Pimentón dulce"]],
+  [/\\bmantequilla\\b/i,["Mantequilla"]],
+  [/\\baz[uú]car\\b/i,["Azúcar"]]
  ];
  for(const recipe of baseRecipes){
+  const method=recipe.steps.join(" ");
+  for(const [pattern,names] of checks){
+   if(pattern.test(method))assert.ok(recipe.ingredients.some(name=>names.includes(name)),recipe.name+" mentions "+names[0]+" without listing it");
+  }
+ }
+});
+test("fractional produce amounts render grammatical Spanish",()=>{
+ assert.equal(formatRecipeAmount("1½ medianos","Tomate",2,4),"¾ tomates medianos");
+ assert.equal(formatRecipeAmount("3 medianos","Tomate",2,4),"1½ tomates medianos");
+ assert.equal(formatRecipeAmount("2 medianos","Tomate",2,2),"2 tomates medianos");
+ assert.equal(formatRecipeAmount("1 mediano","Tomate",2,2),"1 tomate mediano");
+});
+test("expanded recipe methods list every seasoning and cooking fat they use",()=>{
+ const checks=[
+  [/\\baceite\\b/i,["Aceite de oliva"]],
+  [/\\bsal\\b/i,["Sal"]],
+  [/\\bpimienta\\b/i,["Pimienta negra"]],
+  [/\\bpiment[oó]n\\b/i,["Pimentón dulce"]],
+  [/\\bmantequilla\\b/i,["Mantequilla"]],
+  [/\\baz[uú]car\\b/i,["Azúcar"]]
+ ];
+ for(const recipe of expandedRecipes.filter(r=>!excludedRecipeIds.has(r.id))){
   const method=recipe.steps.join(" ");
   for(const [pattern,names] of checks){
    if(pattern.test(method))assert.ok(recipe.ingredients.some(name=>names.includes(name)),recipe.name+" mentions "+names[0]+" without listing it");
