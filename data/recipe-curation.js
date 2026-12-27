@@ -61,10 +61,10 @@ export const curatedRecipes = [
     "steps": [
       "Pon el pollo en una olla grande con el caldo, la cebolla partida en dos y los dientes de ajo. Lleva a hervor suave, retira la espuma y cocina parcialmente tapado durante 25 minutos.",
       "Saca el pollo, comprueba que el centro alcance 74 °C y resérvalo tapado. Retira cebolla y ajo del caldo. Añade las mazorcas y las patatas más firmes cortadas en trozos medianos.",
-      "Cocina 15 minutos a hervor suave. Incorpora las patatas más harinosas en trozos pequeños; algunas se desharán y darán cuerpo natural a la sopa.",
-      "Añade las guascas y cocina otros 20–25 minutos, removiendo con cuidado. La preparación debe quedar espesa, con trozos de patata todavía reconocibles y el maíz tierno.",
+      "Añade primero la papa sabanera y cocina unos 10 minutos; incorpora después la papa pastusa y, pasados 5–10 minutos, la papa criolla. Continúa a hervor suave hasta que la criolla se deshaga parcialmente y espese el caldo, sin convertir toda la sopa en puré.",
+      "Incorpora las guascas y cocina 10–15 minutos más, hasta que el maíz esté tierno y el caldo tenga cuerpo. Remueve con cuidado para no romper las mazorcas ni deshacer por completo las papas sabanera y pastusa.",
       "Desmenuza el pollo en hebras gruesas y devuélvelo a la olla durante los últimos 5 minutos. Ajusta sal y pimienta; añade un poco de caldo caliente si queda excesivamente espeso.",
-      "Sirve muy caliente con crema y aguacate en recipientes separados. La textura tradicional es abundante, no una crema triturada."
+      "Sirve muy caliente con el pollo desmechado. Lleva la crema de leche, las alcaparras y el aguacate aparte para que cada comensal los añada a su plato. La textura debe ser espesa, pero conservar trozos de papa y mazorca; no se tritura."
     ]
   },
   {
@@ -160,7 +160,7 @@ export const curatedRecipes = [
       "Cocina parcialmente tapado entre 1 hora 45 minutos y 2 horas, hasta que la carne esté tierna. Cuela el caldo, retira la grasa superficial y sazona con salsa de pescado y sal.",
       "Retira la carne cocida, córtala en láminas y mantenla caliente. Corta el filete tierno en lonchas muy finas y reserva refrigerado hasta montar los cuencos.",
       "Hidrata o cuece los fideos de arroz según el envase y repártelos en cuatro cuencos calientes. Coloca encima las carnes y la cebolla restante cortada muy fina.",
-      "Vierte el caldo en ebullición sobre la ternera cruda laminada para cocinarla en el propio cuenco. Añade cilantro, brotes de soja y zumo de limón; sirve inmediatamente."
+      "Vierte el caldo en ebullición sobre la ternera cruda laminada para cocinarla en el propio cuenco. Añade cilantro, brotes de soja y zumo de lima; sirve inmediatamente."
     ]
   },
   {
@@ -242,7 +242,6 @@ export const curatedRecipes = [
       "Queso": "160 g de Gruyère o Emmental rallado",
       "Tomillo": "3 ramitas o 1 cucharadita seco",
       "Sal": "al gusto",
-      "Pimienta": "al gusto",
       "Pimienta negra": "al gusto"
     },
     "steps": [
@@ -325,10 +324,10 @@ export const curatedRecipes = [
       "Repollo",
       "Limón",
       "Mantequilla",
+      "Agua",
       "Sal",
-      "Pimienta",
-      "Aceite de oliva",
-      "Pimienta negra"
+      "Pimienta negra",
+      "Aceite de oliva"
     ],
     "amounts": {
       "Cerdo": "4 filetes de lomo de 150 g",
@@ -339,8 +338,8 @@ export const curatedRecipes = [
       "Repollo": "300 g finamente cortado",
       "Limón": "1 unidad",
       "Mantequilla": "30 g",
+      "Agua": "cantidad suficiente para cocer las patatas",
       "Sal": "al gusto",
-      "Pimienta": "al gusto",
       "Aceite de oliva": "cantidad suficiente para freír (aprox. 250–300 ml, según la sartén)",
       "Pimienta negra": "al gusto"
     },
