@@ -162,7 +162,7 @@ test("base recipe methods do not introduce unlisted vegetables and cooking stapl
  }
 });
 test("fractional produce amounts render grammatical Spanish",()=>{
- assert.equal(formatRecipeAmount("1½ medianos","Tomate",2,4),"¾ tomates medianos");
+ assert.equal(formatRecipeAmount("1½ medianos","Tomate",2,4),"¾ tomate mediano");
  assert.equal(formatRecipeAmount("3 medianos","Tomate",2,4),"1½ tomates medianos");
  assert.equal(formatRecipeAmount("2 medianos","Tomate",2,2),"2 tomates medianos");
  assert.equal(formatRecipeAmount("1 mediano","Tomate",2,2),"1 tomate mediano");
