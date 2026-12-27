@@ -100,7 +100,7 @@ export const curatedRecipes = [
       "Tomate": "2 medianos",
       "Ajo": "2 dientes",
       "Comino": "1 cucharadita",
-      "Agua": "350–380 ml tibia para la masa, más la necesaria para cocer la patata",
+      "Agua": "365 ml tibia para la masa, más la necesaria para cocer la patata",
       "Aceite vegetal": "2 cucharadas para el hogao y cantidad abundante para freír",
       "Sal": "al gusto",
       "Pimienta negra": "al gusto"
