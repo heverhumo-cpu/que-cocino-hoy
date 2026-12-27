@@ -265,7 +265,7 @@ document.addEventListener("click",event=>{
 });
 document.addEventListener("change",event=>{
   const step=event.target.closest("[data-step]");
-  if(step){const n=Number(step.dataset.step);step.checked?state.completedSteps.add(n):state.completedSteps.delete(n);step.closest("li").classList.toggle("step-done",step.checked);updateStepProgress();return;}
+  if(step){const n=Number(step.dataset.step);step.checked?state.completedSteps.add(n):state.completedSteps.delete(n);step.closest("li").classList.toggle("step-done",step.checked);updateStepProgress();const total=$("#recipeDetail .cooking-steps")?.querySelectorAll("[data-step]").length||0;if(total>0&&state.completedSteps.size===total){toast("¡Lo lograste! Limón está orgulloso de ti 🍋");const lm=document.querySelector("#limon-widget .limon-message"),lp=document.querySelector("#limon-widget .limon-panel"),lb=document.querySelector("#limon-widget .limon-launcher");if(lm)lm.textContent="¡Todos los pasos completados! Has cocinado hasta el final. ¡Qué orgullo! 🍋";if(lp)lp.hidden=false;if(lb)lb.setAttribute("aria-expanded","true");}return;}
   const shopping=event.target.closest("[data-check-shopping]");
   if(shopping){const item=state.shopping.find(x=>x.id===shopping.dataset.checkShopping);if(item)item.checked=shopping.checked;save();renderShopping();}
 });
@@ -353,3 +353,88 @@ installButton.addEventListener("click", async () => {
   }
   toast("Busca «Instalar aplicación» o «Añadir a pantalla de inicio» en el menú del navegador.");
 });
+
+
+/* LIMÓN · compañero interactivo de cocina */
+function initLimon(){
+  if(document.getElementById("limon-widget"))return;
+  const widget=document.createElement("section");
+  widget.id="limon-widget";widget.className="limon-widget";
+  widget.innerHTML=[
+    '<div class="limon-panel" id="limon-panel" hidden aria-labelledby="limon-title">',
+    '<div class="limon-panel-head"><img src="./assets/limon-mascota.svg" alt=""><div><span class="eyebrow">TU COMPAÑERO DE COCINA</span><h2 id="limon-title">¡Hola! Soy Limón</h2></div><button class="limon-close" type="button" aria-label="Cerrar">×</button></div>',
+    '<p class="limon-message" id="limon-message" aria-live="polite">Estoy aquí para ayudarte a encontrar algo rico.</p>',
+    '<div class="limon-actions"><button type="button" data-limon-action="idea">🍽️ Dame una idea</button><button type="button" data-limon-action="pantry">🧺 ¿Qué hago con mi despensa?</button><button type="button" data-limon-action="tip">💡 Un consejo de cocina</button></div>',
+    '<div class="limon-result" id="limon-result" hidden></div><p class="limon-signoff">Poquito a poco, ¡y a disfrutar! <span>🍋</span></p></div>',
+    '<button class="limon-launcher" type="button" aria-expanded="false" aria-controls="limon-panel" aria-label="Hablar con Limón"><span class="limon-launcher-glow"></span><img src="./assets/limon-mascota.svg" alt=""><span class="limon-launcher-dot"></span></button>'
+  ].join("");
+  document.body.append(widget);
+  const panel=widget.querySelector("#limon-panel"),launcher=widget.querySelector(".limon-launcher");
+  const message=widget.querySelector("#limon-message"),result=widget.querySelector("#limon-result");
+  const tips=[
+    "Lee todos los ingredientes antes de empezar. Tenerlos listos hace que cocinar sea mucho más fácil.",
+    "Añade el agua poco a poco cuando prepares masas: cada harina absorbe distinto.",
+    "Prueba y ajusta la sal al final; así tienes más control sobre el sabor.",
+    "Deja que la sartén se caliente antes de añadir los ingredientes que quieras dorar.",
+    "Organiza primero los ingredientes y utensilios. ¡Menos carreras por la cocina!"
+  ];
+  let lastTip=-1;
+  function open(){panel.hidden=false;launcher.setAttribute("aria-expanded","true");message.textContent=getGreeting();result.hidden=true;}
+  function close(){panel.hidden=true;launcher.setAttribute("aria-expanded","false");}
+  function getGreeting(){
+    const page=location.hash.replace("#","");
+    if(page==="despensa")return state.pantry.size?"Veo que tienes "+state.pantry.size+" ingredientes seleccionados. ¡Vamos a sacarles partido!":"¡Vamos a revisar tu despensa! Marca lo que tienes y buscamos ideas.";
+    if(page==="plan")return "Una semana organizada empieza con una receta que te apetezca. ¿Buscamos inspiración?";
+    if(page==="compras")return "¡A la lista! Revisa lo que te falta y evita comprar dos veces lo mismo.";
+    if(page==="peques")return "En Pequeños Comensales encontrarás ideas para explorar sabores con calma. Consulta siempre las recomendaciones de seguridad.";
+    if(page==="recetas")return "Tengo muchas ideas guardadas. ¿Buscamos una que encaje con lo que tienes?";
+    return "¡Hola, cocinillas! ¿Qué te apetece preparar hoy?";
+  }
+  function showSuggestion(recipe,score){
+    result.hidden=false;
+    const image=escapeHTML(recipe.image||"");
+    const name=escapeHTML(recipe.name),id=escapeHTML(recipe.id);
+    const missing=score.missing.length===0?"Tienes los ingredientes principales":"Te faltan: "+score.missing.slice(0,3).map(escapeHTML).join(", ");
+    result.innerHTML='<div class="limon-recipe-suggestion"><img src="'+image+'" alt="" loading="lazy"><div><b>'+name+'</b><span>⏱ '+(Number(recipe.time)||"—")+' min · '+escapeHTML(recipe.difficulty||"")+'</span><small>'+missing+'</small></div></div><button type="button" class="limon-open-recipe" data-limon-recipe="'+id+'">Ver esta receta →</button>';
+  }
+  function suggest(usePantry){
+    let pool=[...recipes];
+    if(usePantry&&state.pantry.size){
+      pool=pool.map(recipe=>({recipe:recipe,score:scoreRecipe(recipe)}))
+        .sort((a,b)=>a.score.missing.length-b.score.missing.length||b.score.matched-a.score.matched)
+        .slice(0,8).map(x=>x.recipe);
+      const best=pool[0];
+      if(best){
+        const score=scoreRecipe(best);
+        message.textContent=score.missing.length===0?"¡Mira qué bien! Con lo que tienes puedes preparar "+best.name+".":"Se me ocurre "+best.name+". Ya tienes "+score.matched+" de "+score.total+" ingredientes principales.";
+        showSuggestion(best,score);return;
+      }
+    }
+    const eligible=pool.filter(r=>(r.steps?.length||0)>=3);
+    const chosen=eligible[Math.floor(Math.random()*eligible.length)]||recipes[0];
+    message.textContent="¿Qué tal "+chosen.name+"? Puede ser una buena idea para hoy.";
+    showSuggestion(chosen,scoreRecipe(chosen));
+  }
+  function showTip(){
+    let next=Math.floor(Math.random()*tips.length);
+    if(tips.length>1&&next===lastTip)next=(next+1)%tips.length;
+    lastTip=next;result.hidden=false;
+    result.innerHTML='<div class="limon-tip"><span>✦</span><p>'+tips[next]+'</p></div>';
+    message.textContent="Te comparto un pequeño truco que puede hacerte la cocina más fácil.";
+  }
+  launcher.addEventListener("click",()=>panel.hidden?open():close());
+  widget.querySelector(".limon-close").addEventListener("click",close);
+  widget.addEventListener("click",event=>{
+    const action=event.target.closest("[data-limon-action]");
+    if(action){if(action.dataset.limonAction==="idea")suggest(false);if(action.dataset.limonAction==="pantry")suggest(true);if(action.dataset.limonAction==="tip")showTip();return;}
+    const recipeButton=event.target.closest("[data-limon-recipe]");
+    if(recipeButton){close();showRecipe(recipeButton.dataset.limonRecipe);}
+  });
+  const hero=document.querySelector(".hero-mascot");
+  if(hero){
+    hero.addEventListener("click",open);hero.setAttribute("role","button");hero.setAttribute("tabindex","0");hero.setAttribute("aria-label","Hablar con Limón");
+    hero.addEventListener("keydown",event=>{if(event.key==="Enter"||event.key===" "){event.preventDefault();open();}});
+  }
+  document.addEventListener("keydown",event=>{if(event.key==="Escape"&&!panel.hidden)close();});
+}
+initLimon();
