@@ -350,7 +350,7 @@ export const recipes = [
       "Enjuaga las lentejas en un colador y retira piedritas o granos dañados. Las lentejas comunes suelen cocinarse sin remojo; sigue el envase si indica lo contrario. Pela la zanahoria y la patata. Corta ambas en cubos de 1–1,5 cm; pica el tomate y la cebolla y machaca el ajo.",
       "Calienta 1 cucharada de aceite en una olla a fuego medio. Añade la cebolla y la zanahoria con una pizca de sal. Sofríe 5 minutos, removiendo, hasta que la cebolla esté transparente.",
       "Agrega el ajo y remueve 30 segundos. Incorpora el tomate picado y cocina 4–5 minutos, hasta que se deshaga y pierda parte del agua.",
-      "Añade las lentejas y la patata. Vierte 1 litro de agua o caldo caliente, suficiente para cubrir los ingredientes unos 3 cm. Agrega una hoja de laurel si tienes.",
+      "Añade las lentejas y la patata. Vierte 1 litro de agua o caldo caliente, suficiente para cubrir los ingredientes unos 3 cm.",
       "Lleva a hervor suave; baja el fuego, tapa parcialmente y cocina 30–40 minutos. Remueve de vez en cuando y añade agua caliente si hace falta. Evita un hervor fuerte para que las lentejas no se rompan.",
       "Prueba una lenteja: debe estar tierna por dentro, sin centro duro. Comprueba también que la patata se atraviese fácilmente con un tenedor. Ajusta la sal durante los últimos 10 minutos.",
       "Apaga y deja reposar 5 minutos. Si el guiso queda muy espeso, añade un poco de agua caliente; si está líquido, cocina destapado unos minutos más."
