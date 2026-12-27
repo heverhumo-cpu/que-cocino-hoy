@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://heverhumo-cpu.github.io/que-cocino-hoy/sitemap.xml
