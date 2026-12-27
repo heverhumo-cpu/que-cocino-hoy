@@ -1007,7 +1007,7 @@ export const recipes = [
     "steps": [
       "Calienta el aceite en una cazuela a fuego medio. Sofríe la cebolla picada durante 3–4 minutos; añade el ajo y cocina 30 segundos.",
       "Incorpora el tomate picado y la zanahoria en cubitos. Cocina 5–6 minutos, removiendo, hasta que el tomate se reduzca y la zanahoria empiece a ablandarse.",
-      "Añade los garbanzos cocidos y 150 ml de agua. Cocina a fuego suave 8–10 minutos, hasta que la zanahoria esté tierna.",
+      "Añade los garbanzos cocidos y 100 ml de agua. Cocina a fuego suave 8–10 minutos, hasta que la zanahoria esté tierna.",
       "Agrega las espinacas y remueve 1–2 minutos hasta que se marchiten. Ajusta la sal y sirve caliente."
     ]
   },
@@ -1537,7 +1537,7 @@ export const recipes = [
     "steps": [
       "Calienta el aceite en una sartén u olla pequeña a fuego medio. Añade la cebolla picada y cocina 3–4 minutos hasta que esté blanda.",
       "Agrega el ajo y cocina 30 segundos. Incorpora el tomate picado y una pizca de sal; cocina 6–8 minutos hasta formar una salsa espesa.",
-      "Añade los garbanzos cocidos y 150 ml de agua. Mezcla y cocina a fuego bajo 8–10 minutos para integrar los sabores.",
+      "Añade los garbanzos cocidos y 100 ml de agua. Mezcla y cocina a fuego bajo 8–10 minutos para integrar los sabores.",
       "Aplasta algunos garbanzos contra la pared de la olla si quieres espesar la salsa. Prueba, ajusta la sal y sirve caliente."
     ]
   },
@@ -1636,7 +1636,7 @@ export const recipes = [
       "Brócoli": "1 pequeño",
       "Patata": "1",
       "Cebolla": "½",
-      "Agua": "700–800 ml para cocer las verduras",
+      "Agua": "500–600 ml para cocer las verduras",
       "Leche": "½ taza",
       "Sal": "al gusto"
     },
