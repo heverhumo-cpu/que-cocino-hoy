@@ -1,5 +1,5 @@
-const CACHE_NAME = "que-cocino-hoy-v114";
-const APP_SHELL = ["./","./index.html","./css/styles.css","./js/navigation.js?v=1","./js/app.js","./js/locale.js","./js/recipe-matching.js","./js/kitchen-lab.js","./js/baby-food.js","./data/recipes.js?v=22","./data/recipes-expanded.js?v=35","./data/recipe-photos.js?v=44","./data/recipe-curation.js?v=2","./manifest.json","./assets/icon.svg","./assets/food-ingredients-recipes.webp","./assets/food-world-recipes.webp","./assets/infant-choking-first-aid.svg"];
+const CACHE_NAME = "que-cocino-hoy-v115";
+const APP_SHELL = ["./","./index.html","./css/styles.css?v=19","./js/navigation.js?v=1","./js/app.js?v=46","./js/locale.js","./js/recipe-matching.js","./js/kitchen-lab.js","./js/baby-food.js","./data/recipes.js?v=22","./data/recipes-expanded.js?v=35","./data/recipe-photos.js?v=44","./data/recipe-curation.js?v=2","./manifest.json","./assets/icon.svg","./assets/food-ingredients-recipes.webp","./assets/food-world-recipes.webp","./assets/infant-choking-first-aid.svg"];
 
 self.addEventListener("install", event => {
   event.waitUntil(caches.open(CACHE_NAME).then(cache => cache.addAll(APP_SHELL)));
