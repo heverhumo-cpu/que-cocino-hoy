@@ -772,16 +772,16 @@ const recipeAmountOverrides={
   },
   "paella-valenciana": {
     "Arroz": "400 g",
-    "Pollo": "400 g",
+    "Pollo": "800 g",
     "Conejo": "400 g",
     "Judías verdes": "200 g",
-    "Garrofón": "150 g cocido",
+    "Garrofón": "100 g cocido",
     "Tomate": "2 tomates maduros rallados",
     "Aceite de oliva": "120 ml",
     "Pimentón dulce": "¾ cucharadita",
     "Azafrán": "unas 32 hebras",
     "Sal": "al gusto",
-    "Agua": "1,3 litros aprox.; ajustar según evaporación y tamaño de la paellera"
+    "Agua": "1,4 litros aprox.; ajustar según evaporación y tamaño de la paellera"
   },
   "croquetas-pollo": {
     "Pollo": "300 g cocido y picado",
