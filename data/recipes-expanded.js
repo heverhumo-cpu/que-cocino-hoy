@@ -543,6 +543,16 @@ const recipeAmountOverrides={
     "Aceite de oliva": "1 cucharada",
     "Sal": "al gusto"
   },
+  "dumplings": {
+    "Harina": "300 g",
+    "Cerdo": "300 g de carne molida",
+    "Repollo": "200 g finamente picado",
+    "Cebolla": "½ mediana",
+    "Ajo": "2 dientes",
+    "Aceite de oliva": "1 cucharada",
+    "Sal": "½ cucharadita",
+    "Pimienta negra": "¼ cucharadita"
+  },
   "teriyaki": {
     "Limón": "½ unidad (zumo)"
   },
