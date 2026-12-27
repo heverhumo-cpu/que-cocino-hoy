@@ -107,6 +107,17 @@ test("ingredient quantities scale from each recipe's own serving base and read n
   assert.equal(formatRecipeAmount("3 cucharadas (45 g) + 1 cucharadita","Miso",4,2),"6 cucharadas (90 g) + 2 cucharaditas de miso");
 });
 
+test("ceviche lists both seasonings naturally and has a complete ají amount",()=>{
+  const ceviche=recipes.find(recipe=>recipe.id==="ceviche");
+  assert.ok(ceviche);
+  assert.ok(ceviche.ingredients.includes("Sal"));
+  assert.ok(ceviche.ingredients.includes("Pimienta negra"));
+  assert.equal(ceviche.amounts.Sal,"al gusto");
+  assert.equal(ceviche.amounts["Pimienta negra"],"al gusto");
+  assert.match(ceviche.amounts.Ají,/ají pequeño/i);
+  assert.equal(formatRecipeAmount("al gusto","Sal",4,4),"Sal al gusto");
+  assert.equal(formatRecipeAmount("al gusto","Pimienta negra",4,4),"Pimienta negra al gusto");
+});
 test("visible expanded recipes never reuse generic cooking templates",()=>{
   const visibleExpanded=expandedRecipes.filter(recipe=>!excludedRecipeIds.has(recipe.id));
   const stepArrays=visibleExpanded.map(recipe=>recipe.steps);
