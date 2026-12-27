@@ -673,7 +673,7 @@ const recipeAmountOverrides={
     "Sal": "al gusto"
   },
   "ajiaco": {
-    "Agua": "1,5 litros, añadir un poco más si hace falta para cubrir parcialmente";
+    "Agua": "1,5 litros, añadir un poco más si hace falta para cubrir parcialmente",
     "Mazorca de maíz": "1 unidad (250–300 g)",
     "Aguacate": "1 mediano"
   },
