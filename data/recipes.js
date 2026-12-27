@@ -239,10 +239,10 @@ export const recipes = [
     },
     "steps": [
       "Corta el pollo en trozos y sazónalo con sal y pimienta.",
-      "Sofríe la cebolla, el ajo, el tomate y la zanahoria picados.",
-      "Añade el pollo y cocina hasta que esté dorado por fuera.",
-      "Agrega el arroz y mezcla para que tome el sabor del sofrito.",
-      "Incorpora agua caliente, tapa y cocina a fuego bajo hasta que el arroz esté tierno y el pollo bien cocido."
+      "Calienta el aceite en una cazuela amplia. Sofríe la cebolla y la zanahoria durante 3–4 minutos; añade el ajo y el tomate y cocina otros 3 minutos.",
+      "Incorpora el pollo y dóralo por todos sus lados durante 4–5 minutos. No hace falta que se cocine por completo todavía.",
+      "Añade el arroz y remueve un minuto para impregnarlo con el sofrito.",
+      "Vierte 2 tazas de agua caliente, mezcla una sola vez y lleva a ebullición suave. Tapa, baja el fuego al mínimo y cocina 15–18 minutos, o según el tipo de arroz, hasta que el líquido se absorba y el arroz esté tierno. Comprueba que el centro del pollo alcance 74 °C; deja reposar tapado 5 minutos."
     ]
   },
   {
@@ -411,7 +411,7 @@ export const recipes = [
       "Pimienta"
     ],
     "amounts": {
-      "Frijoles": "1 taza cocida",
+      "Frijoles": "1½ tazas cocidas (aprox. 250 g)",
       "Tomate": "1",
       "Cebolla": "½",
       "Ajo": "1 diente",
@@ -421,7 +421,7 @@ export const recipes = [
       "Pimienta": "al gusto"
     },
     "steps": [
-      "Si partes de frijoles secos, remójalos 8–12 horas en abundante agua. Desecha el agua, cúbrelos con agua limpia y cuécelos a hervor suave hasta que estén tiernos; el tiempo depende de la variedad. Escurre y reserva una taza del caldo. Si ya están cocidos, pasa directamente al sofrito.",
+      "Utiliza frijoles ya cocidos y escúrrelos, reservando un poco de su líquido. Si partes de frijoles secos, debes remojarlos y cocerlos por separado antes de empezar; ese tiempo no está incluido en los 45 minutos de la receta.",
       "Pica finamente la cebolla, el ajo y el tomate; corta la zanahoria en cubitos pequeños. Calienta una cucharada de aceite en una olla a fuego medio. Sofríe la cebolla y la zanahoria 5 minutos, hasta que la cebolla esté transparente.",
       "Añade el ajo y cocina 30 segundos. Incorpora el tomate y cocina 5–7 minutos, removiendo, hasta que pierda el aspecto crudo y se forme una salsa espesa.",
       "Agrega los frijoles cocidos y media taza de su caldo. Mezcla con cuidado y cocina destapado a fuego bajo 12–15 minutos. Si se seca, añade más caldo poco a poco.",
