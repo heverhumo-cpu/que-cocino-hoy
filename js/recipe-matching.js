@@ -54,9 +54,9 @@ export function formatRecipeAmount(amount,name,servings=2,baseServings=2){
     const token=adjective[1];
     const mixed=token.match(/^(\d+)([½¼¾])$/);
     const qty=mixed?Number(mixed[1])+FRACTIONS[mixed[2]]:(FRACTIONS[token]??Number(token.replace(",",".")));
-    const plural=qty!==1;
+    const plural=qty>1;
     const nounForm=plural?(noun.endsWith("s")?noun:(/[aeiouáéó]$/.test(noun)?noun+"s":noun+"es")):noun;
-    const forms={grande:plural?"grandes":"grande",grandes:"grandes",mediana:plural?"medianas":"mediana",medianas:"medianas",mediano:plural?"medianos":"mediano",medianos:"medianos",pequeña:plural?"pequeñas":"pequeña",pequeñas:"pequeñas",pequeño:plural?"pequeños":"pequeño",pequeños:"pequeños"};
+    const forms={grande:plural?"grandes":"grande",grandes:plural?"grandes":"grande",mediana:plural?"medianas":"mediana",medianas:plural?"medianas":"mediana",mediano:plural?"medianos":"mediano",medianos:plural?"medianos":"mediano",pequeña:plural?"pequeñas":"pequeña",pequeñas:plural?"pequeñas":"pequeña",pequeño:plural?"pequeños":"pequeño",pequeños:plural?"pequeños":"pequeño"};
     return token+" "+nounForm+" "+(forms[adjective[2].toLowerCase()]||adjective[2])+(adjective[3]||"");
   }
   if(/^\d+(?:[,.]\d+)?$|^[½¼¾]$/.test(text))return text+" "+String(name).toLocaleLowerCase("es");
