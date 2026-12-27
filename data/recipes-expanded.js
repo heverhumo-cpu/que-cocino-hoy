@@ -918,7 +918,7 @@ const recipeAmountOverrides={
   "gnocchi-patata": {
     "Patata": "600 g",
     "Harina": "250 g aprox.",
-    "Huevos": "2 unidades",
+    "Huevos": "4 unidades",
     "Tomate": "4 medianos maduros (aprox. 500 g)",
     "Ajo": "2 dientes",
     "Aceite de oliva": "2 cucharadas",
