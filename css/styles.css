@@ -552,3 +552,43 @@ main{max-width:1240px;padding:0 clamp(18px,3vw,34px)}
  .photo-viewer{width:96vw;padding:54px 10px 18px;border-radius:18px}
  .photo-viewer-image{height:74dvh}
 }
+
+
+/* LIMÓN · presencia, panel de ayuda y estados */
+.hero-mascot{cursor:pointer;transition:filter .2s,transform .25s}
+.hero-mascot:hover{filter:drop-shadow(0 20px 20px rgba(48,74,43,.2)) saturate(1.08)}
+.hero-mascot:focus-visible{outline:3px solid #e9823e;outline-offset:7px;border-radius:48%}
+.limon-widget{position:fixed;right:18px;bottom:calc(94px + env(safe-area-inset-bottom));z-index:80;display:flex;align-items:flex-end;flex-direction:column;gap:12px;pointer-events:none}
+.limon-launcher{pointer-events:auto;position:relative;width:76px;height:76px;border:2px solid #fff;border-radius:25px;padding:3px;background:linear-gradient(145deg,#fff1a0,#f1d34a);box-shadow:0 9px 28px rgba(45,76,45,.24);cursor:pointer;transition:transform .2s,box-shadow .2s}
+.limon-launcher:hover{transform:translateY(-4px) rotate(3deg);box-shadow:0 13px 30px rgba(45,76,45,.3)}
+.limon-launcher img{width:100%;height:100%;object-fit:contain;position:relative;z-index:1}
+.limon-launcher-glow{position:absolute;inset:-6px;border:1px solid #e6c94b;border-radius:29px;opacity:.7;animation:limon-pulse 3s ease-in-out infinite}
+.limon-launcher-dot{position:absolute;right:3px;top:3px;width:13px;height:13px;border-radius:50%;background:#e9823e;border:2px solid #fff;z-index:2}
+.limon-panel{pointer-events:auto;width:min(350px,calc(100vw - 28px));background:#fffefa;border:1px solid #e5e9db;border-radius:24px;padding:17px;box-shadow:0 18px 55px rgba(30,53,35,.23);transform-origin:bottom right;animation:limon-pop .2s ease-out}
+.limon-panel[hidden]{display:none}
+.limon-panel-head{display:flex;align-items:center;gap:10px;padding-bottom:12px;border-bottom:1px solid #edf0e7}
+.limon-panel-head img{width:57px;height:57px;object-fit:contain;background:#fff2b0;border-radius:18px}
+.limon-panel-head .eyebrow{font-size:8px;letter-spacing:1.2px;margin:0 0 4px}
+.limon-panel-head h2{margin:0;color:#294b36;font-size:20px;letter-spacing:-.5px}
+.limon-close{margin-left:auto;align-self:flex-start;border:0;background:#f0f3e9;color:#39583e;width:31px;height:31px;border-radius:50%;font-size:22px;cursor:pointer}
+.limon-message{font-size:14px;line-height:1.55;color:#526454;margin:13px 0}
+.limon-actions{display:grid;grid-template-columns:1fr;gap:7px}
+.limon-actions button,.limon-open-recipe{border:1px solid #e7ebdf;background:#f5f7ef;border-radius:12px;padding:11px 12px;text-align:left;color:#35563c;font-size:13px;font-weight:700;cursor:pointer;transition:background .15s,transform .15s}
+.limon-actions button:hover,.limon-open-recipe:hover{background:#eaf1e2;transform:translateX(2px)}
+.limon-result{margin-top:11px}
+.limon-recipe-suggestion{display:flex;gap:10px;align-items:center;padding:9px;background:#fff6e9;border:1px solid #f3e4d1;border-radius:15px}
+.limon-recipe-suggestion img{width:76px;height:76px;object-fit:cover;border-radius:11px;background:#e8ecdf}
+.limon-recipe-suggestion div{display:flex;flex-direction:column;gap:4px;min-width:0}
+.limon-recipe-suggestion b{font-size:13px;line-height:1.25;color:#294b36}
+.limon-recipe-suggestion span,.limon-recipe-suggestion small{font-size:11px;color:#687568;line-height:1.35}
+.limon-recipe-suggestion small{color:#b66b36}
+.limon-open-recipe{display:block;width:100%;margin-top:7px;background:#e9823e;color:white;text-align:center;border-color:#e9823e}
+.limon-tip{display:flex;gap:10px;align-items:flex-start;padding:12px;border-radius:14px;background:#eff4e8;color:#405c43}
+.limon-tip>span{font-size:20px;color:#e9823e}
+.limon-tip p{font-size:13px;line-height:1.5;margin:0}
+.limon-signoff{font-size:10px;color:#879183;margin:12px 0 0;text-align:right}
+.limon-signoff span{font-size:13px}
+@keyframes limon-pop{from{opacity:0;transform:translateY(8px) scale(.97)}to{opacity:1;transform:translateY(0) scale(1)}}
+@keyframes limon-pulse{0%,100%{transform:scale(1);opacity:.65}50%{transform:scale(1.07);opacity:.15}}
+@media(max-width:600px){.limon-widget{right:12px;bottom:calc(84px + env(safe-area-inset-bottom));gap:9px}.limon-launcher{width:66px;height:66px;border-radius:22px}.limon-panel{width:min(330px,calc(100vw - 24px));padding:14px}.limon-panel-head img{width:50px;height:50px}}
+@media(prefers-reduced-motion:reduce){.limon-launcher-glow{animation:none}.limon-panel{animation:none}}
