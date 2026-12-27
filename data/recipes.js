@@ -205,7 +205,7 @@ export const ingredients = [
   {
     "name": "Tortillas de trigo",
     "emoji": "🫓"
-  },
+  }
 ];
 export const recipes = [
   {
