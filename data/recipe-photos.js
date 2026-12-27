@@ -4,7 +4,6 @@ const pexels = (id, slug, credit, source) => ({
 });
 export const recipePhotos = {
  "arroz-huevo-casero": {url:"https://upload.wikimedia.org/wikipedia/commons/3/31/Fried_Rice_1_%28Eggs_%26_Vegetables%29.jpg",credit:"Gary Dee",source:"https://commons.wikimedia.org/wiki/File:Fried_Rice_1_(Eggs_%26_Vegetables).jpg",license:"CC BY-SA 4.0 — https://creativecommons.org/licenses/by-sa/4.0/."},
- "frijoles-guisados": {url:"https://upload.wikimedia.org/wikipedia/commons/0/06/Guiso_de_porotos_rojos_con_arroz_blanco_y_cubiertos_en_la_mesa.jpg",credit:"Horacio Cambeiro",source:"https://commons.wikimedia.org/wiki/File:Guiso_de_porotos_rojos_con_arroz_blanco_y_cubiertos_en_la_mesa.jpg",license:"CC BY-SA 3.0 — https://creativecommons.org/licenses/by-sa/3.0/."},
  "arroz-pollo": pexels("21821575","free-photo-of-chicken-with-rice-served-on-plate","Andres Alaniz","https://www.pexels.com/photo/chicken-with-rice-served-on-plate-21821575/"),
  "tortilla-patata": pexels("20416752","free-photo-of-spanish-omelette-on-a-plate","Agustina Tolosa","https://www.pexels.com/photo/spanish-omelette-on-a-plate-20416752/"),
  "lentejas": pexels("29850843","free-photo-of-warm-and-hearty-lentil-soup-in-terra-cotta-bowl","Snappr","https://www.pexels.com/photo/warm-and-hearty-lentil-soup-in-terra-cotta-bowl-29850843/"),
