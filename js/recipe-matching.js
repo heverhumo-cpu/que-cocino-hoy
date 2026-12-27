@@ -35,7 +35,13 @@ function scaleAdditionalQuantities(value,factor){
     if(!hasUnit||/\bde\s*$/i.test(before))return token;
     const mixed=token.match(/^(\d+)([½¼¾])$/);
     const quantity=mixed?Number(mixed[1])+FRACTIONS[mixed[2]]:(FRACTIONS[token]??Number(token.replace(",",".")));
-    return formatQuantity(quantity*factor);
+    const scaled=quantity*factor;
+    const unitMatch=after.match(/^(\s*)(taza|tazas|cucharada|cucharadas|cucharadita|cucharaditas|gramo|gramos|diente|dientes|rebanada|rebanadas|filete|filetes|unidad|unidades|puñado|puñados|loncha|lonchas|tortilla|tortillas|ración|raciones|hoja|hojas|manojo|manojos|ramita|ramitas|rama|ramas|pieza|piezas|porción|porciones)\b/i);
+    if(unitMatch){
+      const forms={taza:scaled>1?"tazas":"taza",tazas:scaled>1?"tazas":"taza",cucharada:scaled>1?"cucharadas":"cucharada",cucharadas:scaled>1?"cucharadas":"cucharada",cucharadita:scaled>1?"cucharaditas":"cucharadita",cucharaditas:scaled>1?"cucharaditas":"cucharadita",gramo:scaled>1?"gramos":"gramo",gramos:scaled>1?"gramos":"gramo",diente:scaled>1?"dientes":"diente",dientes:scaled>1?"dientes":"diente",rebanada:scaled>1?"rebanadas":"rebanada",rebanadas:scaled>1?"rebanadas":"rebanada",filete:scaled>1?"filetes":"filete",filetes:scaled>1?"filetes":"filete",unidad:scaled>1?"unidades":"unidad",unidades:scaled>1?"unidades":"unidad",puñado:scaled>1?"puñados":"puñado",puñados:scaled>1?"puñados":"puñado",loncha:scaled>1?"lonchas":"loncha",lonchas:scaled>1?"lonchas":"loncha",tortilla:scaled>1?"tortillas":"tortilla",tortillas:scaled>1?"tortillas":"tortilla",ración:scaled>1?"raciones":"ración",raciones:scaled>1?"raciones":"ración",hoja:scaled>1?"hojas":"hoja",hojas:scaled>1?"hojas":"hoja",manojo:scaled>1?"manojos":"manojo",manojos:scaled>1?"manojos":"manojo",ramita:scaled>1?"ramitas":"ramita",ramitas:scaled>1?"ramitas":"ramita",rama:scaled>1?"ramas":"rama",ramas:scaled>1?"ramas":"rama",pieza:scaled>1?"piezas":"pieza",piezas:scaled>1?"piezas":"pieza",porción:scaled>1?"porciones":"porción",porciones:scaled>1?"porciones":"porción"};
+      return formatQuantity(scaled)+unitMatch[1]+forms[unitMatch[2].toLowerCase()];
+    }
+    return formatQuantity(scaled);
   });
 }
 function formatQuantity(value){
