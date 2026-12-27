@@ -458,17 +458,16 @@ export const recipes = [
       "Plátano": "1 maduro",
       "Huevos": "1",
       "Leche": "¼ taza",
-      "Aceite de oliva": "2 cucharadas",
       "Sal": "al gusto",
-      "Mantequilla": "25 g",
+      "Mantequilla": "25 g para cocinar las tortitas",
       "Canela": "¼ cucharadita, opcional"
     },
     "steps": [
       "Machaca el plátano maduro hasta hacerlo puré. Bate el huevo en un cuenco, añade la leche y mezcla con el plátano.",
       "Incorpora la avena y una pizca de sal y canela si las utilizas. Deja reposar 5 minutos para que la avena absorba líquido; la masa debe caer lentamente de la cuchara. Añade una cucharada de leche si queda demasiado espesa.",
-      "Calienta una sartén antiadherente a fuego medio-bajo y úntala con unas gotas de aceite o mantequilla. Vierte porciones de 2 cucharadas y extiéndelas suavemente.",
+      "Calienta una sartén antiadherente a fuego medio-bajo y úntala con una pequeña cantidad de mantequilla derretida. Vierte porciones de 2 cucharadas y extiéndelas suavemente.",
       "Cocina 2–3 minutos, hasta que los bordes se vean firmes y aparezcan pequeñas burbujas. Voltea con una espátula fina y cocina 1–2 minutos más; baja el fuego si se doran antes de cuajar.",
-      "Retira y repite con el resto de la masa, engrasando ligeramente la sartén entre tandas. Sirve calientes; el centro debe estar cocido y flexible, no húmedo."
+      "Retira y repite con el resto de la masa, engrasando ligeramente la sartén con mantequilla entre tandas. Sirve calientes; el centro debe estar cocido y flexible, no húmedo."
     ]
   },
   {
@@ -813,8 +812,8 @@ export const recipes = [
       "Aceite de oliva"
     ],
     "amounts": {
-      "Huevos": "2",
-      "Tomate": "2 medianos",
+      "Huevos": "4",
+      "Tomate": "2 medianos"
       "Cebolla": "½ mediana",
       "Pimiento": "½",
       "Ajo": "1 diente",
@@ -1565,6 +1564,7 @@ export const recipes = [
     "description": "Empanadillas polacas rellenas de papa y queso, una receta casera tradicional.",
     "ingredients": [
       "Harina",
+      "Agua",
       "Patata",
       "Queso",
       "Cebolla",
@@ -1574,6 +1574,7 @@ export const recipes = [
     ],
     "amounts": {
       "Harina": "350 g",
+      "Agua": "150 ml tibia para la masa, más la necesaria para cocer los pierogi",
       "Patata": "500 g pelada",
       "Queso": "150 g de twaróg, requesón seco o queso fresco desmenuzable",
       "Cebolla": "1 mediana, picada fina",
