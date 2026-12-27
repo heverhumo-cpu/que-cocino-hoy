@@ -696,15 +696,15 @@ const recipeAmountOverrides={
   "hallacas": {
     "Harina de maíz": "350 g de harina de maíz precocida",
     "Caldo de pollo": "450 ml tibio para la masa, añadir poco a poco hasta lograr una textura maleable",
-    "Caldo": "250 ml para guisar las carnes"
-    "Agua": "3–4 litros, o cantidad suficiente para cubrir las hallacas"
+    "Caldo": "250 ml para guisar las carnes",
+    "Agua": "3–4 litros, o cantidad suficiente para cubrir las hallacas",
     "Carne de res": "250 g en dados pequeños",
     "Cerdo": "250 g de carne magra en dados pequeños",
     "Pollo": "250 g sin piel ni hueso, en dados pequeños",
     "Tomate": "2 medianos (250–300 g), picados finamente",
     "Cebolla": "1 mediana picada para el guiso, más unas tiras para adornar",
     "Ajo": "2 dientes picados",
-    "Aceite vegetal": "4 cucharadas en total para el aceite de onoto, el guiso, la masa y engrasar las hojas"
+    "Aceite vegetal": "4 cucharadas en total para el aceite de onoto, el guiso, la masa y engrasar las hojas",
     "Onoto": "1 cucharadita de semillas",
     "Pimiento rojo": "½ unidad, en tiras finas para adornar",
     "Aceitunas": "8 aceitunas sin hueso",
