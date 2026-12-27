@@ -884,7 +884,7 @@ export const recipes = [
       "Tomate": "½"
     },
     "steps": [
-      "Desmenuza el pollo ya cocido y caliéntalo en una sartén.",
+      "Desmenuza el pollo ya cocido y caliéntalo en una sartén hasta que alcance 74 °C en el centro.",
       "Coloca el pollo, el queso y el tomate entre las rebanadas de pan.",
       "Tuesta el sándwich en una sartén o sandwichera.",
       "Dale la vuelta hasta dorar ambos lados y fundir el queso.",
@@ -1213,7 +1213,7 @@ export const recipes = [
       "Coloca el pollo en una olla con agua, cebolla y ajo.",
       "Retira la espuma inicial si aparece y cocina a fuego suave.",
       "Añade la zanahoria y la patata cortadas.",
-      "Cocina hasta que el pollo esté completamente hecho y las verduras tiernas.",
+      "Cocina hasta que el pollo alcance 74 °C en el centro y las verduras estén tiernas.",
       "Desmenuza el pollo, vuelve a incorporarlo y añade sal poco a poco. Prueba el caldo y ajusta la sazón antes de servir."
     ]
   },
@@ -1245,7 +1245,7 @@ export const recipes = [
       "Calienta una cucharada del aceite de oliva en una sartén antiadherente a fuego medio. Añade el pollo, sazona ligeramente con sal y dóralo por todos sus lados.",
       "Cuando el pollo esté dorado por fuera, agrega las papas cortadas y mezcla para que se impregnen del aceite y los jugos.",
       "Añade un chorrito de agua, tapa y cocina a fuego medio-bajo, removiendo de vez en cuando.",
-      "Comprueba que las papas estén tiernas y que el pollo esté completamente cocido antes de servir."
+      "Comprueba que las papas estén tiernas y que el pollo alcance 74 °C en el centro antes de servir."
     ]
   },
   {
@@ -1275,7 +1275,7 @@ export const recipes = [
       "Corta el pollo en piezas y las papas en cubos medianos.",
       "Pon ambos ingredientes en una olla y añade agua hasta cubrir parcialmente.",
       "Cocina tapado a fuego medio-bajo, removiendo con cuidado.",
-      "Cuando las papas estén blandas y el pollo bien cocido, destapa para reducir el caldo si lo deseas.",
+      "Cuando las papas estén blandas y el pollo alcance 74 °C en el centro, destapa para reducir el caldo si lo deseas.",
       "Sirve caliente. Sal, pimienta o hierbas son opcionales si las tienes."
     ]
   },
@@ -1479,7 +1479,7 @@ export const recipes = [
     "steps": [
       "Pela las patatas, córtalas en trozos regulares y cuécelas en agua hasta que estén tiernas al pincharlas. Escúrrelas.",
       "Sazona los filetes de pescado con sal y unas gotas de limón. Calienta el aceite en una sartén antiadherente a fuego medio.",
-      "Cocina el pescado 2–4 minutos por lado, según el grosor, hasta que esté opaco y se separe fácilmente en lascas; evita sobrecocerlo.",
+      "Cocina el pescado 2–4 minutos por lado, según el grosor, hasta que el centro alcance 63 °C, esté opaco y se separe fácilmente en lascas; evita sobrecocerlo.",
       "Sirve con las patatas y el resto del limón. Comprueba que el centro del pescado esté completamente cocinado."
     ]
   },
