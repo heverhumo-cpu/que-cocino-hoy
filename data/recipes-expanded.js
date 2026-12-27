@@ -65,14 +65,14 @@ const dishes = [
 ["ceviche","Ceviche peruano de pescado","Perú","Peruanas","Almuerzo",25,"Pescado blanco,Lima,Cebolla roja,Ají,Cilantro,Sal","cold"],
 ["arroz-chaufa","Arroz chaufa peruano","Perú","Peruanas","Almuerzo",25,"Arroz,Huevos,Pollo,Cebolla,Zanahoria,Cebolleta,Salsa de soja,Aceite de oliva","stir"],
 ["pabellon","Pabellón criollo venezolano","Venezuela","Latinoamericanas","Almuerzo",90,"Carne de res,Caraotas negras,Arroz,Plátano maduro,Cebolla,Pimiento rojo,Ajo,Tomate triturado,Aceite vegetal,Comino,Orégano,Salsa inglesa,Laurel,Caldo,Sal,Pimienta negra","plate"],
-["hallacas","Hallacas venezolanas sencillas","Venezuela","Latinoamericanas","Almuerzo",120,"Harina de maíz,Pollo,Cerdo,Tomate,Cebolla,Ajo,Aceite de oliva,Sal,Harina","steam"],
+["hallacas","Hallacas venezolanas sencillas","Venezuela","Latinoamericanas","Almuerzo",150,"Harina de maíz,Agua,Pollo,Cerdo,Tomate,Cebolla,Ajo,Aceite vegetal,Onoto,Aceitunas,Alcaparras,Pasas,Hojas de plátano,Hilo de cocina,Sal","steam"],
 ["feijoada","Feijoada brasileña","Brasil","Latinoamericanas","Almuerzo",150,"Frijoles,Cerdo,Chorizo,Cebolla,Ajo,Aceite vegetal,Arroz,Sal","stew"],
 ["pao-queijo","Pão de queijo brasileño","Brasil","Latinoamericanas","Desayuno",35,"Almidón de tapioca,Queso,Huevos,Leche,Sal","bake"],
 ["asado-empanadas","Empanadas argentinas de carne","Argentina","Latinoamericanas","Almuerzo · Cena",55,"Harina,Carne molida,Cebolla,Huevos,Aceite de oliva,Sal,Pimienta negra","bake"],
 ["locro","Locro argentino de calabaza","Argentina","Latinoamericanas","Almuerzo",100,"Calabaza,Maíz,Frijoles,Cebolla,Patata,Aceite de oliva,Sal","stew"],
 ["milanesa","Milanesa casera de pollo","Argentina","Latinoamericanas","Almuerzo",30,"Pollo,Huevos,Pan,Harina,Limón,Aceite de oliva,Sal,Pimienta negra","fry"],
 ["gallo-pinto","Gallo pinto costarricense","Costa Rica","Latinoamericanas","Desayuno",20,"Arroz,Frijoles,Cebolla,Pimiento,Aceite de oliva,Sal","stir"],
-["pupusas","Pupusas salvadoreñas de queso y frijol","El Salvador","Latinoamericanas","Cena",35,"Harina de maíz,Queso,Frijoles,Sal,Harina","grill"],
+["pupusas","Pupusas salvadoreñas de queso y frijol","El Salvador","Latinoamericanas","Cena",35,"Harina de maíz,Agua,Queso,Frijoles,Sal","grill"],
 ["mangú","Mangú dominicano con cebolla","República Dominicana","Latinoamericanas","Desayuno",30,"Plátano,Cebolla,Aceite de oliva,Vinagre,Sal,Mantequilla","mash"],
 ["jerk-chicken","Pollo jamaicano especiado","Jamaica","Latinoamericanas","Almuerzo",50,"Pollo,Ajo,Limón,Cebolla,Sal,Pimienta negra","bake"],
 ["pancakes","Pancakes esponjosos","Estados Unidos","Desayunos","Desayuno",20,"Harina,Leche,Huevos,Mantequilla,Polvo de hornear,Sal","pancake"],
@@ -302,10 +302,11 @@ Object.assign(recipeSpecificSteps,{
 "arepa-rellena":["Coloca la harina de maíz precocida en un cuenco y añade la sal. Incorpora el agua poco a poco mientras mezclas con la mano hasta formar una masa suave, húmeda y sin grietas. Deja reposar 5 minutos.","Divide la masa en porciones iguales y forma bolas. Aplana cada una en un disco de aproximadamente 1,5 cm de grosor. Abre con cuidado un bolsillo o corta por la mitad después de cocinar, según el tipo de arepa que prefieras.","Calienta una plancha o sartén a fuego medio-bajo y engrasa ligeramente con mantequilla. Cocina las arepas 5–7 minutos por lado, hasta que se forme una corteza dorada y estén cocidas por dentro.","Abre las arepas aún calientes y rellena con queso blanco rallado o en láminas. Si el queso no se funde con el calor residual, vuelve a ponerlas en la sartén tapadas 1–2 minutos.","Deja reposar un minuto y sirve calientes. No uses harina de trigo: la arepa se prepara con harina de maíz precocida."],
 "pabellon":["Si usas caraotas secas, remójalas durante la noche y cuécelas en agua hasta que estén tiernas; reserva parte del caldo. Cocina el arroz por separado hasta que quede suelto.","Para la carne mechada, cuece la carne en agua o caldo con parte de la cebolla hasta que esté muy tierna. Retírala, reserva una taza del caldo y desmenúzala en hebras finas.","Pica el resto de la cebolla, el pimiento rojo y el ajo. Sofríelos en aceite vegetal; añade la carne desmechada, el tomate triturado, comino, orégano, salsa inglesa y un poco del caldo reservado. Cocina hasta que quede jugosa pero no aguada.","Calienta las caraotas con su caldo y ajusta la sal. Pela los plátanos maduros, córtalos en tajadas largas y fríelos en aceite hasta que estén dorados por ambos lados.","Sirve en una bandeja o plato amplio el arroz blanco, las caraotas negras, la carne mechada y las tajadas de plátano, manteniendo cada preparación separada."],
 "hallacas":[
-"Prepara el guiso con pollo y cerdo cortados pequeños, tomate, cebolla y ajo picados. Cocina las carnes completamente en el sofrito y deja enfriar el relleno antes de montar.",
-"Mezcla la harina de maíz precocida con agua tibia, sal y un poco de aceite hasta obtener una masa flexible. Amasa hasta que no tenga grietas y divide en porciones.",
-"Extiende cada porción sobre una hoja de plátano limpia y aceitada. Coloca el guiso en el centro, dobla la hoja formando un paquete y ata con hilo de cocina.",
-"Hierve las hallacas en abundante agua durante 45–60 minutos, según el tamaño. Comprueba que el centro esté muy caliente y las carnes completamente cocidas; deja escurrir antes de abrir."
+"Prepara el aceite de onoto: calienta suavemente el aceite vegetal con las semillas de onoto durante 2–3 minutos, sin freírlas hasta quemarlas. Cuela y deja templar. Si usas onoto molido, mézclalo directamente con el aceite.",
+"Prepara el guiso: sofríe la cebolla y el ajo picados en parte del aceite coloreado. Añade el tomate y cocina hasta que se concentre. Incorpora el pollo y el cerdo en dados pequeños; cocina completamente, removiendo, hasta que el pollo alcance 74 °C. Retira del fuego y deja enfriar.",
+"Mezcla la harina de maíz con la sal y añade poco a poco el agua tibia y el resto del aceite de onoto hasta obtener una masa flexible que no se agriete. Divide en 8 porciones iguales.",
+"Limpia las hojas de plátano y pásalas brevemente por una sartén caliente o sobre una llama suave para volverlas flexibles, sin tostarlas. Extiende cada porción de masa sobre una hoja aceitada; coloca guiso en el centro y reparte aceitunas, alcaparras y pasas.",
+"Dobla las hojas formando paquetes bien cerrados y ata cada hallaca con hilo de cocina. Hierve en abundante agua durante 45–60 minutos, según el tamaño. Retira, deja escurrir y reposa unos minutos antes de abrir."
 ],
 "asado-empanadas":[
 "Prepara el relleno: sofríe cebolla picada en aceite hasta que esté transparente. Añade la carne molida, sal y pimienta y cocina hasta que esté completamente hecha. Deja enfriar y mezcla con huevo duro picado si así lo indica la cantidad de huevos de la receta.",
@@ -684,7 +685,59 @@ const recipeAmountOverrides={
     "Sal": "al gusto"
   },
   "hallacas": {
-    "Ajo": "2 dientes"
+    "Harina de maíz": "350 g de harina de maíz precocida",
+    "Agua": "400–450 ml tibia, añadir gradualmente",
+    "Pollo": "250 g en dados pequeños",
+    "Cerdo": "250 g en dados pequeños",
+    "Tomate": "2 medianos (250–300 g), picados",
+    "Cebolla": "1 mediana, picada",
+    "Ajo": "2 dientes",
+    "Aceite vegetal": "3 cucharadas",
+    "Onoto": "1 cucharadita de semillas o ½ cucharadita molido",
+    "Aceitunas": "8–10 unidades sin hueso, en mitades",
+    "Alcaparras": "2 cucharadas escurridas",
+    "Pasas": "40 g",
+    "Hojas de plátano": "8 hojas grandes limpias",
+    "Hilo de cocina": "1 rollo pequeño, cantidad necesaria",
+    "Sal": "al gusto"
+  },
+  "pupusas": {
+    "Harina de maíz": "300 g de harina para masa (nixtamalizada o precocida)",
+    "Agua": "300–350 ml tibia, añadir gradualmente",
+    "Queso": "200 g rallado",
+    "Frijoles": "200 g cocidos y escurridos",
+    "Sal": "½ cucharadita"
+  },
+  "zurek": {
+    "Salchicha blanca polaca": "300 g",
+    "Zakwas de centeno": "300 ml",
+    "Mejorana": "1 cucharadita seca"
+  },
+  "naan": {
+    "Levadura seca": "7 g"
+  },
+  "spring-rolls": {
+    "Papel de arroz": "8 obleas grandes"
+  },
+  "lomo-saltado": {
+    "Salsa de soja": "2 cucharadas",
+    "Vinagre": "1 cucharada"
+  },
+  "arroz-chaufa": {
+    "Cebolleta": "2 tallos",
+    "Salsa de soja": "3 cucharadas",
+    "Aceite de oliva": "2 cucharadas"
+  },
+  "feijoada": {
+    "Frijoles": "350 g secos, remojados 8–12 horas",
+    "Agua": "1,5–2 litros, según absorción",
+    "Aceite vegetal": "2 cucharadas"
+  },
+  "mangú": {
+    "Vinagre": "2 cucharadas"
+  },
+  "pancakes": {
+    "Polvo de hornear": "2 cucharaditas"
   },
   "tzatziki": {
     "Limón": "1 cucharada de zumo"
