@@ -189,3 +189,5 @@ Las fotografías se sirven desde los CDN de sus respectivas plataformas. La disp
 | Arroz con verduras | Juan Emilio Prades Bel | https://commons.wikimedia.org/wiki/File:Arroz_con_verduras.jpg | CC BY 4.0 |
 | Tortilla de calabacín | Juan Emilio Prades Bel | https://commons.wikimedia.org/wiki/File:Tortilla_de_calabac%C3%ADn.jpg | CC BY-SA 4.0 |
 | Sopa de pollo | Wotancito | https://commons.wikimedia.org/wiki/File:Sopa_de_pollo.jpg | CC BY-SA 4.0 |
+| Arroz a la cubana | Juliana Barbosa | https://www.pexels.com/photo/rice-with-fried-egg-and-sauce-8688803/ | Pexels License |
+| Crema de calabacín | Bert Christiaens | https://www.pexels.com/photo/person-pouring-soup-on-white-ceramic-bowl-5555791/ | Pexels License |
