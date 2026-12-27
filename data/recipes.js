@@ -201,7 +201,7 @@ export const ingredients = [
   {
     "name": "Azúcar",
     "emoji": "🍬"
-  }
+  },
   {
     "name": "Tortillas de trigo",
     "emoji": "🫓"
