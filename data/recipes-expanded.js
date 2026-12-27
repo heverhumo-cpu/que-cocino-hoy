@@ -4,7 +4,7 @@ const dishes = [
 ["croquetas-pollo","Croquetas caseras de pollo","España","Españolas","Cena",50,"Pollo,Leche,Harina,Mantequilla,Huevos,Pan rallado,Aceite de oliva,Sal,Nuez moscada","fry"],
 ["fabada-asturiana","Fabada asturiana","España","Españolas","Almuerzo",150,"Fabes,Chorizo,Morcilla,Lacón,Panceta,Cebolla,Ajo,Laurel,Azafrán,Agua,Sal","stew"],
 ["patatas-riojana","Patatas a la riojana","España","Españolas","Almuerzo",40,"Patata,Chorizo,Pimiento verde,Pimiento rojo seco,Cebolla,Ajo,Caldo,Aceite de oliva,Sal,Pimentón dulce,Laurel,Guindilla,Perejil","stew"],
-["pollo-chilindron","Pollo al chilindrón","España","Españolas","Almuerzo",60,"Pollo,Pimiento verde,Tomate,Cebolla,Ajo,Jamón serrano,Vino blanco,Aceite de oliva,Sal,Pimienta negra","stew"],
+["pollo-chilindron","Pollo al chilindrón","España","Españolas","Almuerzo",60,"Pollo,Pimiento verde,Tomate,Cebolla,Ajo,Jamón serrano,Vino blanco,Aceite de oliva,Patata,Sal,Pimienta negra","stew"],
 ["merluza-verde","Merluza en salsa verde","España","Pescados","Cena",25,"Merluza,Ajo,Perejil,Caldo de pescado,Harina,Aceite de oliva,Sal","stew"],
 ["salmorejo","Salmorejo cordobés","España","Españolas","Almuerzo",15,"Tomate,Pan,Ajo,Huevos,Aceite de oliva,Vinagre de Jerez,Jamón serrano,Sal","cold"],
 ["empanada-gallega","Empanada gallega de pollo","España","Españolas","Cena",105,"Harina,Agua,Levadura seca,Pollo,Tomate,Cebolla,Pimiento,Huevos,Aceite de oliva,Sal","bake"],
@@ -830,6 +830,7 @@ const recipeAmountOverrides={
     "Jamón serrano": "150 g en tiras",
     "Vino blanco": "150 ml",
     "Aceite de oliva": "100 ml",
+    "Patata": "500 g, opcional para acompañar en patatas fritas",
     "Sal": "al gusto",
     "Pimienta negra": "al gusto"
   },
