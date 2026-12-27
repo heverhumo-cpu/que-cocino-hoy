@@ -78,7 +78,7 @@ const dishes = [
 ["pancakes","Pancakes esponjosos","Estados Unidos","Desayunos","Desayuno",20,"Harina,Leche,Huevos,Mantequilla,Polvo de hornear,Sal","pancake"],
 ["mac-cheese","Macarrones con queso","Estados Unidos","Italianas","Cena",25,"Pasta,Leche,Queso,Mantequilla,Harina,Sal,Pimienta negra","pasta"],
 ["chili","Chili con carne","Estados Unidos","Latinoamericanas","Almuerzo",50,"Carne molida,Frijoles,Tomate,Cebolla,Ajo,Aceite de oliva,Sal,Pimienta negra","stew"],
-["banana-bread","Pan de banano casero","Estados Unidos","Postres","Merienda",60,"Plátano,Harina,Huevos,Leche,Mantequilla","bake"],
+["banana-bread","Pan de banano casero","Estados Unidos","Postres","Merienda",60,"Plátano,Harina,Huevos,Leche,Mantequilla,Polvo de hornear","bake"],
 ["salmon-horno","Salmón al horno con verduras","Noruega","Pescados","Cena",30,"Salmón,Patata,Zanahoria,Limón,Aceite de oliva,Sal,Pimienta negra","bake"],
 ["sopa-calabaza","Crema de calabaza","Global","Sopas","Cena",30,"Calabaza,Cebolla,Ajo,Leche,Aceite de oliva,Sal,Pimienta negra","soup"],
 ["ensalada-quinoa","Ensalada de quinoa y verduras","Global","Vegetarianas","Almuerzo · Cena",25,"Quinoa,Tomate,Pepino,Aguacate,Limón,Aceite de oliva,Sal,Pimienta negra","cold"],
@@ -335,7 +335,7 @@ Object.assign(recipeSpecificSteps,{
 ],
 "banana-bread":[
 "Precalienta el horno a 175 °C y engrasa un molde de pan. Machaca los plátanos maduros con un tenedor hasta obtener un puré; derrite la mantequilla y deja que se temple.",
-"Bate los huevos con la leche y la mantequilla. Incorpora el plátano machacado. Añade la harina tamizada y mezcla solo hasta que desaparezca la harina seca; no batas en exceso.",
+"Bate los huevos con la leche y la mantequilla. Incorpora el plátano machacado. Tamiza juntos la harina y el polvo de hornear; añádelos y mezcla solo hasta que desaparezca la harina seca, sin batir en exceso.",
 "Vierte la masa en el molde y alisa la superficie. Hornea 45–55 minutos, hasta que al insertar un palillo en el centro salga sin masa cruda.",
 "Deja reposar 10 minutos en el molde, desmolda y enfría sobre una rejilla antes de cortar."
 ],
@@ -1141,6 +1141,387 @@ const recipeAmountOverrides={
     "Sal": "1 cucharadita"
   }
 };
+
+// Cantidades específicas para las recetas que antes heredaban medidas genéricas.
+Object.assign(recipeAmountOverrides, {
+  "risotto-champinones": {
+    "Arroz": "320 g de arroz para risotto (arborio o carnaroli)",
+    "Champiñones": "300 g laminados",
+    "Cebolla": "1 mediana",
+    "Ajo": "1 diente",
+    "Queso": "60 g de parmesano rallado",
+    "Caldo": "1 litro caliente, aproximadamente",
+    "Aceite de oliva": "1 cucharada",
+    "Sal": "al gusto",
+    "Pimienta negra": "al gusto",
+    "Mantequilla": "40 g"
+  },
+  "bruschetta": {
+    "Pan": "8 rebanadas de pan rústico",
+    "Tomate": "300 g maduros",
+    "Ajo": "1 diente",
+    "Aceite de oliva": "3 cucharadas",
+    "Sal": "al gusto"
+  },
+  "quiche-verduras": {
+    "Harina": "200 g para la masa",
+    "Huevos": "3 unidades",
+    "Leche": "200 ml",
+    "Queso": "100 g rallado",
+    "Espinaca": "150 g",
+    "Cebolla": "1 mediana",
+    "Sal": "al gusto",
+    "Mantequilla": "100 g fría para la masa"
+  },
+  "crepes": {
+    "Harina": "250 g",
+    "Leche": "500 ml",
+    "Huevos": "3 unidades",
+    "Mantequilla": "40 g derretida, más un poco para la sartén"
+  },
+  "fried-rice": {
+    "Arroz": "600 g de arroz cocido y frío",
+    "Huevos": "2 unidades",
+    "Zanahoria": "1 mediana",
+    "Guisantes": "100 g",
+    "Cebolla": "½ mediana",
+    "Aceite de oliva": "2 cucharadas",
+    "Sal": "al gusto"
+  },
+  "bibimbap": {
+    "Arroz": "300 g en crudo",
+    "Huevos": "4 unidades",
+    "Zanahoria": "1 mediana en tiras",
+    "Espinaca": "150 g",
+    "Champiñones": "150 g",
+    "Aceite de oliva": "3 cucharadas en total"
+  },
+  "spring-rolls": {
+    "Pollo": "250 g cocido y desmenuzado",
+    "Zanahoria": "1 mediana en juliana fina",
+    "Pepino": "½ mediano en tiras",
+    "Lechuga": "8 hojas pequeñas",
+    "Papel de arroz": "8 obleas"
+  },
+  "patacones": {
+    "Plátano": "2 plátanos verdes grandes",
+    "Ajo": "2 dientes machacados (opcional para el agua de ajo)",
+    "Aceite de oliva": "500 ml aprox. para freír",
+    "Sal": "al gusto"
+  },
+  "pao-queijo": {
+    "Almidón de tapioca": "250 g",
+    "Queso": "150 g de queso curado rallado",
+    "Huevos": "2 unidades",
+    "Leche": "120 ml",
+    "Sal": "½ cucharadita"
+  },
+  "asado-empanadas": {
+    "Harina": "500 g",
+    "Carne molida": "400 g",
+    "Cebolla": "2 medianas",
+    "Huevos": "2 unidades (uno para el relleno y otro para pintar)",
+    "Aceite de oliva": "2 cucharadas para el relleno",
+    "Sal": "al gusto",
+    "Pimienta negra": "al gusto"
+  },
+  "locro": {
+    "Calabaza": "600 g en cubos",
+    "Maíz": "250 g de maíz blanco partido, remojado",
+    "Frijoles": "200 g cocidos y escurridos",
+    "Cebolla": "1 mediana",
+    "Patata": "2 medianas (aprox. 300 g)",
+    "Aceite de oliva": "2 cucharadas",
+    "Sal": "al gusto"
+  },
+  "gallo-pinto": {
+    "Arroz": "400 g de arroz cocido y frío",
+    "Frijoles": "250 g de frijoles negros o rojos cocidos y escurridos",
+    "Cebolla": "½ mediana",
+    "Pimiento": "½ mediano",
+    "Aceite de oliva": "2 cucharadas",
+    "Sal": "al gusto"
+  },
+  "mac-cheese": {
+    "Pasta": "300 g de macarrones",
+    "Leche": "500 ml",
+    "Queso": "200 g de cheddar rallado",
+    "Mantequilla": "40 g",
+    "Harina": "30 g",
+    "Sal": "al gusto",
+    "Pimienta negra": "al gusto"
+  },
+  "chili": {
+    "Carne molida": "500 g de res",
+    "Frijoles": "400 g cocidos y escurridos",
+    "Tomate": "400 g triturado",
+    "Cebolla": "1 mediana",
+    "Ajo": "2 dientes",
+    "Aceite de oliva": "1 cucharada",
+    "Sal": "al gusto",
+    "Pimienta negra": "al gusto"
+  },
+  "banana-bread": {
+    "Plátano": "3 plátanos muy maduros (aprox. 300 g sin piel)",
+    "Harina": "250 g",
+    "Huevos": "2 unidades",
+    "Leche": "60 ml",
+    "Mantequilla": "80 g derretida"
+  },
+  "sopa-calabaza": {
+    "Calabaza": "700 g pelada y en cubos",
+    "Cebolla": "1 mediana",
+    "Ajo": "2 dientes",
+    "Leche": "200 ml",
+    "Aceite de oliva": "2 cucharadas",
+    "Sal": "al gusto",
+    "Pimienta negra": "al gusto"
+  },
+  "brownies": {
+    "Harina": "100 g",
+    "Huevos": "2 unidades",
+    "Mantequilla": "120 g",
+    "Chocolate": "150 g negro",
+    "Azúcar": "180 g"
+  },
+  "flan-huevo": {
+    "Huevos": "5 unidades",
+    "Leche": "500 ml",
+    "Azúcar": "150 g en total (100 g para el flan y 50 g para el caramelo)"
+  },
+  "albondigas-tomate": {
+    "Carne molida": "500 g de ternera o mezcla de ternera y cerdo",
+    "Huevos": "1 unidad",
+    "Pan": "50 g de miga",
+    "Tomate": "400 g triturado",
+    "Cebolla": "1 mediana",
+    "Ajo": "2 dientes",
+    "Aceite de oliva": "2 cucharadas",
+    "Sal": "al gusto",
+    "Pimienta negra": "al gusto"
+  },
+  "pollo-guisado-patatas": {
+    "Pollo": "800 g troceado",
+    "Patata": "600 g en trozos",
+    "Zanahoria": "2 medianas",
+    "Tomate": "2 medianos",
+    "Cebolla": "1 mediana",
+    "Ajo": "2 dientes",
+    "Aceite de oliva": "2 cucharadas",
+    "Sal": "al gusto"
+  },
+  "judias-patata-huevo": {
+    "Judías verdes": "400 g",
+    "Patata": "500 g",
+    "Huevos": "4 unidades",
+    "Ajo": "2 dientes",
+    "Aceite de oliva": "2 cucharadas",
+    "Sal": "al gusto"
+  },
+  "pasta-verduras": {
+    "Pasta": "300 g",
+    "Calabacín": "1 mediano",
+    "Pimiento": "1 mediano",
+    "Tomate": "2 medianos",
+    "Cebolla": "1 mediana",
+    "Aceite de oliva": "2 cucharadas",
+    "Sal": "al gusto",
+    "Pimienta negra": "al gusto"
+  },
+  "crema-calabacin": {
+    "Calabacín": "700 g (2 medianos)",
+    "Patata": "1 mediana (150 g)",
+    "Cebolla": "1 mediana",
+    "Leche": "200 ml",
+    "Aceite de oliva": "2 cucharadas",
+    "Sal": "al gusto"
+  },
+  "arroz-cubana": {
+    "Arroz": "300 g en crudo",
+    "Huevos": "4 unidades",
+    "Tomate": "400 g triturado o 4 tomates maduros",
+    "Aceite de oliva": "4 cucharadas en total, para el tomate y los huevos",
+    "Sal": "al gusto"
+  },
+  "tortilla-calabacin": {
+    "Huevos": "6 unidades",
+    "Calabacín": "1 grande (aprox. 300 g)",
+    "Cebolla": "1 mediana",
+    "Aceite de oliva": "3 cucharadas",
+    "Sal": "al gusto"
+  },
+  "patatas-pobres": {
+    "Patata": "800 g",
+    "Cebolla": "2 medianas",
+    "Pimiento": "1 verde mediano",
+    "Ajo": "2 dientes",
+    "Aceite de oliva": "100 ml aprox.",
+    "Sal": "al gusto"
+  },
+  "sopa-pollo-casera": {
+    "Pollo": "500 g de muslos o contramuslos",
+    "Zanahoria": "2 medianas",
+    "Patata": "2 medianas",
+    "Cebolla": "1 mediana",
+    "Ajo": "2 dientes",
+    "Caldo": "1,5 litros",
+    "Sal": "al gusto"
+  },
+  "arroz-verduras-casero": {
+    "Arroz": "300 g en crudo",
+    "Zanahoria": "1 mediana",
+    "Guisantes": "100 g",
+    "Pimiento": "½ mediano",
+    "Tomate": "1 mediano",
+    "Cebolla": "½ mediana",
+    "Aceite de oliva": "2 cucharadas",
+    "Sal": "al gusto"
+  },
+  "lentejas-caseras-verduras": {
+    "Lentejas": "300 g secas, lavadas",
+    "Zanahoria": "2 medianas",
+    "Patata": "2 medianas",
+    "Tomate": "2 medianos",
+    "Cebolla": "1 mediana",
+    "Ajo": "2 dientes",
+    "Aceite de oliva": "2 cucharadas",
+    "Sal": "al gusto"
+  },
+  "pollo-sudado-colombiano": {
+    "Pollo": "800 g en presas",
+    "Patata": "500 g en trozos",
+    "Tomate": "2 medianos",
+    "Cebolla": "1 mediana",
+    "Ajo": "2 dientes",
+    "Zanahoria": "1 mediana",
+    "Aceite de oliva": "2 cucharadas",
+    "Sal": "al gusto"
+  },
+  "carne-molida-papas": {
+    "Carne molida": "500 g de res",
+    "Patata": "500 g en cubos pequeños",
+    "Tomate": "2 medianos",
+    "Cebolla": "1 mediana",
+    "Ajo": "2 dientes",
+    "Aceite de oliva": "2 cucharadas",
+    "Sal": "al gusto",
+    "Pimienta negra": "al gusto"
+  },
+  "kotlet-mielony": {
+    "Carne molida": "500 g de cerdo o mezcla de cerdo y ternera",
+    "Huevos": "1 unidad",
+    "Pan": "2 rebanadas (aprox. 60 g), remojadas y escurridas",
+    "Cebolla": "1 pequeña",
+    "Aceite de oliva": "3 cucharadas para freír por tandas",
+    "Sal": "al gusto",
+    "Pimienta negra": "al gusto",
+    "Harina": "50 g para rebozar ligeramente, opcional"
+  },
+  "sopa-tomate-arroz": {
+    "Tomate": "600 g maduros o triturados",
+    "Arroz": "100 g en crudo",
+    "Caldo": "1 litro",
+    "Cebolla": "1 mediana",
+    "Ajo": "2 dientes",
+    "Aceite de oliva": "2 cucharadas",
+    "Sal": "al gusto"
+  }
+});
+Object.keys({
+  "bigos": {
+    "Chucrut": "700 g escurrido",
+    "Salchicha ahumada polaca": "250 g de kiełbasa en rodajas",
+    "Setas secas": "20 g",
+    "Ciruelas pasas": "50 g sin hueso",
+    "Laurel": "2 hojas",
+    "Agua": "300 ml, más la necesaria para hidratar las setas"
+  },
+  "zurek": {
+    "Salchicha blanca polaca": "400 g",
+    "Zakwas de centeno": "300–400 ml, según acidez",
+    "Mejorana": "1 cucharada seca"
+  },
+  "falafel": {
+    "Aceite vegetal": "500 ml aprox. para freír por inmersión"
+  },
+  "naan": {
+    "Levadura seca": "5 g"
+  },
+  "miso-soup": {
+    "Dashi": "1 sobre o 1 cucharadita de dashi granulado",
+    "Wakame": "5 g seco",
+    "Cebolleta": "1 tallo",
+    "Agua": "1 litro para el caldo"
+  },
+  "spring-rolls": {
+    "Papel de arroz": "8 obleas grandes"
+  },
+  "lomo-saltado": {
+    "Salsa de soja": "3 cucharadas",
+    "Vinagre": "2 cucharadas"
+  },
+  "arroz-chaufa": {
+    "Cebolleta": "2 tallos",
+    "Salsa de soja": "3 cucharadas"
+  },
+  "feijoada": {
+    "Aceite vegetal": "1 cucharada",
+    "Agua": "1,75 litros, añadir según absorción"
+  },
+  "mangú": {
+    "Vinagre": "2 cucharadas"
+  },
+  "pancakes": {
+    "Polvo de hornear": "2 cucharaditas"
+  }
+}).forEach(id => Object.assign(recipeAmountOverrides[id] || (recipeAmountOverrides[id] = {}), {
+  "bigos": {
+    "Chucrut": "700 g escurrido",
+    "Salchicha ahumada polaca": "250 g de kiełbasa en rodajas",
+    "Setas secas": "20 g",
+    "Ciruelas pasas": "50 g sin hueso",
+    "Laurel": "2 hojas",
+    "Agua": "300 ml, más la necesaria para hidratar las setas"
+  },
+  "zurek": {
+    "Salchicha blanca polaca": "400 g",
+    "Zakwas de centeno": "300–400 ml, según acidez",
+    "Mejorana": "1 cucharada seca"
+  },
+  "falafel": {
+    "Aceite vegetal": "500 ml aprox. para freír por inmersión"
+  },
+  "naan": {
+    "Levadura seca": "5 g"
+  },
+  "miso-soup": {
+    "Dashi": "1 sobre o 1 cucharadita de dashi granulado",
+    "Wakame": "5 g seco",
+    "Cebolleta": "1 tallo",
+    "Agua": "1 litro para el caldo"
+  },
+  "spring-rolls": {
+    "Papel de arroz": "8 obleas grandes"
+  },
+  "lomo-saltado": {
+    "Salsa de soja": "3 cucharadas",
+    "Vinagre": "2 cucharadas"
+  },
+  "arroz-chaufa": {
+    "Cebolleta": "2 tallos",
+    "Salsa de soja": "3 cucharadas"
+  },
+  "feijoada": {
+    "Aceite vegetal": "1 cucharada",
+    "Agua": "1,75 litros, añadir según absorción"
+  },
+  "mangú": {
+    "Vinagre": "2 cucharadas"
+  },
+  "pancakes": {
+    "Polvo de hornear": "2 cucharaditas"
+  }
+}));
 export const expandedRecipes=dishes.map(([id,name,country,category,meal,time,ingredientText,kind],index)=>{
  const names=ingredientText.split(",");
  return {id,name,country,category,meal,time,difficulty:time>90?"Alta":time>40?"Media":"Fácil",budget:time<60,emoji:emoji[names[0]]||"🍽️",description:({"albondigas-tomate":"Albóndigas tiernas cocinadas en una salsa de tomate y cebolla hecha en casa.","croquetas-pollo":"Croquetas de pollo con bechamel espesa y rebozado crujiente; la masa necesita al menos 3 horas de refrigeración antes de freír.","gazpacho-andaluz":"Sopa fría de verduras; requiere al menos 2 horas de refrigeración, no incluidas en el tiempo de preparación.","salmorejo":"Crema fría de tomate y pan; necesita al menos 1 hora de refrigeración, no incluida en el tiempo de preparación.","flan-huevo":"Flan horneado al baño María; necesita enfriarse y refrigerarse al menos 4 horas antes de desmoldar.","pizza-margarita":"Pizza casera con masa fermentada; el tiempo total incluye 60–90 minutos de levado.","fabada-asturiana":"Fabada de fabes secas y compango; requiere 10–12 horas de remojo previo, no incluidas en los 150 minutos.","falafel":"Falafel de garbanzos secos; necesita 12–18 horas de remojo y 30 minutos de reposo, no incluidos en los 35 minutos.","feijoada":"Feijoada de frijoles negros secos y carnes; los frijoles necesitan remojo durante la noche, no incluido en los 150 minutos.","zurek":"Sopa polaca de centeno fermentado con salchicha blanca y huevo; el zakwas debe comprarse preparado o fermentarse varios días antes.","naan":"Pan naan fermentado con yogur y levadura; el tiempo total incluye el levado de la masa.","biryani":"Arroz especiado con pollo; el tiempo contempla el remojo del arroz y el marinado breve del pollo.","pollo-guisado-patatas":"Pollo dorado y guisado lentamente con patatas, zanahoria y un sofrito sencillo.","judias-patata-huevo":"Verduras cocidas con un refrito suave de ajo y huevo: comida cotidiana y económica.","pasta-verduras":"Macarrones con verduras de sartén y una salsa ligera de tomate.","crema-calabacin":"Crema suave de calabacín y patata, sin técnicas complicadas ni ingredientes difíciles.","arroz-cubana":"Arroz blanco con tomate casero y huevo frito, un clásico sencillo de diario.","tortilla-calabacin":"Tortilla jugosa de calabacín y cebolla, hecha en una sola sartén.","patatas-pobres":"Patatas, cebolla y pimiento cocinados lentamente hasta quedar tiernos y sabrosos.","sopa-pollo-casera":"Caldo casero con pollo, patata y zanahoria, sencillo y reconfortante.","arroz-verduras-casero":"Arroz de cazuela con verduras habituales y un sofrito casero."}[id]||"Preparación casera de "+country+" con ingredientes cotidianos y pasos sencillos."),ingredients:names,amounts:Object.fromEntries(names.map((n,i)=>[n,recipeAmountOverrides[id]?.[n]||amount(n)])),steps:recipeSpecificSteps[id]||steps[kind],recommendations:({"pollo-parmesana":["Lávate las manos y limpia las superficies después de manipular pollo crudo.","No reutilices platos, pinzas ni utensilios que hayan estado en contacto con el pollo crudo.","Comprueba que el centro del filete alcance 74 °C."]}[id]||[]),servings:id==="hallacas"?8:4,image:({"lentejas-caseras-verduras":"./assets/recipes/lentejas-caseras-con-verduras.jpg","pollo-sudado-colombiano":"./assets/recipes/pollo-sudado-colombiano.jpg","carne-molida-papas":"./assets/recipes/carne-molida-con-papas.jpg","huevos-pericos":"./assets/recipes/huevos-pericos.jpg","kotlet-mielony":"./assets/recipes/kotlet-mielony-polaco.jpg","sopa-tomate-arroz":"./assets/recipes/sopa-de-tomate-con-arroz.jpg","albondigas-tomate":"https://cdn.pixabay.com/photo/2015/02/08/10/31/albondigas-628290_1280.jpg","arroz-cubana":"./assets/recipes/arroz-a-la-cubana.jpg","crema-calabacin":"./assets/recipes/crema-de-calabacin.jpg","pasta-verduras":"./assets/recipes/macarrones-con-verduras.jpg","judias-patata-huevo":"./assets/recipes/judias-verdes-con-patatas-y-huevo.jpg","tortilla-calabacin":"./assets/recipes/tortilla-de-calabacin.jpg","patatas-pobres":"./assets/recipes/patatas-a-lo-pobre.jpg","sopa-pollo-casera":"./assets/recipes/sopa-casera-de-pollo.jpg","arroz-verduras-casero":"./assets/recipes/arroz-con-verduras-hd.jpg"})[id]||("https://que-cocino-hoy-ai.cze-amigo-hever.workers.dev/recipe-images/"+id+"?v=4")};
