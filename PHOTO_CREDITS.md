@@ -191,3 +191,6 @@ Las fotografías se sirven desde los CDN de sus respectivas plataformas. La disp
 | Sopa de pollo | Wotancito | https://commons.wikimedia.org/wiki/File:Sopa_de_pollo.jpg | CC BY-SA 4.0 |
 | Arroz a la cubana | Juliana Barbosa | https://www.pexels.com/photo/rice-with-fried-egg-and-sauce-8688803/ | Pexels License |
 | Crema de calabacín | Bert Christiaens | https://www.pexels.com/photo/person-pouring-soup-on-white-ceramic-bowl-5555791/ | Pexels License |
+| Empanada gallega | Tamorlan | https://commons.wikimedia.org/wiki/File:Empanada_gallega-Chorizo.jpg | CC BY 3.0 |
+| Milanesa de pollo | Polina Tankilevitch | https://www.pexels.com/photo/a-meal-of-deep-fried-chicken-with-dips-6419716/ | Pexels License |
+| Pollo sudado | Muhammad Khawar Nazir | https://www.pexels.com/photo/delicious-chicken-stew-with-potatoes-and-herbs-35156470/ | Pexels License |
