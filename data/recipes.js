@@ -430,7 +430,7 @@ export const recipes = [
     },
     "steps": [
       "Utiliza frijoles ya cocidos y escúrrelos, reservando un poco de su líquido. Si partes de frijoles secos, debes remojarlos y cocerlos por separado antes de empezar; ese tiempo no está incluido en los 45 minutos de la receta.",
-      "Pica finamente la cebolla, el ajo y el tomate; corta la zanahoria en cubitos pequeños. Calienta una cucharada de aceite en una olla a fuego medio. Sofríe la cebolla y la zanahoria 5 minutos, hasta que la cebolla esté transparente.",
+      "Pica finamente la cebolla, el ajo y el tomate; corta la zanahoria en cubitos pequeños. Calienta las dos cucharadas de aceite en una olla a fuego medio. Sofríe la cebolla y la zanahoria 5 minutos, hasta que la cebolla esté transparente.",
       "Añade el ajo y cocina 30 segundos. Incorpora el tomate y cocina 5–7 minutos, removiendo, hasta que pierda el aspecto crudo y se forme una salsa espesa.",
       "Agrega los frijoles cocidos y media taza de su caldo. Mezcla con cuidado y cocina destapado a fuego bajo 12–15 minutos. Si se seca, añade más caldo poco a poco.",
       "Aplasta algunos frijoles contra la pared de la olla para espesar sin triturar todo. Prueba, ajusta sal y pimienta y deja reposar 5 minutos. Sirve cuando el caldo cubra los granos con una textura cremosa."
