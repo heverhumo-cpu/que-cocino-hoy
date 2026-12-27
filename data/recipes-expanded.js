@@ -124,7 +124,7 @@ plate:["Prepara cada componente por separado, respetando sus tiempos de cocción
 mash:["Pela y corta los ingredientes principales en trozos similares.","Cuécelos en agua hasta que estén muy tiernos y se puedan aplastar fácilmente.","Escurre, reserva un poco del líquido y machaca hasta obtener la textura deseada.","Acompaña con el sofrito o guarnición tradicional y sirve caliente."]
 };
 const recipeSpecificSteps={
-"paella-valenciana":["Prepara el pollo y el conejo en trozos, corta las judías verdes y ralla los tomates. Ten a mano el garrofón, el arroz, el pimentón, el azafrán, el aceite y la sal. Calienta agua en una olla aparte.","Calienta el aceite en una paellera amplia. Dora bien el pollo y el conejo por todos sus lados. Añade las judías verdes y sofríelas; aparta un momento del fuego para incorporar el pimentón sin quemarlo y agrega enseguida el tomate rallado.","Cuando el tomate esté sofrito, vierte el agua caliente y añade el garrofón y la sal. Cuece a fuego medio para que se forme el caldo y se cocinen las carnes; si hace falta, repón agua caliente manteniendo el nivel.","Cuando el caldo haya reducido y las carnes estén casi tiernas, añade el azafrán y el arroz, distribuyéndolo uniformemente. Cocina a fuego fuerte unos 5 minutos, después a fuego medio 5 minutos y termina a fuego suave 5–8 minutos. No remuevas el arroz.","Retira del fuego cuando el arroz esté cocido y el líquido se haya absorbido. Deja reposar 5 minutos antes de servir. La receta valenciana tradicional no lleva pimiento morrón, ajo ni caldo preparado."],
+"paella-valenciana":["Prepara el pollo y el conejo en trozos, corta las judías verdes y ralla los tomates. Ten a mano el garrofón, el arroz, el pimentón, el azafrán, el aceite y la sal. Calienta agua en una olla aparte.","Calienta el aceite en una paellera amplia. Dora bien el pollo y el conejo por todos sus lados. Añade las judías verdes y sofríelas; aparta un momento del fuego para incorporar el pimentón sin quemarlo y agrega enseguida el tomate rallado.","Cuando el tomate esté sofrito, vierte el agua caliente y añade el garrofón y la sal. Cuece a fuego medio para que se forme el caldo y se cocinen las carnes; si hace falta, repón agua caliente manteniendo el nivel.","Cuando el caldo haya reducido y las carnes estén casi tiernas, añade el azafrán y el arroz, distribuyéndolo uniformemente. Cocina a fuego fuerte unos 5 minutos, después a fuego medio 5 minutos y termina a fuego suave 5–8 minutos. No remuevas el arroz.","Retira del fuego cuando el arroz esté cocido y el líquido se haya absorbido. Deja reposar 5 minutos antes de servir. "],
 "risotto-champinones":["Limpia los champiñones con un paño húmedo y córtalos en láminas. Pica la cebolla y el ajo. Mantén el caldo caliente en una olla aparte; el risotto necesita añadirlo poco a poco.","Derrite una cucharada de mantequilla o calienta aceite en una olla a fuego medio. Dora los champiñones 4–5 minutos hasta que suelten el agua y tomen color. Retíralos. En la misma olla cocina la cebolla 3 minutos y añade el ajo 30 segundos.","Incorpora el arroz y remueve 1–2 minutos hasta que los bordes se vean ligeramente translúcidos. Añade un cucharón de caldo caliente y remueve con frecuencia hasta que casi se absorba.","Continúa añadiendo caldo de cucharón en cucharón, removiendo y esperando a que se absorba antes de añadir más. Cocina unos 18–20 minutos; el arroz debe quedar cremoso y al dente, no seco ni convertido en sopa.","Devuelve los champiñones, añade el queso rallado y mezcla fuera del fuego. Ajusta sal y pimienta. Deja reposar 1 minuto y sirve inmediatamente."],
 "carbonara":["Corta el guanciale en tiras. Ralla el pecorino romano y mezcla la mayor parte con las yemas de huevo y abundante pimienta negra hasta formar una crema espesa.","Pon agua abundante a hervir y añade sal con moderación. Cuece la pasta hasta que quede al dente; reserva una taza del agua de cocción antes de escurrir.","Dora el guanciale en una sartén a fuego medio hasta que esté crujiente y haya soltado su grasa. Apaga el fuego y deja que la sartén pierda parte del calor; reserva la grasa en la sartén.","Pasa la pasta caliente a la sartén y mezcla para impregnarla. Añade un poco de agua de cocción y, fuera del fuego, incorpora la crema de yemas y pecorino mientras remueves rápidamente.","Ajusta la textura con pequeñas cantidades de agua de cocción hasta obtener una salsa cremosa, sin cuajar el huevo. Sirve enseguida con el resto del pecorino y pimienta. No lleva nata ni cebolla."],
 "pizza-margarita":["Precalienta el horno a su temperatura máxima (idealmente 240–250 °C) con una bandeja gruesa dentro. Disuelve la levadura en agua tibia si la masa la requiere; mezcla con harina y sal y amasa hasta que quede lisa.","Deja reposar la masa tapada hasta que aumente de volumen. Divide y estira una base fina sobre papel de horno, dejando un borde algo más grueso.","Extiende una capa fina de tomate sobre la masa; no la empapes. Distribuye el queso en trozos o rallado y añade unas gotas de aceite de oliva.","Desliza la pizza con el papel sobre la bandeja caliente. Hornea 7–12 minutos, según el horno, hasta que el borde esté inflado y dorado y el queso burbujee.","Retira con cuidado, deja reposar 1 minuto y añade albahaca si dispones de ella. Corta y sirve caliente."],
@@ -557,7 +557,7 @@ const recipeAmountOverrides={
     "Huevos": "2 unidades",
     "Harina": "100 g",
     "Pan rallado": "150 g",
-    "Limón": "1 unidad",
+    "Limón": "1 mediano, en gajos",
     "Aceite vegetal": "100 ml aprox.",
     "Mantequilla": "40 g",
     "Sal": "al gusto",
@@ -711,7 +711,7 @@ const recipeAmountOverrides={
     "Chorizo": "250 g",
     "Pimiento verde": "2 unidades",
     "Pimiento rojo seco": "1–2 unidades",
-    "Cebolla": "1 unidad",
+    "Cebolla": "1 mediana (150 g)",
     "Ajo": "2 dientes",
     "Caldo": "700 ml aprox.",
     "Aceite de oliva": "3 cucharadas",
@@ -786,7 +786,7 @@ const recipeAmountOverrides={
     "Arroz": "150 g en crudo",
     "Cebolla": "1 grande",
     "Ajo": "1 diente",
-    "Huevos": "1 unidad",
+    "Huevos": "1 huevo grande",
     "Perejil": "2 cucharadas picado",
     "Tomate": "500 ml de passata",
     "Sal": "al gusto",
