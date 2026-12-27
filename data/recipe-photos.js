@@ -3,6 +3,7 @@ const pexels = (id, slug, credit, source) => ({
  credit, source, license: "Pexels License — uso gratuito."
 });
 export const recipePhotos = {
+ "arroz-huevo-casero": pexels("28503587","delicious-fried-rice-with-egg-and-vegetables","Nano Erdozain","https://www.pexels.com/photo/delicious-fried-rice-with-egg-and-vegetables-28503587/"),
  "frijoles-guisados": {url:"https://upload.wikimedia.org/wikipedia/commons/0/06/Guiso_de_porotos_rojos_con_arroz_blanco_y_cubiertos_en_la_mesa.jpg",credit:"Horacio Cambeiro",source:"https://commons.wikimedia.org/wiki/File:Guiso_de_porotos_rojos_con_arroz_blanco_y_cubiertos_en_la_mesa.jpg",license:"CC BY-SA 3.0 — https://creativecommons.org/licenses/by-sa/3.0/."},
  "arroz-pollo": pexels("21821575","free-photo-of-chicken-with-rice-served-on-plate","Andres Alaniz","https://www.pexels.com/photo/chicken-with-rice-served-on-plate-21821575/"),
  "tortilla-patata": pexels("20416752","free-photo-of-spanish-omelette-on-a-plate","Agustina Tolosa","https://www.pexels.com/photo/spanish-omelette-on-a-plate-20416752/"),
