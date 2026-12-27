@@ -161,6 +161,11 @@ test("base recipe methods do not introduce unlisted vegetables and cooking stapl
   }
  }
 });
+test("scaled recipe units change singular and plural correctly",()=>{
+ assert.equal(formatRecipeAmount("2 cucharadas","Aceite de oliva",2,4),"1 cucharada de aceite de oliva");
+ assert.equal(formatRecipeAmount("2 dientes","Ajo",2,4),"1 diente de ajo");
+ assert.equal(formatRecipeAmount("4 unidades (600 g)","Pollo",2,4),"2 unidades de pollo (600 g)");
+});
 test("fractional produce amounts render grammatical Spanish",()=>{
  assert.equal(formatRecipeAmount("1½ medianos","Tomate",2,4),"¾ tomate mediano");
  assert.equal(formatRecipeAmount("3 medianos","Tomate",2,4),"1½ tomates medianos");
