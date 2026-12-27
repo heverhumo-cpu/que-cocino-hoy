@@ -301,7 +301,7 @@ Object.assign(recipeSpecificSteps,{
 ],
 "arepa-rellena":["Coloca la harina de maíz precocida en un cuenco y añade la sal. Incorpora el agua poco a poco mientras mezclas con la mano hasta formar una masa suave, húmeda y sin grietas. Deja reposar 5 minutos.","Divide la masa en porciones iguales y forma bolas. Aplana cada una en un disco de aproximadamente 1,5 cm de grosor. Abre con cuidado un bolsillo o corta por la mitad después de cocinar, según el tipo de arepa que prefieras.","Calienta una plancha o sartén a fuego medio-bajo y engrasa ligeramente con mantequilla. Cocina las arepas 5–7 minutos por lado, hasta que se forme una corteza dorada y estén cocidas por dentro.","Abre las arepas aún calientes y rellena con queso blanco rallado o en láminas. Si el queso no se funde con el calor residual, vuelve a ponerlas en la sartén tapadas 1–2 minutos.","Deja reposar un minuto y sirve calientes. No uses harina de trigo: la arepa se prepara con harina de maíz precocida."],
 "pabellon":["Si usas caraotas secas, remójalas durante la noche y cuécelas en agua hasta que estén tiernas; reserva parte del caldo. Cocina el arroz por separado hasta que quede suelto.","Para la carne mechada, cuece la carne en agua o caldo con parte de la cebolla hasta que esté muy tierna. Retírala, reserva una taza del caldo y desmenúzala en hebras finas.","Pica el resto de la cebolla, el pimiento rojo y el ajo. Sofríelos en aceite vegetal; añade la carne desmechada, el tomate triturado, comino, orégano, salsa inglesa y un poco del caldo reservado. Cocina hasta que quede jugosa pero no aguada.","Calienta las caraotas con su caldo y ajusta la sal. Pela los plátanos maduros, córtalos en tajadas largas y fríelos en aceite hasta que estén dorados por ambos lados.","Sirve en una bandeja o plato amplio el arroz blanco, las caraotas negras, la carne mechada y las tajadas de plátano, manteniendo cada preparación separada."],
-"hallacas":["Prepara el aceite de onoto: calienta suavemente el aceite vegetal con las semillas de onoto durante 2–3 minutos, sin quemarlas. Cuela y reserva el aceite coloreado.","Prepara el guiso: sofríe la cebolla y el ajo en una cucharada del aceite de onoto. Añade el tomate y cocina 6–8 minutos hasta que se reduzca. Incorpora primero la carne de res y el cerdo y dóralos; añade el pollo, vierte los 150 ml de caldo y cocina a fuego suave hasta que las carnes estén tiernas y el pollo alcance 74 °C en el centro. Ajusta la sal y deja enfriar completamente el guiso.","Prepara la masa: mezcla la harina de maíz precocida con la sal. Agrega poco a poco el caldo de pollo tibio y dos cucharadas del aceite de onoto hasta obtener una masa suave, maleable y que no se agriete. Divide en 8 porciones iguales.","Limpia las hojas de plátano, sécalas y pásalas brevemente por una sartén caliente o una llama suave para ablandarlas sin quemarlas. Corta la cebolla restante y el pimiento rojo en tiras; escurre las aceitunas y las alcaparras.","Engrasa cada hoja con un poco de aceite de onoto. Coloca una porción de masa en el centro y aplánala en un disco fino de unos 3 mm. Pon una porción de guiso en el centro y adorna con tiras de cebolla y pimiento, una aceituna, algunas alcaparras y pasas.","Envuelve cada hallaca doblando la hoja para formar un paquete rectangular bien cerrado; refuerza con otra hoja si hace falta y ata con hilo de cocina. Cuécelas en una olla grande con agua hirviendo durante 45–60 minutos. Retira con cuidado, deja escurrir y reposar unos minutos antes de servir."],
+"hallacas":["Prepara el aceite de onoto: calienta suavemente el aceite vegetal con las semillas de onoto durante 2–3 minutos, sin quemarlas. Cuela y reserva el aceite coloreado.","Prepara el guiso: sofríe la cebolla y el ajo en una cucharada del aceite de onoto. Añade el tomate y cocina 6–8 minutos hasta que se reduzca. Incorpora primero la carne de res y el cerdo y dóralos; añade el pollo, vierte los 250 ml de caldo y cocina a fuego suave hasta que las carnes estén tiernas y el pollo alcance 74 °C en el centro. Ajusta la sal y deja enfriar completamente el guiso.","Prepara la masa: mezcla la harina de maíz precocida con la sal. Agrega poco a poco el caldo de pollo tibio y dos cucharadas del aceite de onoto hasta obtener una masa suave, maleable y que no se agriete. Divide en 8 porciones iguales.","Limpia las hojas de plátano, sécalas y pásalas brevemente por una sartén caliente o una llama suave para ablandarlas sin quemarlas. Corta la cebolla restante y el pimiento rojo en tiras; escurre las aceitunas y las alcaparras.","Engrasa cada hoja con un poco de aceite de onoto. Coloca una porción de masa en el centro y aplánala en un disco fino de unos 3 mm. Pon una porción de guiso en el centro y adorna con tiras de cebolla y pimiento, una aceituna, algunas alcaparras y pasas.","Envuelve cada hallaca doblando la hoja para formar un paquete rectangular bien cerrado; refuerza con otra hoja si hace falta y ata con hilo de cocina. Cuécelas en una olla grande con agua hirviendo durante 45–60 minutos. Retira con cuidado, deja escurrir y reposar unos minutos antes de servir."],
 "asado-empanadas":[
 "Prepara el relleno: sofríe cebolla picada en aceite hasta que esté transparente. Añade la carne molida, sal y pimienta y cocina hasta que alcance 71 °C en el centro y esté completamente hecha. Deja enfriar y mezcla con huevo duro picado si así lo indica la cantidad de huevos de la receta.",
 "Mezcla la harina con agua, una pizca de sal y aceite o grasa hasta formar una masa lisa. Amasa brevemente, tapa y deja reposar 20 minutos.",
@@ -696,15 +696,15 @@ const recipeAmountOverrides={
   "hallacas": {
     "Harina de maíz": "350 g de harina de maíz precocida",
     "Caldo de pollo": "450 ml tibio para la masa, añadir poco a poco hasta lograr una textura maleable",
-    "Caldo": "150 ml para guisar las carnes",
-    "Agua": "3 litros para hervir las hallacas",
+    "Caldo": "250 ml para guisar las carnes"
+    "Agua": "3–4 litros, o cantidad suficiente para cubrir las hallacas"
     "Carne de res": "250 g en dados pequeños",
     "Cerdo": "250 g de carne magra en dados pequeños",
     "Pollo": "250 g sin piel ni hueso, en dados pequeños",
     "Tomate": "2 medianos (250–300 g), picados finamente",
     "Cebolla": "1 mediana picada para el guiso, más unas tiras para adornar",
     "Ajo": "2 dientes picados",
-    "Aceite vegetal": "3 cucharadas para el aceite de onoto y el guiso",
+    "Aceite vegetal": "4 cucharadas en total para el aceite de onoto, el guiso, la masa y engrasar las hojas"
     "Onoto": "1 cucharadita de semillas",
     "Pimiento rojo": "½ unidad, en tiras finas para adornar",
     "Aceitunas": "8 aceitunas sin hueso",
@@ -767,7 +767,7 @@ const recipeAmountOverrides={
   },
   "paella-valenciana": {
     "Arroz": "400 g",
-    "Pollo": "800 g",
+    "Pollo": "600 g",
     "Conejo": "400 g",
     "Judías verdes": "200 g",
     "Garrofón": "100 g cocido",
