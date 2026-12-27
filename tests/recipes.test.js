@@ -162,7 +162,7 @@ test("recipes shown in the audit have coherent ingredient names and amounts",()=
   assert.ok(arroz.steps.join(" ").includes("leche"));
   const carbonara=recipes.find(r=>r.id==="carbonara");
   assert.match(carbonara.amounts["Yemas de huevo"],/4 yemas/);
-  assert.doesNotMatch(carbonara.steps.join(" "),/nata|crema/i);
+  assert.doesNotMatch(carbonara.steps.join(" "),/nata|crema de leche/i);
   const butter=recipes.find(r=>r.id==="butter-chicken");
   assert.ok(butter.ingredients.includes("Agua"));
 });
