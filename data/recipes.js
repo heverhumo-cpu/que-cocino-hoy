@@ -791,7 +791,8 @@ export const recipes = [
       "Ajo",
       "Pimentón dulce",
       "Sal",
-      "Pimienta"
+      "Pimienta",
+      "Aceite de oliva"
     ],
     "amounts": {
       "Huevos": "2",
@@ -801,11 +802,12 @@ export const recipes = [
       "Ajo": "1 diente",
       "Pimentón dulce": "½ cucharadita",
       "Sal": "al gusto",
-      "Pimienta": "al gusto"
+      "Pimienta": "al gusto",
+      "Aceite de oliva": "1 cucharada"
     },
     "steps": [
       "Pica la cebolla, el pimiento y el ajo.",
-      "Sofríe las verduras hasta que estén tiernas.",
+      "Calienta una cucharada de aceite de oliva en una sartén amplia a fuego medio. Añade la cebolla y el pimiento y sofríe 5–6 minutos hasta que estén tiernos. Incorpora el ajo y cocina 30 segundos, sin dejar que se dore demasiado.",
       "Añade el tomate picado, sal, pimienta y pimentón; cocina hasta formar una salsa.",
       "Haz pequeños huecos y coloca los huevos.",
       "Tapa y cocina a fuego bajo hasta que las claras estén cuajadas."
