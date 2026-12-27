@@ -147,6 +147,25 @@ test("Polish żurek includes potatoes and adjusts fermented rye starter to taste
   assert.ok(zurek.steps.some(step=>/patatas en cubos/i.test(step)));
   assert.ok(zurek.steps.some(step=>/más zakwas/i.test(step)));
 });
+test("recipes shown in the audit have coherent ingredient names and amounts",()=>{
+  const bandeja=recipes.find(r=>r.id==="bandeja-paisa");
+  assert.match(bandeja.amounts.Frijoles,/400 g de frijoles cocidos/);
+  assert.match(bandeja.amounts["Carne de res"],/400 g de carne molida/);
+  const frijoles=recipes.find(r=>r.id==="frijoles-guisados");
+  assert.match(frijoles.amounts.Frijoles,/250 g de frijoles cocidos/);
+  const ceviche=recipes.find(r=>r.id==="ceviche");
+  assert.match(ceviche.amounts.Ají,/opcional/);
+  assert.doesNotMatch(ceviche.steps.join(" "),/pimienta negra/i);
+  const arroz=recipes.find(r=>r.id==="arroz-leche");
+  assert.ok(!arroz.ingredients.includes("Agua"));
+  assert.ok(!arroz.ingredients.includes("Mantequilla"));
+  assert.ok(arroz.steps.join(" ").includes("leche"));
+  const carbonara=recipes.find(r=>r.id==="carbonara");
+  assert.match(carbonara.amounts["Yemas de huevo"],/4 yemas/);
+  assert.doesNotMatch(carbonara.steps.join(" "),/nata|crema/i);
+  const butter=recipes.find(r=>r.id==="butter-chicken");
+  assert.ok(butter.ingredients.includes("Agua"));
+});
 test("visible expanded recipes never reuse generic cooking templates",()=>{
   const visibleExpanded=expandedRecipes.filter(recipe=>!excludedRecipeIds.has(recipe.id));
   const stepArrays=visibleExpanded.map(recipe=>recipe.steps);
