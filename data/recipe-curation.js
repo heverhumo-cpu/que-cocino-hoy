@@ -11,7 +11,7 @@ export const curatedIngredients = [
  ["Jengibre","🫚"],["Garam masala","🧂"],["Cúrcuma","🟡"],["Fideos de arroz","🍜"],
  ["Salsa de pescado","🐟"],["Tamarindo","🟤"],["Brotes de soja","🌱"],["Anís estrellado","⭐"],
  ["Canela en rama","🟤"],["Cilantro","🌿"],["Gambas","🦐"],["Mejillones","🦪"],["Calamar","🦑"],
- ["Azafrán","🌼"],["Fideos ramen","🍜"],["Cebolleta","🧅"],["Tomillo","🌿"],["Pan rallado","🍞"]
+ ["Azafrán","🌼"],["Fideos ramen","🍜"],["Cebolleta","🧅"],["Tomillo","🌿"],["Pan rallado","🍞"],["Pimienta negra","⚫"]
 ].map(([name,emoji])=>({name,emoji}));
 export const curatedRecipes = [
   {
