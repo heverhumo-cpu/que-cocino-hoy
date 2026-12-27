@@ -202,6 +202,39 @@ function updateStepProgress() {
   if($("#stepProgress"))$("#stepProgress").textContent=`${done} de ${total} pasos completados`;
   if($("#stepProgressBar"))$("#stepProgressBar").style.width=total?`${done/total*100}%`:"0%";
 }
+
+/* Visor de fotografías: ampliar al tocar sin abrir la ficha de receta */
+function ensurePhotoViewer(){
+  let dialog=$("#photoViewer");
+  if(dialog)return dialog;
+  dialog=document.createElement("dialog");
+  dialog.id="photoViewer";
+  dialog.className="photo-viewer";
+  dialog.setAttribute("aria-label","Fotografía ampliada");
+  dialog.innerHTML='<button type="button" class="photo-viewer-close" aria-label="Cerrar fotografía">×</button><img class="photo-viewer-image" alt=""><p class="photo-viewer-caption"></p><span class="photo-viewer-hint">Toca fuera de la imagen para cerrar</span>';
+  document.body.append(dialog);
+  dialog.querySelector(".photo-viewer-close").addEventListener("click",()=>dialog.close());
+  dialog.addEventListener("click",event=>{if(event.target===dialog)dialog.close();});
+  return dialog;
+}
+function openPhotoViewer(source){
+  if(!source||!source.src)return;
+  const dialog=ensurePhotoViewer();
+  const image=dialog.querySelector(".photo-viewer-image");
+  image.src=source.currentSrc||source.src;
+  image.alt=source.alt||"Fotografía de la receta";
+  dialog.querySelector(".photo-viewer-caption").textContent=source.alt||"";
+  if(!dialog.open)dialog.showModal();
+}
+document.addEventListener("click",event=>{
+  if(event.target.closest(".photo-credit a"))return;
+  const photo=event.target.closest(".recipe-photo img,.detail-image img,.baby-recipe-art img,.baby-detail-image img");
+  if(!photo||photo.hidden||photo.style.display==="none")return;
+  event.preventDefault();
+  event.stopPropagation();
+  openPhotoViewer(photo);
+},true);
+
 document.addEventListener("click",event=>{
   const ingredient=event.target.closest("[data-ingredient]");
   if(ingredient){const name=ingredient.dataset.ingredient;state.pantry.has(name)?state.pantry.delete(name):state.pantry.add(name);save();renderIngredients($("#ingredientSearch").value);renderRecipes();return;}
