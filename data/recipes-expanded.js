@@ -24,7 +24,7 @@ const dishes = [
 ["bigos","Bigos polaco","Polonia","Polacas","Almuerzo",210,"Repollo,Chucrut,Cerdo,Salchicha ahumada polaca,Cebolla,Tomate,Setas secas,Ciruelas pasas,Laurel,Aceite de oliva,Agua,Sal,Pimienta negra","stew"],
 ["zurek","Żurek polaco casero","Polonia","Polacas","Almuerzo",70,"Caldo,Salchicha blanca polaca,Huevos,Ajo,Cebolla,Zakwas de centeno,Mejorana,Sal,Pimienta negra","soup"],
 ["placki-ziemniaczane","Placki ziemniaczane (tortitas polacas de patata)","Polonia","Polacas","Cena",30,"Patata,Huevos,Harina,Cebolla,Yogur,Aceite de oliva,Sal","fry"],
-["golabki","Gołąbki (rollitos polacos de repollo)","Polonia","Polacas","Almuerzo",80,"Repollo,Carne molida,Arroz,Cebolla,Ajo,Huevos,Perejil,Tomate,Aceite de oliva,Sal,Pimienta negra","stew"],
+["golabki","Gołąbki (rollitos polacos de repollo)","Polonia","Polacas","Almuerzo",80,"Repollo,Carne molida,Arroz,Cebolla,Ajo,Huevos,Perejil,Tomate,Agua,Aceite de oliva,Sal,Pimienta negra","stew"],
 ["goulash","Goulash húngaro","Hungría","Europeas","Almuerzo",100,"Carne de res,Patata,Zanahoria,Chirivía,Pimiento verde,Cebolla,Ajo,Tomate,Aceite vegetal,Agua,Sal,Pimienta negra,Pimentón dulce,Comino,Apio,Laurel","stew"],
 ["schnitzel","Schnitzel de pollo","Austria","Europeas","Almuerzo",30,"Pollo,Huevos,Harina,Pan rallado,Limón,Aceite vegetal,Mantequilla,Sal,Pimienta negra","fry"],
 ["ratatouille","Ratatouille provenzal","Francia","Europeas","Cena",55,"Berenjena,Calabacín,Tomate,Pimiento,Cebolla,Ajo,Aceite de oliva,Sal,Pimienta negra","bake"],
@@ -877,6 +877,7 @@ const recipeAmountOverrides={
     "Huevos": "1 huevo grande",
     "Perejil": "2 cucharadas picado",
     "Tomate": "500 ml de passata",
+    "Agua": "150–200 ml para diluir la salsa",
     "Sal": "al gusto",
     "Pimienta negra": "al gusto",
     "Aceite de oliva": "1 cucharada"
