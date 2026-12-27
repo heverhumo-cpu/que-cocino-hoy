@@ -71,7 +71,7 @@ export function formatRecipeAmount(amount,name,servings=2,baseServings=2){
     const forms={grande:plural?"grandes":"grande",grandes:plural?"grandes":"grande",mediana:plural?"medianas":"mediana",medianas:plural?"medianas":"mediana",mediano:plural?"medianos":"mediano",medianos:plural?"medianos":"mediano",pequeña:plural?"pequeñas":"pequeña",pequeñas:plural?"pequeñas":"pequeña",pequeño:plural?"pequeños":"pequeño",pequeños:plural?"pequeños":"pequeño"};
     return token+" "+nounForm+" "+(forms[adjective[2].toLowerCase()]||adjective[2])+(adjective[3]||"");
   }
-  const unit=text.match(/^((?:\d+(?:[,.]\d+)?(?:[½¼¾])?)|[½¼¾])\s+(tazas?|cucharadas?|cucharaditas?|gramos?|kg|ml|litros?|dientes?|rebanadas?|filetes?|unidades?|puñados?|lonchas?|tortillas?|raciones?)(.*)$/i);
+  const unit=text.match(/^((?:\d+(?:[,.]\d+)?(?:[½¼¾])?)|[½¼¾])\s+(tazas?|cucharadas?|cucharaditas?|gramos?|g|kg|ml|litros?|dientes?|rebanadas?|filetes?|unidades?|puñados?|lonchas?|tortillas?|raciones?)(.*)$/i);
   if(unit){
     const token=unit[1],mixed=token.match(/^(\d+)([½¼¾])$/);
     const qty=mixed?Number(mixed[1])+FRACTIONS[mixed[2]]:(FRACTIONS[token]??Number(token.replace(",",".")));
@@ -80,7 +80,7 @@ export function formatRecipeAmount(amount,name,servings=2,baseServings=2){
       taza:plural?"tazas":"taza",tazas:plural?"tazas":"taza",
       cucharada:plural?"cucharadas":"cucharada",cucharadas:plural?"cucharadas":"cucharada",
       cucharadita:plural?"cucharaditas":"cucharadita",cucharaditas:plural?"cucharaditas":"cucharadita",
-      gramo:plural?"gramos":"gramo",gramos:plural?"gramos":"gramo",
+      gramo:plural?"gramos":"gramo",gramos:plural?"gramos":"gramo",g:"g",
       kg:"kg",ml:"ml",litro:plural?"litros":"litro",litros:plural?"litros":"litro",
       diente:plural?"dientes":"diente",dientes:plural?"dientes":"diente",
       rebanada:plural?"rebanadas":"rebanada",rebanadas:plural?"rebanadas":"rebanada",
