@@ -202,8 +202,12 @@ export const ingredients = [
     "name": "Azúcar",
     "emoji": "🍬"
   }
+  {
+    "name": "Tortillas de trigo",
+    "emoji": "🫓"
+  },
 ];
-export const recipes = [
+[
   {
     "id": "arroz-pollo",
     "name": "Arroz con pollo casero",
@@ -954,9 +958,9 @@ export const recipes = [
       "Pimienta": "al gusto"
     },
     "steps": [
-      "Precalienta el horno a 200 °C. Pela las patatas y córtalas en gajos de tamaño parecido; seca el pollo con papel. Sazona el pollo con sal, pimienta, ajo y un poco de aceite.",
-      "Coloca las patatas en una bandeja amplia, añade aceite, sal y pimienta y mezcla. Distribúyelas en una sola capa y hornéalas 15 minutos antes de añadir el pollo, porque necesitan más tiempo para ablandarse.",
-      "Retira la bandeja con cuidado, mueve las patatas hacia los bordes y coloca el pollo en el centro. Añade un poco de agua o caldo al fondo si la bandeja está completamente seca, sin mojar la piel.",
+      "Precalienta el horno a 200 °C. Pela las patatas y córtalas en gajos; corta la cebolla en cuñas. Seca el pollo con papel y sazónalo con sal, pimienta, ajo picado, un poco de aceite y el zumo de medio limón.",
+      "Coloca las patatas y la cebolla en una bandeja amplia. Añade el resto del aceite, sal y pimienta y mezcla. Distribúyelas en una sola capa y hornéalas 15 minutos antes de añadir el pollo, porque necesitan más tiempo para ablandarse.",
+      "Retira la bandeja con cuidado, mueve las patatas hacia los bordes y coloca el pollo en el centro. Añade unas rodajas de limón y un poco de agua o caldo al fondo si está completamente seco, sin mojar la piel.",
       "Hornea otros 30–40 minutos, volteando las patatas a mitad de cocción. Comprueba el pollo en la parte más gruesa: debe alcanzar 74 °C; las patatas deben estar doradas y atravesarse fácilmente con un tenedor.",
       "Si el pollo está cocido pero la piel necesita más color, activa el grill 2–3 minutos vigilando continuamente. Deja reposar 5 minutos antes de servir."
     ]
@@ -978,7 +982,9 @@ export const recipes = [
       "Tomate",
       "Cebolla",
       "Ajo",
-      "Zanahoria"
+      "Zanahoria",
+      "Aceite de oliva",
+      "Sal"
     ],
     "amounts": {
       "Garbanzos": "1½ tazas cocidas",
@@ -986,14 +992,15 @@ export const recipes = [
       "Tomate": "2 medianos",
       "Cebolla": "½ mediana",
       "Ajo": "1 diente",
-      "Zanahoria": "1 mediana"
+      "Zanahoria": "1 mediana",
+      "Aceite de oliva": "1 cucharada",
+      "Sal": "al gusto"
     },
     "steps": [
-      "Prepara un sofrito con cebolla, ajo y tomate.",
-      "Añade la zanahoria en cubos pequeños y cocina unos minutos.",
-      "Incorpora garbanzos cocidos y un poco de agua o caldo.",
-      "Agrega las espinacas y cocina hasta que se ablanden.",
-      "Ajusta la sazón y sirve caliente."
+      "Calienta el aceite en una cazuela a fuego medio. Sofríe la cebolla picada durante 3–4 minutos; añade el ajo y cocina 30 segundos.",
+      "Incorpora el tomate picado y la zanahoria en cubitos. Cocina 5–6 minutos, removiendo, hasta que el tomate se reduzca y la zanahoria empiece a ablandarse.",
+      "Añade los garbanzos cocidos y un poco de agua o caldo. Cocina a fuego suave 8–10 minutos, hasta que la zanahoria esté tierna.",
+      "Agrega las espinacas y remueve 1–2 minutos hasta que se marchiten. Ajusta la sal y sirve caliente."
     ]
   },
   {
@@ -1012,21 +1019,25 @@ export const recipes = [
       "Arroz",
       "Tomate",
       "Cebolla",
-      "Ajo"
+      "Ajo",
+      "Aceite de oliva",
+      "Sal"
     ],
     "amounts": {
       "Carne molida": "250 g",
       "Arroz": "1 taza",
       "Tomate": "1",
       "Cebolla": "½",
-      "Ajo": "1 diente"
+      "Ajo": "1 diente",
+      "Aceite de oliva": "1 cucharada",
+      "Sal": "al gusto"
     },
     "steps": [
-      "Cuece el arroz siguiendo las instrucciones del paquete.",
-      "Sofríe cebolla y ajo picados.",
-      "Añade el tomate y cocina hasta formar una salsa.",
-      "Incorpora la carne molida y cocina completamente, deshaciendo los grumos.",
-      "Sirve el guiso sobre el arroz caliente."
+      "Cuece el arroz por separado en agua siguiendo las instrucciones del paquete. Mientras tanto, pica la cebolla, el ajo y el tomate.",
+      "Calienta el aceite en una sartén amplia a fuego medio. Sofríe la cebolla 3 minutos, añade el ajo y cocina 30 segundos; incorpora el tomate y cocina hasta formar una salsa.",
+      "Añade la carne molida, sazona con sal y separa los grumos con una cuchara. Cocina completamente hasta que alcance 71 °C en el centro y no queden partes rosadas.",
+      "Si la salsa se seca antes de que la carne esté lista, añade un chorrito de agua. Prueba y ajusta la sal.",
+      "Sirve la carne guisada sobre el arroz caliente."
     ]
   },
   {
@@ -1045,14 +1056,16 @@ export const recipes = [
       "Patata",
       "Cebolla",
       "Crema",
-      "Aceite de oliva"
+      "Aceite de oliva",
+      "Sal"
     ],
     "amounts": {
       "Zanahoria": "3",
       "Patata": "1",
       "Cebolla": "½",
       "Crema": "2 cucharadas",
-      "Aceite de oliva": "2 cucharadas"
+      "Aceite de oliva": "2 cucharadas",
+      "Sal": "al gusto"
     },
     "steps": [
       "Pela y corta las zanahorias, la patata y la cebolla.",
@@ -1074,25 +1087,29 @@ export const recipes = [
     "image": "https://que-cocino-hoy-ai.cze-amigo-hever.workers.dev/recipe-images/quesadillas-verduras?v=2",
     "description": "Una cena rápida y adaptable con verduras salteadas y queso fundido.",
     "ingredients": [
-      "Harina",
+      "Tortillas de trigo",
       "Queso",
       "Tomate",
       "Cebolla",
-      "Pimiento"
+      "Pimiento",
+      "Aceite de oliva",
+      "Sal"
     ],
     "amounts": {
-      "Harina": "2 tortillas de trigo",
       "Queso": "60 g",
       "Tomate": "½",
       "Cebolla": "¼",
-      "Pimiento": "½"
+      "Pimiento": "½",
+      "Tortillas de trigo": "2 unidades medianas",
+      "Aceite de oliva": "1 cucharada",
+      "Sal": "al gusto"
     },
     "steps": [
-      "Corta las verduras en tiras pequeñas y saltéalas hasta que estén tiernas.",
-      "Coloca queso y verduras sobre una tortilla.",
-      "Cubre con otra tortilla o dóblala por la mitad.",
-      "Dora en una sartén a fuego medio hasta que el queso se funda.",
-      "Corta en porciones y sirve caliente."
+      "Corta la cebolla y el pimiento en tiras finas y el tomate en cubitos pequeños. Ralla o desmenuza el queso.",
+      "Calienta el aceite en una sartén a fuego medio. Sofríe la cebolla y el pimiento durante 4–5 minutos, hasta que estén tiernos.",
+      "Añade el tomate y una pizca de sal. Cocina 2–3 minutos más, hasta que pierda parte de su líquido; retira el relleno y limpia la sartén si queda húmeda.",
+      "Reparte el queso y las verduras sobre una tortilla de trigo y cúbrela con la otra tortilla, o dobla una tortilla por la mitad. No pongas demasiado relleno para que no se salga.",
+      "Dora la quesadilla en una sartén seca a fuego medio 2–3 minutos por lado, presionando suavemente, hasta que la superficie esté tostada y el queso fundido. Corta en porciones y sirve caliente."
     ]
   },
   {
@@ -1183,14 +1200,16 @@ export const recipes = [
       "Zanahoria",
       "Patata",
       "Cebolla",
-      "Ajo"
+      "Ajo",
+      "Sal"
     ],
     "amounts": {
       "Pollo": "250 g",
       "Zanahoria": "1",
       "Patata": "1",
       "Cebolla": "½",
-      "Ajo": "1 diente"
+      "Ajo": "1 diente",
+      "Sal": "al gusto"
     },
     "steps": [
       "Coloca el pollo en una olla con agua, cebolla y ajo.",
@@ -1214,16 +1233,18 @@ export const recipes = [
     "ingredients": [
       "Pollo",
       "Patata",
-      "Aceite de oliva"
+      "Aceite de oliva",
+      "Sal"
     ],
     "amounts": {
       "Pollo": "300 g",
       "Patata": "2 medianas",
-      "Aceite de oliva": "2 cucharadas"
+      "Aceite de oliva": "2 cucharadas",
+      "Sal": "al gusto"
     },
     "steps": [
       "Corta las papas en cubos pequeños y el pollo en trozos parecidos.",
-      "Calienta una sartén antiadherente; si tienes aceite, añade una pequeña cantidad.",
+      "Calienta una cucharada del aceite de oliva en una sartén antiadherente a fuego medio. Añade el pollo, sazona ligeramente con sal y dóralo por todos sus lados.",
       "Dora el pollo por todos sus lados y agrega las papas.",
       "Añade un chorrito de agua, tapa y cocina a fuego medio-bajo, removiendo de vez en cuando.",
       "Comprueba que las papas estén tiernas y que el pollo esté completamente cocido antes de servir."
@@ -1347,12 +1368,14 @@ export const recipes = [
     "ingredients": [
       "Huevos",
       "Patata",
-      "Aceite de oliva"
+      "Aceite de oliva",
+      "Sal"
     ],
     "amounts": {
       "Huevos": "2",
       "Patata": "1 grande (250–300 g)",
-      "Aceite de oliva": "2 cucharadas"
+      "Aceite de oliva": "2 cucharadas",
+      "Sal": "al gusto"
     },
     "steps": [
       "Pela la patata y córtala en dados de aproximadamente 1,5 cm. Enjuágalos para retirar el exceso de almidón y sécalos muy bien con un paño.",
@@ -1376,19 +1399,23 @@ export const recipes = [
     "ingredients": [
       "Pasta",
       "Pollo",
-      "Ajo"
+      "Ajo",
+      "Aceite de oliva",
+      "Sal"
     ],
     "amounts": {
       "Pasta": "180 g",
       "Pollo": "200 g",
-      "Ajo": "1 diente"
+      "Ajo": "1 diente",
+      "Aceite de oliva": "1 cucharada",
+      "Sal": "para el agua de cocción y al gusto"
     },
     "steps": [
-      "Cuece la pasta en agua siguiendo las indicaciones del paquete.",
-      "Corta el pollo en tiras pequeñas y cocínalo completamente en una sartén.",
-      "Añade el ajo picado y cocina brevemente sin dejar que se queme.",
-      "Agrega la pasta escurrida y un poco de agua de cocción.",
-      "Mezcla y sirve caliente."
+      "Pon agua abundante a hervir, añade sal y cuece la pasta según el tiempo del paquete. Reserva un poco del agua de cocción antes de escurrir.",
+      "Corta el pollo en tiras pequeñas y sazónalo ligeramente. Calienta el aceite en una sartén y cocina el pollo por todos sus lados hasta que alcance 74 °C en el centro.",
+      "Añade el ajo picado y cocina 30 segundos, sin dejar que se queme.",
+      "Agrega la pasta escurrida y un poco del agua reservada. Mezcla a fuego bajo para que el ajo y los jugos del pollo se repartan.",
+      "Prueba, ajusta la sal y sirve caliente."
     ]
   },
   {
@@ -1406,20 +1433,24 @@ export const recipes = [
       "Pollo",
       "Tomate",
       "Arroz",
-      "Cebolla"
+      "Cebolla",
+      "Aceite de oliva",
+      "Sal"
     ],
     "amounts": {
       "Pollo": "300 g",
       "Tomate": "2",
       "Arroz": "1 taza",
-      "Cebolla": "½"
+      "Cebolla": "½",
+      "Aceite de oliva": "1 cucharada",
+      "Sal": "al gusto"
     },
     "steps": [
-      "Prepara el arroz por separado siguiendo las instrucciones del paquete.",
-      "Dora los trozos de pollo en una olla.",
-      "Añade cebolla y tomate picados y cocina hasta formar una salsa.",
-      "Agrega un poco de agua, tapa y cocina hasta que el pollo esté completamente hecho.",
-      "Sirve el pollo con su salsa sobre el arroz."
+      "Prepara el arroz por separado siguiendo las instrucciones del paquete y mantenlo caliente.",
+      "Calienta el aceite en una olla a fuego medio. Sazona el pollo con sal y dóralo por todos sus lados.",
+      "Añade la cebolla picada y cocina 3 minutos. Incorpora el tomate picado y cocina 5–7 minutos, hasta que se ablande y forme una salsa.",
+      "Agrega un poco de agua, tapa y cocina a fuego suave hasta que el pollo alcance 74 °C en el centro y esté completamente hecho. Si la salsa se seca, añade más agua poco a poco.",
+      "Prueba la salsa, ajusta la sal y sirve el pollo con su salsa sobre el arroz."
     ]
   },
   {
@@ -1436,18 +1467,22 @@ export const recipes = [
     "ingredients": [
       "Pescado blanco",
       "Patata",
-      "Limón"
+      "Limón",
+      "Aceite de oliva",
+      "Sal"
     ],
     "amounts": {
       "Pescado blanco": "2 filetes",
       "Patata": "2 medianas",
-      "Limón": "½"
+      "Limón": "½",
+      "Aceite de oliva": "1 cucharada",
+      "Sal": "al gusto"
     },
     "steps": [
-      "Cuece las papas en trozos hasta que estén tiernas.",
-      "Cocina el pescado en una sartén o al horno hasta que se desmenuce fácilmente y esté completamente hecho.",
-      "Añade zumo de limón al pescado.",
-      "Sirve con las papas y ajusta la sazón."
+      "Pela las patatas, córtalas en trozos regulares y cuécelas en agua hasta que estén tiernas al pincharlas. Escúrrelas.",
+      "Sazona los filetes de pescado con sal y unas gotas de limón. Calienta el aceite en una sartén antiadherente a fuego medio.",
+      "Cocina el pescado 2–4 minutos por lado, según el grosor, hasta que esté opaco y se separe fácilmente en lascas; evita sobrecocerlo.",
+      "Sirve con las patatas y el resto del limón. Comprueba que el centro del pescado esté completamente cocinado."
     ]
   },
   {
@@ -1465,20 +1500,23 @@ export const recipes = [
       "Garbanzos",
       "Tomate",
       "Cebolla",
-      "Ajo"
+      "Ajo",
+      "Aceite de oliva",
+      "Sal"
     ],
     "amounts": {
       "Garbanzos": "1½ tazas cocidos",
       "Tomate": "2",
       "Cebolla": "½",
-      "Ajo": "1 diente"
+      "Ajo": "1 diente",
+      "Aceite de oliva": "1 cucharada",
+      "Sal": "al gusto"
     },
     "steps": [
-      "Sofríe la cebolla y el ajo picados.",
-      "Añade el tomate y cocina hasta que se ablande.",
-      "Incorpora los garbanzos cocidos y un poco de agua.",
-      "Cocina diez minutos para integrar los sabores.",
-      "Ajusta la sazón y sirve."
+      "Calienta el aceite en una sartén u olla pequeña a fuego medio. Añade la cebolla picada y cocina 3–4 minutos hasta que esté blanda.",
+      "Agrega el ajo y cocina 30 segundos. Incorpora el tomate picado y una pizca de sal; cocina 6–8 minutos hasta formar una salsa espesa.",
+      "Añade los garbanzos cocidos y un poco de agua. Mezcla y cocina a fuego bajo 8–10 minutos para integrar los sabores.",
+      "Aplasta algunos garbanzos contra la pared de la olla si quieres espesar la salsa. Prueba, ajusta la sal y sirve caliente."
     ]
   },
   {
@@ -1566,13 +1604,15 @@ export const recipes = [
       "Brócoli",
       "Patata",
       "Cebolla",
-      "Leche"
+      "Leche",
+      "Sal"
     ],
     "amounts": {
       "Brócoli": "1 pequeño",
       "Patata": "1",
       "Cebolla": "½",
-      "Leche": "½ taza"
+      "Leche": "½ taza",
+      "Sal": "al gusto"
     },
     "steps": [
       "Lava y corta el brócoli, la papa y la cebolla.",
@@ -1596,19 +1636,23 @@ export const recipes = [
     "ingredients": [
       "Cerdo",
       "Cebolla",
-      "Ajo"
+      "Ajo",
+      "Aceite de oliva",
+      "Sal"
     ],
     "amounts": {
       "Cerdo": "300 g",
       "Cebolla": "1",
-      "Ajo": "1 diente"
+      "Ajo": "1 diente",
+      "Aceite de oliva": "1 cucharada",
+      "Sal": "al gusto"
     },
     "steps": [
-      "Corta el cerdo en cubos y la cebolla en tiras.",
-      "Dora la carne por todos sus lados en una olla.",
-      "Añade la cebolla y el ajo y cocina hasta que se ablanden.",
-      "Agrega un poco de agua, tapa y cocina a fuego bajo hasta que el cerdo esté tierno y completamente cocido.",
-      "Reduce el líquido si deseas una salsa más espesa."
+      "Corta el cerdo en cubos de tamaño parecido y la cebolla en tiras. Sazona la carne con sal.",
+      "Calienta el aceite en una olla a fuego medio-alto y dora el cerdo por todos sus lados, trabajando en tandas si es necesario.",
+      "Añade la cebolla y el ajo picado. Cocina 4–5 minutos hasta que se ablanden y empiecen a dorarse.",
+      "Agrega un poco de agua, tapa y cocina a fuego bajo hasta que el cerdo esté tierno y alcance al menos 71 °C en el centro.",
+      "Destapa y reduce el líquido si deseas una salsa más espesa. Prueba y ajusta la sal antes de servir."
     ]
   },
   {
