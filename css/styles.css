@@ -592,3 +592,9 @@ main{max-width:1240px;padding:0 clamp(18px,3vw,34px)}
 @keyframes limon-pulse{0%,100%{transform:scale(1);opacity:.65}50%{transform:scale(1.07);opacity:.15}}
 @media(max-width:600px){.limon-widget{right:12px;bottom:calc(84px + env(safe-area-inset-bottom));gap:9px}.limon-launcher{width:66px;height:66px;border-radius:22px}.limon-panel{width:min(330px,calc(100vw - 24px));padding:14px}.limon-panel-head img{width:50px;height:50px}}
 @media(prefers-reduced-motion:reduce){.limon-launcher-glow{animation:none}.limon-panel{animation:none}}
+
+
+/* El personaje completo de portada es una zona táctil accesible */
+.hero-art{cursor:pointer;touch-action:manipulation}
+.hero-art .hero-mascot,.hero-art .mascot-note,.hero-art .floating{pointer-events:auto}
+.hero-art:focus-visible{outline:3px solid #e9823e;outline-offset:5px;border-radius:28px}
