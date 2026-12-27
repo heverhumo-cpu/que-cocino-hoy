@@ -394,3 +394,133 @@ main{max-width:1240px;padding:0 clamp(18px,3vw,34px)}
 @media(prefers-reduced-motion:reduce){
   *,*::before,*::after{scroll-behavior:auto!important;animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}
 }
+
+
+/* PERSONALIDAD DE MARCA · LIMÓN, EL COMPAÑERO DE COCINA */
+.brand-mark{
+  width:48px;height:48px;border-radius:17px;
+  background:linear-gradient(145deg,#fff1a0,#f6d94d);
+  border:1px solid #e8cf58;
+  box-shadow:0 5px 15px rgba(175,143,39,.16),inset 0 1px 0 #fff8c9;
+  overflow:hidden;
+}
+.brand-mark img{width:125%;height:125%;object-fit:contain;transform:translateY(3px)}
+.brand{letter-spacing:-.55px}
+.brand b{color:#d87839}
+.hero{
+  background:
+    radial-gradient(ellipse at 82% 45%,rgba(255,255,255,.62),transparent 30%),
+    radial-gradient(circle at 5% 100%,rgba(255,255,255,.38),transparent 28%),
+    linear-gradient(118deg,#eaf0d8 0%,#dce9cf 50%,#c9dfc5 100%);
+  border:1px solid rgba(255,255,255,.8);
+  box-shadow:0 22px 55px rgba(52,82,53,.09),inset 0 1px 0 #ffffffa8;
+}
+.hero:before{
+  content:"";position:absolute;width:270px;height:270px;border:1px dashed rgba(92,126,76,.18);
+  border-radius:50%;right:7%;top:50%;transform:translateY(-50%);
+}
+.hero:after{
+  content:"";position:absolute;inset:auto 0 0;height:7px;
+  background:linear-gradient(90deg,#e9823e 0 22%,#78976b 22% 72%,#d8e6c8 72%);
+  opacity:.75;
+}
+.hero-kicker{display:flex;align-items:center;gap:8px}
+.kicker-spark{color:#df813c;font-size:17px}
+.hero h1{letter-spacing:-2.9px}
+.hero-art{
+  width:350px;height:330px;position:relative;display:grid;place-items:center;
+  isolation:isolate;
+}
+.hero-mascot{
+  position:relative;z-index:2;width:min(100%,310px);height:auto;
+  filter:drop-shadow(0 18px 19px rgba(48,74,43,.13));
+  animation:mascot-bob 4.5s ease-in-out infinite;
+}
+.mascot-orbit{
+  position:absolute;border:1px solid rgba(91,124,75,.22);border-radius:50%;
+  width:280px;height:280px;z-index:0;
+}
+.orbit-two{width:320px;height:320px;border-style:dashed;transform:rotate(24deg)}
+.mascot-note{
+  position:absolute;z-index:3;padding:9px 14px;border-radius:999px;
+  color:#38583d;background:#fffdf3;border:1px solid #e7e8d7;
+  box-shadow:0 7px 18px rgba(49,83,53,.1);font-size:12px;font-weight:800;
+}
+.note-top{right:1px;top:38px;transform:rotate(6deg)}
+.note-bottom{left:0;bottom:34px;background:#fff0df;color:#b85f2e;transform:rotate(-5deg)}
+.hero .floating{z-index:3;font-size:35px}
+.hero .tomato{top:18px;left:15px;right:auto}
+.hero .leaf{bottom:18px;left:36px}
+.hero .pasta{right:8px;bottom:55px}
+.hero-actions{position:relative;z-index:2}
+.hero-proof{gap:18px;flex-wrap:wrap}
+.hero-proof span{display:inline-flex;align-items:center;gap:5px}
+.section-heading h2{position:relative}
+.home-recipes-section .section-heading h2:after{
+  content:"";display:block;width:46px;height:4px;border-radius:5px;
+  background:linear-gradient(90deg,#e9823e,#f2c56a);margin-top:10px;
+}
+.category-chip{box-shadow:0 3px 9px rgba(40,60,44,.035)}
+.category-chip.active{box-shadow:0 7px 17px rgba(53,93,64,.18)}
+.recipe-card{border-radius:23px}
+.recipe-card:nth-child(4n+1){border-bottom:3px solid #e9bd57}
+.recipe-card:nth-child(4n+2){border-bottom:3px solid #8eae7d}
+.recipe-card:nth-child(4n+3){border-bottom:3px solid #e8a17b}
+.recipe-card:nth-child(4n){border-bottom:3px solid #b2a1c9}
+.recipe-category{display:inline-flex;align-items:center;gap:5px;padding:5px 8px;border-radius:999px;background:#eff4e8}
+.baby-promo{
+  position:relative;overflow:hidden;
+  background:linear-gradient(110deg,#f1f5e8 0%,#fff5e9 100%);
+  border:1px solid #e8eadc;
+}
+.baby-promo:after{
+  content:"✳";position:absolute;right:26%;top:-34px;font-size:130px;
+  color:rgba(222,160,91,.12);pointer-events:none;transform:rotate(18deg);
+}
+.pantry-panel,.shopping-card,.lab-card,.day-card{position:relative;overflow:hidden}
+.pantry-panel:before,.shopping-card:before{
+  content:"";position:absolute;top:0;left:25px;right:25px;height:3px;
+  background:linear-gradient(90deg,#e9823e,#e9c85d,#8aa77b);border-radius:0 0 5px 5px;
+}
+.bottom-nav{
+  background:rgba(255,255,255,.93);
+  backdrop-filter:blur(22px) saturate(1.35);
+  border-top:1px solid rgba(220,228,217,.9);
+  box-shadow:0 -8px 28px rgba(36,58,42,.055);
+}
+.nav-item{font-weight:650;transition:color .2s,transform .2s}
+.nav-item span{
+  width:39px;height:35px;display:grid;place-items:center;
+  border-radius:13px;font-size:21px;line-height:1;
+  background:transparent;transition:background .2s,transform .2s;
+}
+.nav-item.active span{background:#edf3e6;transform:translateY(-2px)}
+.nav-item.active{color:#426b49}
+.bottom-nav .nav-item.active::before{background:#e9823e}
+.recipe-dialog{background:#f6f7f1}
+.detail-content h2{font-family:'DM Sans',sans-serif}
+@keyframes mascot-bob{0%,100%{transform:translateY(0) rotate(-1deg)}50%{transform:translateY(-9px) rotate(1deg)}}
+@media(max-width:760px){
+  .brand-mark{width:42px;height:42px;border-radius:15px}
+  .hero{padding:27px 19px 31px}
+  .hero:before{width:155px;height:155px;right:3%;top:43%}
+  .hero-art{width:145px;height:178px;margin-right:-24px;overflow:visible}
+  .hero-mascot{width:160px;max-width:none}
+  .mascot-orbit{width:145px;height:145px}
+  .orbit-two{width:165px;height:165px}
+  .mascot-note{font-size:9px;padding:6px 9px}
+  .note-top{right:-2px;top:8px}
+  .note-bottom{left:-8px;bottom:10px}
+  .hero .floating{font-size:22px}
+  .hero .tomato{top:5px;left:0}
+  .hero .leaf{bottom:2px;left:12px}
+  .hero .pasta{right:-10px;bottom:26px}
+  .hero-proof{font-size:9px;gap:8px}
+  .nav-item span{width:34px;height:31px;font-size:19px}
+}
+@media(max-width:390px){
+  .hero-art{width:122px;margin-right:-23px}
+  .hero-mascot{width:143px}
+  .hero h1{font-size:32px}
+}
+@media(prefers-reduced-motion:reduce){.hero-mascot{animation:none}}
