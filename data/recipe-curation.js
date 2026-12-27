@@ -1,7 +1,7 @@
 // Revisión editorial del catálogo: se retiran preparaciones demasiado elementales,
 // salsas/acompañamientos aislados y combinaciones que no funcionan como receta completa.
 export const excludedRecipeIds = new Set([
- "pasta-tomate","huevos-revueltos","ensalada-aguacate","manzana-yogur",
+ "pasta-tomate","huevos-revueltos","ensalada-aguacate","manzana-yogur","ajiaco",
  "tostadas-aguacate","tortitas-manzana","porridge-manzana","sandwich-pollo",
  "arroz-atun","bruschetta","tzatziki","hummus","naan","pico-gallo",
  "patacones","pao-queijo","mangú","patatas-pobres","pancakes","crepes"
