@@ -183,3 +183,6 @@ Las fotografías se sirven desde los CDN de sus respectivas plataformas. La disp
 | Chili con carne | MartinThoma | https://commons.wikimedia.org/wiki/File:Chili-con-Carne.jpg | CC0 1.0 |
 | Croquetas de pollo | Leonardo Aquino | https://www.pexels.com/photo/a-plate-with-fried-chicken-sticks-and-dipping-sauce-27609407/ | Pexels License |
 | Pasta con verduras | Deacon Medak | https://www.pexels.com/photo/plate-with-noodles-vegetables-and-roll-15550299/ | Pexels License |
+| Shakshuka verde | HaJunkiyada | https://commons.wikimedia.org/wiki/File:Liat_Portal_for_Foodie_Disorder_-_Green_shakshuka_with_spinach_and_egg.jpg | CC BY-SA 4.0 |
+| Kimchi pancake (kimchijeon) | Chiyako92 | https://commons.wikimedia.org/wiki/File:Kimchijeon_at_Okja_Restaurant,_Milan,_2022.jpg | CC BY-SA 4.0 |
+| Pupusas salvadoreñas | JMRAFFi | https://commons.wikimedia.org/wiki/File:Pupusas_El_Salvador_Centro_America.JPG | CC BY-SA 4.0 |
