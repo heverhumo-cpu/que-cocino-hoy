@@ -1266,7 +1266,8 @@ Object.assign(recipeAmountOverrides, {
     "Harina": "250 g",
     "Huevos": "2 unidades",
     "Leche": "60 ml",
-    "Mantequilla": "80 g derretida"
+    "Mantequilla": "80 g derretida",
+    "Polvo de hornear": "1 cucharadita"
   },
   "sopa-calabaza": {
     "Calabaza": "700 g pelada y en cubos",
