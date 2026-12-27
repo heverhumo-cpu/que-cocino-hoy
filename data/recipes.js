@@ -308,12 +308,12 @@ export const recipes = [
       "Huevos": "4",
       "Patata": "2 medianas",
       "Cebolla": "½",
-      "Aceite de oliva": "2 cucharadas",
+      "Aceite de oliva": "120 ml aprox. (para confitar y escurrir)",
       "Sal": "al gusto"
     },
     "steps": [
       "Pela y corta las patatas en láminas finas; corta la cebolla.",
-      "Cocina las patatas y la cebolla en una sartén con aceite hasta que estén tiernas.",
+      "Calienta el aceite en una sartén amplia a fuego medio-bajo. Añade las patatas y la cebolla; deben quedar casi cubiertas. Cocina suavemente 15–20 minutos, removiendo con cuidado, hasta que estén tiernas sin dorarse demasiado. Escurre y reserva el aceite para reutilizarlo.",
       "Bate los huevos con sal y mezcla con las patatas escurridas.",
       "Vierte la mezcla en una sartén antiadherente.",
       "Cuaja a fuego medio-bajo y dale la vuelta con ayuda de un plato. Cocina hasta el punto deseado."
@@ -552,24 +552,24 @@ export const recipes = [
     "description": "Doradas por fuera y suaves por dentro, para rellenar a tu gusto.",
     "ingredients": [
       "Harina de maíz",
+      "Agua",
       "Queso",
-      "Leche",
       "Sal",
-      "Harina"
+      "Mantequilla"
     ],
     "amounts": {
-      "Harina de maíz": "1 taza",
-      "Queso": "½ taza",
-      "Leche": "¾ taza",
-      "Sal": "al gusto",
-      "Harina": "2 cucharadas"
+      "Harina de maíz": "1 taza (150 g) de harina de maíz precocida",
+      "Agua": "¾ taza (180 ml) tibia, añadir poco a poco",
+      "Queso": "½ taza (60–70 g) rallado",
+      "Sal": "½ cucharadita",
+      "Mantequilla": "1 cucharada para la masa y la plancha"
     },
     "steps": [
-      "Mezcla la harina de maíz con una pizca de sal.",
-      "Añade poco a poco la leche y amasa hasta que no se pegue a las manos.",
-      "Incorpora el queso desmenuzado y deja reposar cinco minutos.",
-      "Forma discos de grosor uniforme.",
-      "Cocina en sartén a fuego medio-bajo, girando para dorar ambos lados y cocinar el centro."
+      "Mezcla la harina de maíz precocida con la sal en un cuenco. Añade el agua tibia poco a poco y mezcla hasta hidratar toda la harina.",
+      "Incorpora el queso rallado y la mantequilla blanda. Amasa 2–3 minutos hasta obtener una masa suave que no se agriete al formar un disco. Si está seca, añade agua de cucharada en cucharada; si está pegajosa, deja reposar antes de corregir.",
+      "Deja reposar la masa 5 minutos. Divide en 4 porciones y forma discos de aproximadamente 1 cm de grosor, alisando los bordes.",
+      "Calienta una plancha o sartén a fuego medio-bajo y engrasa ligeramente con mantequilla. Cocina las arepas 5–7 minutos por lado, hasta que estén doradas y cocidas por dentro.",
+      "Deja reposar un minuto y sirve calientes. Si las quieres más crujientes, termina 5 minutos en horno precalentado a 180 °C."
     ]
   },
   {
@@ -1245,7 +1245,7 @@ export const recipes = [
     "steps": [
       "Corta las papas en cubos pequeños y el pollo en trozos parecidos.",
       "Calienta una cucharada del aceite de oliva en una sartén antiadherente a fuego medio. Añade el pollo, sazona ligeramente con sal y dóralo por todos sus lados.",
-      "Dora el pollo por todos sus lados y agrega las papas.",
+      "Cuando el pollo esté dorado por fuera, agrega las papas cortadas y mezcla para que se impregnen del aceite y los jugos.",
       "Añade un chorrito de agua, tapa y cocina a fuego medio-bajo, removiendo de vez en cuando.",
       "Comprueba que las papas estén tiernas y que el pollo esté completamente cocido antes de servir."
     ]
@@ -1618,8 +1618,8 @@ export const recipes = [
       "Lava y corta el brócoli, la papa y la cebolla.",
       "Cocina las verduras en agua hasta que estén tiernas.",
       "Escurre reservando parte del líquido.",
-      "Tritura con leche y un poco del líquido reservado hasta lograr la textura deseada.",
-      "Tritura con leche y un poco del líquido reservado hasta lograr la textura deseada. Calienta suavemente, añade sal poco a poco y prueba antes de servir."
+      "Tritura con la leche y parte del líquido reservado hasta obtener una crema lisa. Añade más líquido poco a poco si hace falta ajustar la textura.",
+      "Devuelve la crema a la olla y calienta suavemente sin dejar que hierva con fuerza. Añade sal poco a poco, prueba y sirve caliente."
     ]
   },
   {
