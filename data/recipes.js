@@ -1494,22 +1494,24 @@ export const recipes = [
     "description": "Arepa dorada rellena de huevo, inspirada en un clásico colombiano.",
     "ingredients": [
       "Harina de maíz",
+      "Agua",
       "Huevos",
-      "Sal",
-      "Harina"
+      "Aceite vegetal",
+      "Sal"
     ],
     "amounts": {
-      "Harina de maíz": "1 taza",
-      "Huevos": "2",
-      "Sal": "al gusto",
-      "Harina": "2 cucharadas"
+      "Harina de maíz": "1 taza de harina de maíz precocida",
+      "Agua": "¾–1 taza, añadir poco a poco",
+      "Huevos": "2 unidades (1 por arepa)",
+      "Aceite vegetal": "500 ml aprox. para freír por inmersión",
+      "Sal": "½ cucharadita para la masa, más una pizca para los huevos"
     },
     "steps": [
-      "Mezcla la harina de maíz con agua y una pizca de sal hasta formar una masa suave.",
-      "Forma dos discos y cocina en sartén hasta que estén firmes por ambos lados.",
-      "Abre con cuidado un bolsillo lateral en cada arepa.",
-      "Rellena con huevo batido usando una abertura pequeña y sella la masa.",
-      "Termina la cocción a fuego medio-bajo hasta que la masa esté hecha y el huevo cuajado."
+      "Mezcla la harina de maíz precocida con la sal. Añade el agua poco a poco y amasa hasta obtener una masa suave, homogénea y moldeable, que no se agriete al aplanarla. Déjala reposar 5 minutos para que la harina absorba el agua.",
+      "Divide la masa en dos porciones iguales y forma discos de unos ½ cm de grosor. Reserva una bolita pequeña de masa cruda: servirá para cerrar las aberturas después.",
+      "Calienta abundante aceite en una olla o sartén honda a unos 170–180 °C. Fríe las arepas de una en una; al inflarse y tomar un color dorado claro, retíralas con espumadera y déjalas escurrir brevemente. Deben formar una cavidad interior, no quedar completamente tostadas todavía.",
+      "Cuando puedas manipularlas sin quemarte, haz una abertura pequeña en un borde sin atravesar la arepa. Casca cada huevo en una taza pequeña y deslízalo con cuidado dentro de la cavidad; añade una pizca de sal. Cierra la abertura con un trocito de la masa cruda reservada y presiona para sellar.",
+      "Vuelve a freír cada arepa hasta que la masa quede dorada y el huevo cuajado a tu gusto. Mantén el aceite caliente pero sin humear; si se dora demasiado rápido, baja el fuego para que el huevo alcance a cocinarse. Escurre sobre papel y sirve caliente."
     ]
   },
   {
@@ -1527,22 +1529,26 @@ export const recipes = [
       "Harina",
       "Patata",
       "Queso",
+      "Cebolla",
       "Huevos",
+      "Mantequilla",
       "Sal"
     ],
     "amounts": {
-      "Harina": "2 tazas",
-      "Patata": "2 medianas",
-      "Queso": "100 g",
-      "Huevos": "1",
+      "Harina": "350 g",
+      "Patata": "500 g pelada",
+      "Queso": "150 g de twaróg, requesón seco o queso fresco desmenuzable",
+      "Cebolla": "1 mediana, picada fina",
+      "Huevos": "1 unidad para la masa",
+      "Mantequilla": "20 g para la cebolla y servir",
       "Sal": "al gusto"
     },
     "steps": [
-      "Cuece las papas y haz un puré; mezcla con el queso.",
-      "Prepara una masa con harina, huevo, agua y una pizca de sal.",
-      "Estira la masa y corta círculos.",
-      "Coloca una cucharadita de relleno en cada círculo y sella bien los bordes.",
-      "Cuece los pierogi en agua hirviendo hasta que floten y sirve; puedes dorarlos en sartén."
+      "Pela las patatas, córtalas en trozos y cuécelas en agua con sal hasta que estén muy tiernas. Escúrrelas bien y machácalas mientras siguen calientes; deja que pierdan el vapor.",
+      "Pica la cebolla y cocínala lentamente con la mantequilla hasta que esté blanda y dorada. Mézclala con las patatas y el queso desmenuzado. Prueba y ajusta la sal; deja enfriar completamente el relleno antes de formar los pierogi.",
+      "Para la masa, mezcla la harina con el huevo y una pizca de sal. Añade agua tibia poco a poco (aproximadamente 150 ml) y amasa 8–10 minutos hasta obtener una masa lisa y elástica. Tapa y deja reposar 20–30 minutos.",
+      "Estira la masa fina, de unos 2 mm, sobre una superficie ligeramente enharinada y corta círculos de 7–8 cm. Mantén tapados los recortes y los círculos para que no se sequen.",
+      "Coloca una cucharadita de relleno frío en cada círculo. Dobla en media luna y presiona los bordes con firmeza para sellarlos; evita que quede relleno en la unión. Cuece por tandas en agua con sal a hervor suave; cuando floten, cocina 2–3 minutos más y retira con espumadera. Sirve con un poco de mantequilla derretida o cebolla dorada."
     ]
   },
   {
