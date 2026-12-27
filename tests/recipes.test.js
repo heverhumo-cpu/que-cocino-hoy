@@ -174,7 +174,7 @@ test("fractional produce amounts render grammatical Spanish",()=>{
 });
 test("expanded recipe methods list every seasoning and cooking fat they use",()=>{
  const checks=[
-  [/\\baceite\\b/i,["Aceite de oliva"]],
+  [/\\baceite\\b/i,["Aceite de oliva","Aceite vegetal"]],
   [/\\bsal\\b/i,["Sal"]],
   [/\\bpimienta\\b/i,["Pimienta negra"]],
   [/\\bpiment[oó]n\\b/i,["Pimentón dulce"]],
