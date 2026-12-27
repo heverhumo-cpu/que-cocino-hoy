@@ -813,7 +813,7 @@ export const recipes = [
     ],
     "amounts": {
       "Huevos": "4",
-      "Tomate": "2 medianos"
+      "Tomate": "2 medianos",
       "Cebolla": "½ mediana",
       "Pimiento": "½",
       "Ajo": "1 diente",
