@@ -186,3 +186,6 @@ Las fotografías se sirven desde los CDN de sus respectivas plataformas. La disp
 | Shakshuka verde | HaJunkiyada | https://commons.wikimedia.org/wiki/File:Liat_Portal_for_Foodie_Disorder_-_Green_shakshuka_with_spinach_and_egg.jpg | CC BY-SA 4.0 |
 | Kimchi pancake (kimchijeon) | Chiyako92 | https://commons.wikimedia.org/wiki/File:Kimchijeon_at_Okja_Restaurant,_Milan,_2022.jpg | CC BY-SA 4.0 |
 | Pupusas salvadoreñas | JMRAFFi | https://commons.wikimedia.org/wiki/File:Pupusas_El_Salvador_Centro_America.JPG | CC BY-SA 4.0 |
+| Arroz con verduras | Juan Emilio Prades Bel | https://commons.wikimedia.org/wiki/File:Arroz_con_verduras.jpg | CC BY 4.0 |
+| Tortilla de calabacín | Juan Emilio Prades Bel | https://commons.wikimedia.org/wiki/File:Tortilla_de_calabac%C3%ADn.jpg | CC BY-SA 4.0 |
+| Sopa de pollo | Wotancito | https://commons.wikimedia.org/wiki/File:Sopa_de_pollo.jpg | CC BY-SA 4.0 |
