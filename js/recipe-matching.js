@@ -26,11 +26,13 @@ export function rankRecipes(recipes, pantry) {
 }
 
 const FRACTIONS={"½":0.5,"¼":0.25,"¾":0.75};
-function scaleAdditionalQuantities(value,factor){
+function scaleAdditionalQuantities(value,factor,leadingUnit){
   const pattern=/\d+(?:[.,]\d+)?(?:[½¼¾])?|[½¼¾]/g;
   return String(value).replace(pattern,(token,offset,source)=>{
     const before=source.slice(0,offset);
     const after=source.slice(offset+token.length);
+    const countUnit=/^(?:unidades?|filetes?|rebanadas?|tortillas?|raciones?|hojas?|manojos?|ramitas?|ramas?|piezas?|porciones?)$/i.test(String(leadingUnit||""));
+    if(countUnit&&before.lastIndexOf("(")>before.lastIndexOf(")"))return token;
     const hasUnit=/^\s*(?:(?:[–-])\s*\d+(?:[.,]\d+)?(?:[½¼¾])?\s*)?(?:tazas?|cucharadas?|cucharaditas?|gramos?|g|kg|ml|litros?|l|dientes?|rebanadas?|filetes?|unidades?|puñados?|lonchas?|tortillas?|raciones?|hojas?|manojos?|ramitas?|ramas?|piezas?|porciones?|grandes?|medianos?|medianas?|pequeños?|pequeñas?)\b/i.test(after);
     if(!hasUnit||/\bde\s*$/i.test(before))return token;
     const mixed=token.match(/^(\d+)([½¼¾])$/);
@@ -97,10 +99,10 @@ export function formatRecipeAmount(amount,name,servings=2,baseServings=2){
       tortilla:plural?"tortillas":"tortilla",tortillas:plural?"tortillas":"tortilla",
       ración:plural?"raciones":"ración",raciones:plural?"raciones":"ración"
     };
-    const suffix=scaleAdditionalQuantities(unit[3]||"",factor);
+    const suffix=scaleAdditionalQuantities(unit[3]||"",factor,unit[2]);
     const ingredient=String(name).toLocaleLowerCase("es");
     if(suffix.toLocaleLowerCase("es").includes(ingredient))return token+" "+(forms[unit[2].toLowerCase()]||unit[2])+suffix;
-    return /^\\s+[a-záéíóúñ]/i.test(suffix)?token+" "+(forms[unit[2].toLowerCase()]||unit[2])+suffix+" de "+ingredient:token+" "+(forms[unit[2].toLowerCase()]||unit[2])+" de "+ingredient+suffix;
+    return /^\s+[a-záéíóúñ]/i.test(suffix)?token+" "+(forms[unit[2].toLowerCase()]||unit[2])+suffix+" de "+ingredient:token+" "+(forms[unit[2].toLowerCase()]||unit[2])+" de "+ingredient+suffix;
   }
   if(/^\d+(?:[,.]\d+)?$|^[½¼¾]$/.test(text))return text+" "+String(name).toLocaleLowerCase("es");
   if(/\b(taza|tazas|cucharada|cucharadas|cucharadita|cucharaditas|gramos?|kg|ml|litros?|diente|dientes|rebanadas?|filetes?|unidades?|puñados|lonchas|tortillas|raciones)\b/i.test(text))return text+" de "+String(name).toLocaleLowerCase("es");
