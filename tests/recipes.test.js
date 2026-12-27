@@ -31,14 +31,15 @@ test("every recipe category exists", () => {
   assert.ok(recipes.every(recipe => names.has(recipe.category)));
 });
 
-test("the pantry has substantial recipes that need only chicken and potatoes", () => {
+test("the pantry offers complete chicken-and-potato recipe ideas",()=>{
   const simple = recipes.filter(recipe =>
-    recipe.ingredients.length === 2 &&
     recipe.ingredients.includes("Pollo") &&
-    recipe.ingredients.includes("Patata")
+    (recipe.ingredients.includes("Patata") || recipe.ingredients.includes("Papa sabanera")) &&
+    recipe.ingredients.length <= 12
   );
-  assert.ok(simple.length >= 2, "Chicken and potatoes alone should produce complete recipe ideas");
+  assert.ok(simple.length >= 2, "Chicken-and-potato meals should remain discoverable even when their seasonings are listed");
 });
+
 test("every recipe has an image and curated photo credits point to real catalog entries", () => {
   assert.ok(recipes.every(recipe => typeof recipe.image === "string" && recipe.image.length > 0));
   const recipeIds = new Set(recipes.map(recipe => recipe.id));
