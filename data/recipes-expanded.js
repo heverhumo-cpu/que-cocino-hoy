@@ -45,26 +45,26 @@ const dishes = [
 ["fried-rice","Arroz frito chino con verduras","China","Asiáticas","Almuerzo",20,"Arroz,Huevos,Zanahoria,Guisantes,Cebolla,Aceite de oliva,Sal","stir"],
 ["dumplings","Dumplings chinos de cerdo","China","Asiáticas","Cena",55,"Harina,Cerdo,Repollo,Cebolla,Ajo,Aceite de oliva,Sal,Pimienta negra","dumpling"],
 ["teriyaki","Pollo teriyaki japonés","Japón","Asiáticas","Almuerzo",30,"Pollo,Arroz,Ajo,Limón,Aceite de oliva,Azúcar","stew"],
-["miso-soup","Sopa japonesa de miso y tofu","Japón","Sopas","Cena",20,"Caldo,Tofu,Miso,Espinaca,Cebolla,Sal","soup"],
+["miso-soup","Sopa japonesa de miso y tofu","Japón","Sopas","Cena",20,"Dashi,Miso,Tofu,Wakame,Cebolleta,Agua","soup"],
 ["bibimbap","Bibimbap coreano casero","Corea del Sur","Asiáticas","Almuerzo",40,"Arroz,Huevos,Zanahoria,Espinaca,Champiñones,Aceite de oliva","rice"],
-["kimchi-pancake","Tortitas coreanas de verduras","Corea del Sur","Asiáticas","Cena",20,"Harina,Huevos,Repollo,Cebolla,Zanahoria,Aceite de oliva","pancake"],
+["kimchi-pancake","Tortitas coreanas de verduras","Corea del Sur","Asiáticas","Cena",20,"Kimchi,Salmuera de kimchi,Cebolleta,Harina,Harina de arroz,Huevos,Aceite vegetal,Azúcar,Salsa de soja,Vinagre de arroz,Aceite de sésamo,Semillas de sésamo","pancake"],
 ["pho","Pho vietnamita de pollo","Vietnam","Asiáticas","Almuerzo",90,"Pollo,Arroz,Cebolla,Ajo,Caldo,Sal","soup"],
 ["spring-rolls","Rollitos vietnamitas frescos","Vietnam","Asiáticas","Cena",25,"Pollo,Zanahoria,Pepino,Lechuga,Arroz","cold"],
 ["tacos-pollo","Tacos mexicanos de pollo","México","Mexicanas","Almuerzo · Cena",25,"Pollo,Tomate,Cebolla,Limón,Maíz,Aceite de oliva,Sal,Pimienta negra","taco"],
 ["enchiladas","Enchiladas rojas de pollo","México","Mexicanas","Almuerzo",45,"Pollo,Tomate,Cebolla,Ajo,Queso,Maíz,Aceite de oliva","bake"],
-["chilaquiles","Chilaquiles rojos con huevo","México","Mexicanas","Desayuno",25,"Maíz,Huevos,Tomate,Cebolla,Queso,Aceite de oliva,Sal","stew"],
+["chilaquiles","Chilaquiles rojos con huevo","México","Mexicanas","Desayuno",25,"Tortillas de maíz,Tomate,Chile guajillo,Ajo,Cebolla,Aceite vegetal,Epazote,Sal,Huevos,Crema ácida,Queso fresco,Frijoles negros","stew"],
 ["pozole","Pozole rojo casero","México","Mexicanas","Almuerzo",120,"Cerdo,Maíz,Tomate,Ajo,Cebolla,Sal","soup"],
 ["pico-gallo","Pico de gallo","México","Mexicanas","Acompañamiento",10,"Tomate,Cebolla,Limón,Perejil,Sal,Pimienta negra","cold"],
 ["bandeja-paisa","Bandeja paisa casera","Colombia","Colombianas","Almuerzo",100,"Frijoles,Arroz,Carne molida,Huevos,Plátano,Tomate,Cebolla,Ajo,Aguacate","plate"],
 ["ajiaco","Ajiaco colombiano","Colombia","Colombianas","Almuerzo",90,"Pechuga de pollo,Papa sabanera,Papa criolla,Papa pastusa,Mazorca de maíz,Cebolla larga,Ajo,Guascas,Crema de leche,Alcaparras,Aguacate,Sal","soup"],
 ["sancocho","Sancocho de pollo","Colombia","Colombianas","Almuerzo",110,"Muslos de pollo,Yuca,Plátano verde,Mazorca de maíz,Patata,Cebolla larga,Ajo,Cilantro,Caldo,Sal","soup"],
 ["patacones","Patacones colombianos","Colombia","Colombianas","Acompañamiento",25,"Plátano,Ajo,Aceite de oliva,Sal","fry"],
-["arepa-rellena","Arepa colombiana rellena de queso","Colombia","Colombianas","Desayuno",20,"Harina de maíz,Queso,Leche,Aceite de oliva,Sal,Harina","grill"],
+["arepa-rellena","Arepa colombiana rellena de queso","Colombia","Colombianas","Desayuno",20,"Harina de maíz precocida,Agua,Queso blanco,Sal,Mantequilla","grill"],
 ["aji-gallina","Ají de gallina peruano","Perú","Peruanas","Almuerzo",45,"Pollo,Leche,Pan,Ajo,Cebolla,Arroz,Patata","stew"],
 ["lomo-saltado","Lomo saltado peruano","Perú","Peruanas","Almuerzo",25,"Carne de res,Patata,Tomate,Cebolla,Arroz,Aceite de oliva","stir"],
 ["ceviche","Ceviche peruano de pescado","Perú","Peruanas","Almuerzo",25,"Pescado blanco,Limón,Cebolla,Perejil,Sal","cold"],
 ["arroz-chaufa","Arroz chaufa peruano","Perú","Peruanas","Almuerzo",25,"Arroz,Huevos,Pollo,Cebolla,Zanahoria,Aceite de oliva","stir"],
-["pabellon","Pabellón criollo venezolano","Venezuela","Latinoamericanas","Almuerzo",90,"Frijoles,Arroz,Carne de res,Plátano,Cebolla,Aceite de oliva,Sal","plate"],
+["pabellon","Pabellón criollo venezolano","Venezuela","Latinoamericanas","Almuerzo",90,"Carne de res,Caraotas negras,Arroz,Plátano maduro,Cebolla,Pimiento rojo,Ajo,Tomate triturado,Aceite vegetal,Comino,Orégano,Salsa inglesa,Laurel,Caldo,Sal,Pimienta negra","plate"],
 ["hallacas","Hallacas venezolanas sencillas","Venezuela","Latinoamericanas","Almuerzo",120,"Harina de maíz,Pollo,Cerdo,Tomate,Cebolla,Ajo,Aceite de oliva,Sal,Harina","steam"],
 ["feijoada","Feijoada brasileña","Brasil","Latinoamericanas","Almuerzo",150,"Frijoles,Cerdo,Chorizo,Cebolla,Ajo,Arroz,Sal","stew"],
 ["pao-queijo","Pão de queijo brasileño","Brasil","Latinoamericanas","Desayuno",35,"Almidón de tapioca,Queso,Huevos,Leche,Sal","bake"],
@@ -281,12 +281,7 @@ Object.assign(recipeSpecificSteps,{
 "Fríe los huevos en una sartén limpia hasta que las claras estén cuajadas. Si prefieres una cocción completa, tapa la sartén unos segundos para cuajar también la yema.",
 "Reparte el arroz en cuencos y coloca encima, en secciones, zanahoria, espinaca y champiñones. Corona con el huevo y sirve caliente; mezcla justo antes de comer."
 ],
-"kimchi-pancake":[
-"Corta el repollo y la cebolla en tiras finas y ralla la zanahoria. Mezcla la harina con huevo y agua poco a poco hasta obtener una masa fluida pero capaz de cubrir las verduras.",
-"Incorpora el repollo, la cebolla y la zanahoria a la masa. Si utilizas kimchi, escúrrelo y córtalo antes de añadirlo; no es imprescindible para esta versión de verduras.",
-"Calienta una sartén amplia con una capa fina de aceite. Extiende la mezcla en una capa fina y uniforme y cocina a fuego medio 3–4 minutos, hasta que la base esté dorada.",
-"Voltea con ayuda de un plato y cocina otros 3–4 minutos. Comprueba que el centro esté hecho y sirve en porciones."
-],
+"kimchi-pancake":["Pica el kimchi bien fermentado en trozos pequeños y reserva un poco de su salmuera. Corta la cebolleta en rodajas diagonales.","Mezcla la harina de trigo y la harina de arroz. Añade kimchi, salmuera, cebolleta, azúcar y huevo batido; incorpora agua fría hasta obtener una masa fluida con trozos de kimchi bien repartidos.","Calienta una sartén antiadherente con una parte del aceite vegetal. Vierte la mitad de la masa y extiéndela en una capa fina para formar una tortita grande.","Cocina a fuego medio hasta que la base esté dorada y crujiente, unos 3–5 minutos. Añade un poco más de aceite por los bordes, voltea con cuidado y cocina el otro lado hasta que también quede crujiente. Repite con el resto de la masa.","Mezcla salsa de soja, vinagre de arroz, aceite de sésamo y semillas de sésamo para preparar una salsa de acompañamiento. Corta las tortitas en porciones y sirve inmediatamente."],
 "pho":[
 "Coloca el pollo en una olla con el caldo, la cebolla cortada por la mitad y el ajo. Lleva a hervor suave, retira la espuma y cocina parcialmente tapado hasta que el pollo alcance 74 °C.",
 "Retira el pollo y cuela el caldo. Desmenuza la carne y devuélvela al caldo; mantén caliente a fuego bajo. Ajusta sal sin dejar que el caldo se reduzca demasiado.",
@@ -305,30 +300,15 @@ Object.assign(recipeSpecificSteps,{
 "Calienta las tortillas de maíz en una sartén seca unos 20–30 segundos por lado, manteniéndolas envueltas en un paño para que sigan flexibles.",
 "Rellena las tortillas con pollo, tomate, cebolla y maíz. Termina con zumo de limón y sirve enseguida."
 ],
-"chilaquiles":[
-"Corta las tortillas de maíz en triángulos y dóralas en el horno a 190 °C o fríelas hasta que estén crujientes. Escurre si las fríes.",
-"Prepara la salsa: sofríe tomate y cebolla picados con un poco de aceite hasta que estén blandos; tritura o aplasta hasta obtener una salsa espesa. Ajusta sal.",
-"Vierte la salsa en una sartén y calienta a fuego medio. Añade los totopos y mezcla brevemente para cubrirlos, manteniendo algo de textura crujiente.",
-"Prepara los huevos en una sartén aparte hasta que estén cuajados. Sirve sobre los chilaquiles y termina con queso desmenuzado y cebolla."
-],
+"chilaquiles":["Corta las tortillas de maíz en triángulos y fríelos por tandas en aceite vegetal caliente hasta que estén dorados y crujientes. Escurre sobre papel absorbente. También puedes usar totopos ya preparados.","Para la salsa, hierve los tomates y los chiles guajillo limpios en agua hasta que estén tiernos. Escúrrelos reservando un poco del agua de cocción y tritúralos con ajo y un cuarto de cebolla hasta obtener una salsa lisa.","Calienta una cucharada de aceite en una cazuela, vierte la salsa colada y añade el epazote y sal. Cocina a hervor suave unos 5 minutos para que espese y pierda el sabor a crudo.","Fríe los huevos en una sartén aparte. Coloca los totopos en platos y báñalos con la salsa caliente justo antes de servir, para que conserven parte de su textura.","Termina con crema ácida, queso fresco desmoronado y cebolla fileteada. Sirve un huevo frito por porción y ofrece los frijoles negros refritos como acompañamiento."],
 "pico-gallo":[
 "Lava y seca los tomates. Retira el exceso de semillas si tienen mucho líquido y córtalos en cubos pequeños.",
 "Pica la cebolla muy fina y el perejil. Exprime el limón y reserva el zumo.",
 "Mezcla tomate, cebolla y perejil en un cuenco. Añade zumo de limón, sal y pimienta y remueve.",
 "Deja reposar 5–10 minutos en refrigeración para integrar los sabores. Sirve fresco y escurrido si ha soltado demasiado líquido."
 ],
-"arepa-rellena":[
-"Mezcla la harina de maíz precocida con leche tibia y una pizca de sal, incorporando el líquido poco a poco hasta obtener una masa suave que no se agriete. Deja reposar 5 minutos.",
-"Divide la masa en bolas y aplana formando discos de 1–1,5 cm. Coloca queso en el centro de cada disco y cubre con un poco más de masa, sellando bien los bordes.",
-"Calienta una plancha o sartén a fuego medio-bajo con una película de aceite. Cocina las arepas 5–7 minutos por lado, girándolas con cuidado para que se doren sin quemarse.",
-"Comprueba que el centro esté caliente y el queso fundido. Deja reposar 2 minutos y sirve."
-],
-"pabellon":[
-"Si utilizas frijoles secos, remójalos y cuécelos hasta que estén tiernos; si son cocidos, escúrrelos y reserva un poco de su caldo. Cocina el arroz por separado hasta que quede suelto.",
-"Corta la carne de res en trozos y cuécela en agua con sal a fuego suave hasta que esté tierna; desmenúzala en hebras. Sofríe cebolla picada y mezcla con la carne para formar la carne mechada.",
-"Calienta los frijoles con parte de su caldo y ajusta sal. Corta el plátano en tajadas y dóralo en una sartén con aceite por ambos lados.",
-"Sirve en el mismo plato arroz, frijoles, carne mechada y tajadas de plátano. Mantén cada componente separado para conservar la presentación tradicional."
-],
+"arepa-rellena":["Coloca la harina de maíz precocida en un cuenco y añade la sal. Incorpora el agua poco a poco mientras mezclas con la mano hasta formar una masa suave, húmeda y sin grietas. Deja reposar 5 minutos.","Divide la masa en porciones iguales y forma bolas. Aplana cada una en un disco de aproximadamente 1,5 cm de grosor. Abre con cuidado un bolsillo o corta por la mitad después de cocinar, según el tipo de arepa que prefieras.","Calienta una plancha o sartén a fuego medio-bajo y engrasa ligeramente con mantequilla. Cocina las arepas 5–7 minutos por lado, hasta que se forme una corteza dorada y estén cocidas por dentro.","Abre las arepas aún calientes y rellena con queso blanco rallado o en láminas. Si el queso no se funde con el calor residual, vuelve a ponerlas en la sartén tapadas 1–2 minutos.","Deja reposar un minuto y sirve calientes. No uses harina de trigo: la arepa se prepara con harina de maíz precocida."],
+"pabellon":["Si usas caraotas secas, remójalas durante la noche y cuécelas en agua hasta que estén tiernas; reserva parte del caldo. Cocina el arroz por separado hasta que quede suelto.","Para la carne mechada, cuece la carne en agua o caldo con parte de la cebolla hasta que esté muy tierna. Retírala, reserva una taza del caldo y desmenúzala en hebras finas.","Pica el resto de la cebolla, el pimiento rojo y el ajo. Sofríelos en aceite vegetal; añade la carne desmechada, el tomate triturado, comino, orégano, salsa inglesa y un poco del caldo reservado. Cocina hasta que quede jugosa pero no aguada.","Calienta las caraotas con su caldo y ajusta la sal. Pela los plátanos maduros, córtalos en tajadas largas y fríelos en aceite hasta que estén dorados por ambos lados.","Sirve en una bandeja o plato amplio el arroz blanco, las caraotas negras, la carne mechada y las tajadas de plátano, manteniendo cada preparación separada."],
 "hallacas":[
 "Prepara el guiso con pollo y cerdo cortados pequeños, tomate, cebolla y ajo picados. Cocina las carnes completamente en el sofrito y deja enfriar el relleno antes de montar.",
 "Mezcla la harina de maíz precocida con agua tibia, sal y un poco de aceite hasta obtener una masa flexible. Amasa hasta que no tenga grietas y divide en porciones.",
@@ -412,12 +392,7 @@ Object.assign(recipeSpecificSteps,{
 "Incorpora los huevos uno a uno y después el queso rallado. Mezcla hasta obtener una masa pegajosa y homogénea; si está demasiado blanda, refrigera 15 minutos.",
 "Con las manos ligeramente húmedas forma bolas pequeñas y colócalas separadas en la bandeja. Hornea 18–25 minutos, hasta que se inflen y estén ligeramente doradas. Sirve tibias."
 ],
-"miso-soup":[
-"Prepara el caldo en una olla y caliéntalo a fuego medio. Corta el tofu en cubos de 2 cm y la espinaca en tiras; pica la cebolla fina.",
-"Cuando el caldo esté caliente, añade la cebolla y cocina 4 minutos a hervor suave. Incorpora el tofu y cocina 3 minutos más, sin remover con fuerza para que no se rompa.",
-"Apaga el fuego. Pon la pasta de miso en un cuenco, añade un cucharón de caldo caliente y mezcla hasta disolverla; devuelve esa mezcla a la olla. No hiervas el miso después de incorporarlo.",
-"Añade la espinaca y remueve hasta que se ablande con el calor residual. Prueba antes de añadir sal, porque el miso ya es salado. Sirve de inmediato."
-],
+"miso-soup":["Pon el wakame seco en un cuenco con agua fría durante 5–10 minutos, hasta que se hidrate. Escurre y corta el tofu en cubos pequeños; corta la cebolleta en rodajas finas.","Prepara el dashi: calienta el agua con el sobre o concentrado de dashi siguiendo las indicaciones del producto. Si utilizas dashi ya preparado, caliéntalo en una olla sin dejar que hierva con fuerza.","Añade el tofu y el wakame al caldo y calienta suavemente 1–2 minutos, hasta que estén calientes.","Retira la olla del fuego. Disuelve la pasta de miso en un cucharón de caldo caliente dentro de un cuenco y devuelve la mezcla a la olla. No hiervas la sopa después de añadir el miso.","Reparte en cuencos y termina con cebolleta picada. Prueba antes de añadir sal: el miso y el dashi pueden aportar suficiente sazón."],
 "gallo-pinto":[
 "Usa arroz blanco ya cocido y frío, y frijoles ya cocidos y escurridos. Pica la cebolla y el pimiento en cubos pequeños; ten todo preparado antes de encender el fuego.",
 "Calienta el aceite en una sartén amplia a fuego medio. Sofríe la cebolla y el pimiento durante 4–5 minutos, hasta que estén tiernos.",
@@ -880,6 +855,67 @@ const recipeAmountOverrides={
     "Lima": "1 lima pequeña",
     "Crema fresca": "50 g",
     "Queso feta": "80 g"
+  },
+  "miso-soup": {
+    "Dashi": "1 litro preparado",
+    "Miso": "3 cucharadas (45 g)",
+    "Tofu": "200 g",
+    "Wakame": "5 g seco",
+    "Cebolleta": "1 unidad",
+    "Agua": "1 litro, para preparar el dashi"
+  },
+  "kimchi-pancake": {
+    "Kimchi": "150 g bien fermentado",
+    "Salmuera de kimchi": "60 ml",
+    "Cebolleta": "2 unidades",
+    "Harina": "60 g",
+    "Harina de arroz": "60 g",
+    "Huevos": "1 unidad",
+    "Aceite vegetal": "4 cucharadas",
+    "Azúcar": "½ cucharadita",
+    "Salsa de soja": "2 cucharadas",
+    "Vinagre de arroz": "2 cucharadas",
+    "Aceite de sésamo": "1 cucharadita",
+    "Semillas de sésamo": "1 cucharadita"
+  },
+  "chilaquiles": {
+    "Tortillas de maíz": "12 unidades",
+    "Tomate": "3 medianos (aprox. 400 g)",
+    "Chile guajillo": "6 unidades, sin semillas",
+    "Ajo": "2 dientes",
+    "Cebolla": "¾ unidad (¼ para salsa y ½ para servir)",
+    "Aceite vegetal": "150 ml para freír + 1 cucharada para la salsa",
+    "Epazote": "2 ramas",
+    "Sal": "al gusto",
+    "Huevos": "4 unidades",
+    "Crema ácida": "200 ml",
+    "Queso fresco": "250 g",
+    "Frijoles negros": "2 tazas refritos, opcional"
+  },
+  "pabellon": {
+    "Carne de res": "900 g de falda o flank steak",
+    "Caraotas negras": "400 g cocidas",
+    "Arroz": "300 g en crudo",
+    "Plátano maduro": "2 unidades",
+    "Cebolla": "2 medianas",
+    "Pimiento rojo": "150 g",
+    "Ajo": "3 dientes",
+    "Tomate triturado": "225 g",
+    "Aceite vegetal": "60 ml",
+    "Comino": "1 cucharadita",
+    "Orégano": "1 cucharada",
+    "Salsa inglesa": "1 cucharada",
+    "Laurel": "2 hojas",
+    "Caldo": "1,5 litros aprox.",
+    "Sal": "al gusto",
+    "Pimienta negra": "al gusto"
+  },
+  "arepa-rellena": {
+    "Harina de maíz precocida": "300 g",
+    "Agua": "400 ml aprox.",
+    "Queso blanco": "200 g rallado",
+    "Sal": "1 cucharadita",
+    "Mantequilla": "20 g para la plancha"
   }
 };
 export const expandedRecipes=dishes.map(([id,name,country,category,meal,time,ingredientText,kind],index)=>{
