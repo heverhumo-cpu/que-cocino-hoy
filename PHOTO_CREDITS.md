@@ -181,3 +181,5 @@ Las fotografías se sirven desde los CDN de sus respectivas plataformas. La disp
 | Locro argentino | Carlosdisogra | https://commons.wikimedia.org/wiki/File:Locro_argentino.JPG | CC BY-SA 3.0 |
 | Gallo pinto costarricense | Legendre17 | https://commons.wikimedia.org/wiki/File:Costa_Rican_Gallo_Pinto.jpg | CC BY 3.0 |
 | Chili con carne | MartinThoma | https://commons.wikimedia.org/wiki/File:Chili-con-Carne.jpg | CC0 1.0 |
+| Croquetas de pollo | Leonardo Aquino | https://www.pexels.com/photo/a-plate-with-fried-chicken-sticks-and-dipping-sauce-27609407/ | Pexels License |
+| Pasta con verduras | Deacon Medak | https://www.pexels.com/photo/plate-with-noodles-vegetables-and-roll-15550299/ | Pexels License |
