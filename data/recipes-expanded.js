@@ -515,7 +515,7 @@ const recipeAmountOverrides={
   },
   "schnitzel": {
     "Pollo": "4 filetes (600–700 g)",
-    "Huevos": "2 unidades",
+    "Huevos": "2 huevos",
     "Harina": "100 g",
     "Pan rallado": "150 g",
     "Limón": "1 mediano, en gajos",
@@ -560,7 +560,7 @@ const recipeAmountOverrides={
   },
   "teriyaki": {
     "Pollo": "500 g de contramuslo de pollo deshuesado, preferiblemente con piel",
-    "Arroz": "300 g en crudo",
+    "Arroz": "300 g de arroz en crudo",
     "Salsa de soja": "3 cucharadas",
     "Mirin": "2 cucharadas",
     "Sake": "2 cucharadas",
@@ -625,14 +625,14 @@ const recipeAmountOverrides={
     "Carne molida": "300 g de ternera o cordero",
     "Cebolla": "1 mediana, muy picada",
     "Huevos": "1 huevo para la masa",
-    "Yogur": "200 g natural sin azúcar",
+    "Yogur": "200 g de yogur natural sin azúcar",
     "Ajo": "2 dientes",
     "Sal": "al gusto",
     "Pimienta negra": "½ cucharadita"
   },
   "butter-chicken": {
     "Pollo": "600 g de pechuga o contramuslo",
-    "Yogur": "100 g natural",
+    "Yogur": "100 g de yogur natural",
     "Tomate concentrado": "100 g",
     "Cebolla": "1 mediana",
     "Ajo": "3 dientes",
@@ -654,31 +654,31 @@ const recipeAmountOverrides={
     "Ajo": "2 dientes",
     "Chile guajillo": "4 unidades sin semillas",
     "Queso": "150 g rallado",
-    "Tortillas de maíz": "12 unidades",
+    "Tortillas de maíz": "12 tortillas de maíz",
     "Aceite de oliva": "1 cucharada",
     "Sal": "al gusto"
   },
   "bandeja-paisa": {
     "Frijoles": "400 g de frijoles cocidos (aprox. 100 g por persona)",
-    "Arroz": "300 g en crudo",
+    "Arroz": "300 g de arroz en crudo",
     "Carne de res": "400 g de carne molida",
-    "Huevos": "4 unidades",
-    "Plátano": "2 maduros",
+    "Huevos": "4 huevos",
+    "Plátano": "2 plátanos maduros",
     "Tomate": "2 medianos",
     "Cebolla": "1 mediana",
     "Ajo": "2 dientes",
     "Aguacate": "1 mediano",
     "Chicharrón": "400 g",
-    "Chorizo": "4 unidades (aprox. 300–400 g)",
-    "Morcilla": "4 unidades pequeñas",
-    "Arepa": "4 unidades",
+    "Chorizo": "4 chorizos (aprox. 300–400 g)",
+    "Morcilla": "4 morcillas pequeñas",
+    "Arepa": "4 arepas",
     "Agua": "600 ml para cocinar el arroz blanco",
     "Aceite de oliva": "4 cucharadas en total, más lo necesario para freír",
     "Sal": "al gusto"
   },
   "ajiaco": {
     "Pechuga de pollo": "2 pechugas con hueso (aprox. 700–800 g)",
-    "Mazorca de maíz": "2 unidades medianas (aprox. 500 g en total)",
+    "Mazorca de maíz": "2 mazorcas medianas (aprox. 500 g en total)",
     "Guascas": "½ manojo (aprox. 10–15 g)",
     "Agua": "1,5 litros, añadir un poco más si hace falta para cubrir parcialmente",
     "Aguacate": "1 mediano"
@@ -696,7 +696,7 @@ const recipeAmountOverrides={
     "Cebolla": "1 mediana",
     "Ají amarillo": "3 cucharadas de pasta",
     "Aceite vegetal": "2 cucharadas",
-    "Arroz": "300 g en crudo",
+    "Arroz": "300 g de arroz en crudo",
     "Patata": "2 medianas (350 g)",
     "Sal": "al gusto"
   },
@@ -712,18 +712,18 @@ const recipeAmountOverrides={
     "Aceite vegetal": "3 cucharadas para el aceite de onoto y el guiso",
     "Onoto": "1 cucharadita de semillas",
     "Pimiento rojo": "½ unidad, en tiras finas para adornar",
-    "Aceitunas": "8 unidades sin hueso",
+    "Aceitunas": "8 aceitunas sin hueso",
     "Alcaparras": "2 cucharadas escurridas",
     "Pasas": "30 g",
     "Hojas de plátano": "8 hojas grandes limpias y flexibles",
-    "Hilo de cocina": "1 rollo pequeño, cantidad necesaria para atar",
+    "Hilo de cocina": "1 rollo pequeño de hilo de cocina, cantidad necesaria para atar",
     "Sal": "½ cucharadita para la masa y al gusto para el guiso"
   },
   "pupusas": {
     "Harina de maíz": "300 g de harina para masa (nixtamalizada o precocida)",
     "Agua": "325 ml tibia, añadir gradualmente",
     "Queso": "200 g rallado",
-    "Frijoles": "200 g cocidos y escurridos",
+    "Frijoles": "200 g de frijoles cocidos y escurridos",
     "Sal": "½ cucharadita"
   },
 
@@ -739,7 +739,7 @@ const recipeAmountOverrides={
   "pad-thai": {
     "Fideos de arroz": "250 g",
     "Pollo": "300 g en tiras",
-    "Huevos": "2 unidades",
+    "Huevos": "2 huevos",
     "Zanahoria": "1 mediana en juliana",
     "Cebolla": "½ mediana",
     "Ajo": "2 dientes",
@@ -753,7 +753,7 @@ const recipeAmountOverrides={
     "Agua": "2 cucharadas para la salsa", "Aceite vegetal": "2 cucharadas"
   },
   "huevos-pericos": {
-    "Huevos": "8 unidades",
+    "Huevos": "8 huevos",
     "Tomate": "2 medianos",
     "Cebolla larga": "4 cucharadas picada",
     "Aceite de oliva": "2 cucharadas",
@@ -776,7 +776,7 @@ const recipeAmountOverrides={
     "Conejo": "400 g",
     "Judías verdes": "200 g",
     "Garrofón": "150 g cocido",
-    "Tomate": "2 maduros rallados",
+    "Tomate": "2 tomates maduros rallados",
     "Aceite de oliva": "120 ml",
     "Pimentón dulce": "¾ cucharadita",
     "Azafrán": "unas 32 hebras",
@@ -788,7 +788,7 @@ const recipeAmountOverrides={
     "Leche": "700 ml",
     "Harina": "80 g para la bechamel + 50 g para rebozar",
     "Mantequilla": "80 g",
-    "Huevos": "3 unidades",
+    "Huevos": "3 huevos",
     "Pan rallado": "250 g",
     "Aceite de oliva": "suficiente para freír",
     "Sal": "al gusto",
@@ -796,8 +796,8 @@ const recipeAmountOverrides={
   },
   "fabada-asturiana": {
     "Fabes": "500 g secas",
-    "Chorizo": "2 unidades",
-    "Morcilla": "2 unidades",
+    "Chorizo": "2 chorizos",
+    "Morcilla": "2 morcillas",
     "Lacón": "1 trozo (250 g)",
     "Panceta": "1 trozo (150 g)",
     "Cebolla": "½ unidad",
@@ -810,7 +810,7 @@ const recipeAmountOverrides={
   "patatas-riojana": {
     "Patata": "1 kg",
     "Chorizo": "250 g",
-    "Pimiento verde": "2 unidades",
+    "Pimiento verde": "2 pimientos verdes",
     "Pimiento rojo seco": "1 unidad grande",
     "Cebolla": "1 mediana (150 g)",
     "Ajo": "2 dientes",
@@ -825,7 +825,7 @@ const recipeAmountOverrides={
   "pollo-chilindron": {
     "Pollo": "1,2 kg troceado y sin piel",
     "Pimiento verde": "2 grandes (o 4 pequeños)",
-    "Tomate": "800 g maduros, pelados y troceados",
+    "Tomate": "800 g de tomates maduros, pelados y troceados",
     "Cebolla": "1 grande",
     "Ajo": "2 dientes",
     "Jamón serrano": "150 g en tiras",
@@ -848,7 +848,7 @@ const recipeAmountOverrides={
     "Tomate": "1 kg maduro",
     "Pan": "200 g de miga de pan",
     "Ajo": "1 diente",
-    "Huevos": "2 unidades para guarnición",
+    "Huevos": "2 huevos para guarnición",
     "Jamón serrano": "60 g en taquitos",
     "Aceite de oliva": "150 ml",
     "Vinagre de Jerez": "20 ml",
@@ -869,7 +869,7 @@ const recipeAmountOverrides={
     "Guanciale": "120 g en tiras",
     "Pecorino romano": "80 g recién rallado",
     "Yemas de huevo": "4 yemas",
-    "Sal": "la necesaria para el agua de cocción (con moderación)",
+    "Sal": "sal al gusto para el agua de cocción, con moderación",
     "Pimienta negra": "al gusto"
   },
   "fish-pie": {
@@ -887,7 +887,7 @@ const recipeAmountOverrides={
   "golabki": {
     "Repollo": "1 grande (12 hojas)",
     "Carne molida": "500 g (mezcla de cerdo y ternera)",
-    "Arroz": "150 g en crudo",
+    "Arroz": "150 g de arroz en crudo",
     "Cebolla": "1 grande",
     "Ajo": "1 diente",
     "Huevos": "1 huevo grande",
@@ -904,7 +904,7 @@ const recipeAmountOverrides={
     "Patata": "500 g",
     "Zanahoria": "2 medianas",
     "Chirivía": "2 medianas",
-    "Pimiento verde": "2 unidades",
+    "Pimiento verde": "2 pimientos verdes",
     "Cebolla": "1 grande",
     "Ajo": "2 dientes",
     "Tomate": "2 medianos",
@@ -948,7 +948,7 @@ const recipeAmountOverrides={
     "Comino": "1 cucharadita",
     "Canela en rama": "1 rama",
     "Cardamomo": "3 vainas",
-    "Clavo": "3 unidades",
+    "Clavo": "3 clavos",
     "Cilantro": "½ manojo",
     "Menta": "½ manojo pequeño",
     "Ghee": "3 cucharadas",
@@ -958,8 +958,8 @@ const recipeAmountOverrides={
     "Huevos": "4 grandes",
     "Espinaca": "250 g",
     "Calabacín": "2 pequeños (500 g)",
-    "Pimiento verde": "2 unidades",
-    "Cebolleta": "2 unidades",
+    "Pimiento verde": "2 pimientos verdes",
+    "Cebolleta": "2 cebolletas",
     "Guisantes": "200 g",
     "Ajo": "2 dientes",
     "Chile verde": "1 pequeño, opcional",
@@ -973,14 +973,14 @@ const recipeAmountOverrides={
     "Queso feta": "80 g"
   },
   "pollo-parmesana": { "Sal": "al gusto" },
-  "arroz-chaufa": { "Arroz": "300 g en crudo, cocido y enfriado", "Huevos": "2 unidades", "Pollo": "250 g en dados", "Cebolla": "½ mediana", "Zanahoria": "1 mediana", "Cebolleta": "2 tallos", "Salsa de soja": "3 cucharadas", "Aceite de oliva": "2 cucharadas" },
-  "feijoada": { "Frijoles": "400 g secos, remojados 8–12 horas", "Cerdo": "500 g en trozos", "Chorizo": "200 g", "Cebolla": "1 mediana", "Ajo": "3 dientes", "Aceite vegetal": "1 cucharada", "Arroz": "300 g en crudo", "Agua": "1,75 litros, añadir según absorción", "Sal": "al gusto" },
+  "arroz-chaufa": { "Arroz": "300 g de arroz en crudo (cocido y enfriado antes de saltear)", "Huevos": "2 huevos", "Pollo": "250 g en dados", "Cebolla": "½ mediana", "Zanahoria": "1 mediana", "Cebolleta": "2 tallos", "Salsa de soja": "3 cucharadas", "Aceite de oliva": "2 cucharadas" },
+  "feijoada": { "Frijoles": "400 g secos, remojados 8–12 horas", "Cerdo": "500 g en trozos", "Chorizo": "200 g", "Cebolla": "1 mediana", "Ajo": "3 dientes", "Aceite vegetal": "1 cucharada", "Arroz": "300 g de arroz en crudo", "Agua": "1,75 litros, añadir según absorción", "Sal": "al gusto" },
   "falafel": { "Garbanzos": "250 g secos, remojados 12–18 horas y bien escurridos", "Cebolla": "1 pequeña", "Ajo": "3 dientes", "Perejil": "1 manojo pequeño", "Aceite vegetal": "500 ml aprox. para freír por inmersión", "Sal": "1 cucharadita" },
-  "pancakes": { "Harina": "200 g", "Leche": "200 ml", "Huevos": "2 unidades", "Mantequilla": "25 g derretida", "Polvo de hornear": "2 cucharaditas", "Sal": "¼ cucharadita" },
+  "pancakes": { "Harina": "200 g", "Leche": "200 ml", "Huevos": "2 huevos", "Mantequilla": "25 g derretida", "Polvo de hornear": "2 cucharaditas", "Sal": "¼ cucharadita" },
     "spring-rolls": { "Pollo": "250 g", "Zanahoria": "1 mediana", "Pepino": "½ mediano", "Lechuga": "8 hojas", "Papel de arroz": "8 obleas grandes" },
-  "zurek": { "Caldo": "1,5 litros", "Salchicha blanca polaca": "400 g", "Patata": "2 medianas (aprox. 350 g), en cubos", "Huevos": "4 unidades", "Ajo": "2 dientes", "Cebolla": "1 mediana", "Zakwas de centeno": "300–400 ml, ajustar según acidez", "Mejorana": "1 cucharada seca", "Sal": "al gusto", "Pimienta negra": "¼ cucharadita" },
-  "placki-ziemniaczane": { "Patata": "1 kg pelada", "Huevos": "2 unidades", "Harina": "2 cucharadas rasas (20–30 g), añadir solo lo necesario", "Cebolla": "1 mediana", "Yogur": "150 g natural, opcional para acompañar", "Aceite de oliva": "150 ml aprox. para freír por tandas", "Sal": "al gusto" },
-  "naan": { "Harina": "400 g", "Yogur": "150 g natural", "Leche": "120 ml tibia", "Levadura seca": "5 g", "Aceite de oliva": "1 cucharada", "Sal": "1 cucharadita" },
+  "zurek": { "Caldo": "1,5 litros", "Salchicha blanca polaca": "400 g", "Patata": "2 medianas (aprox. 350 g), en cubos", "Huevos": "4 huevos", "Ajo": "2 dientes", "Cebolla": "1 mediana", "Zakwas de centeno": "300–400 ml, ajustar según acidez", "Mejorana": "1 cucharada seca", "Sal": "al gusto", "Pimienta negra": "¼ cucharadita" },
+  "placki-ziemniaczane": { "Patata": "1 kg pelada", "Huevos": "2 huevos", "Harina": "2 cucharadas rasas (20–30 g), añadir solo lo necesario", "Cebolla": "1 mediana", "Yogur": "150 g de yogur natural, opcional para acompañar", "Aceite de oliva": "150 ml aprox. para freír por tandas", "Sal": "al gusto" },
+  "naan": { "Harina": "400 g", "Yogur": "150 g de yogur natural", "Leche": "120 ml tibia", "Levadura seca": "5 g", "Aceite de oliva": "1 cucharada", "Sal": "1 cucharadita" },
   "bigos": {
     "Repollo": "500 g de col blanca fresca, cortada fina",
     "Agua": "300 ml, más la necesaria para hidratar las setas",
@@ -996,7 +996,7 @@ const recipeAmountOverrides={
     "Sal": "al gusto",
     "Pimienta negra": "½ cucharadita"
   },
-  "lomo-saltado": { "Carne de res": "500 g en tiras", "Patata": "500 g", "Tomate": "2 medianos", "Ají amarillo": "1 ají amarillo fresco, sin semillas y en tiras finas", "Cebolla": "1 roja grande", "Ajo": "2 dientes", "Arroz": "300 g en crudo", "Salsa de soja": "3 cucharadas", "Vinagre": "2 cucharadas", "Cilantro": "½ manojo", "Aceite de oliva": "4 cucharadas", "Sal": "al gusto" },
+  "lomo-saltado": { "Carne de res": "500 g en tiras", "Patata": "500 g", "Tomate": "2 medianos", "Ají amarillo": "1 ají amarillo fresco, sin semillas y en tiras finas", "Cebolla": "1 roja grande", "Ajo": "2 dientes", "Arroz": "300 g de arroz en crudo", "Salsa de soja": "3 cucharadas", "Vinagre": "2 cucharadas", "Cilantro": "½ manojo", "Aceite de oliva": "4 cucharadas", "Sal": "al gusto" },
   "mangú": { "Plátano": "4 plátanos verdes", "Cebolla": "1 grande", "Aceite de oliva": "2 cucharadas", "Vinagre": "2 cucharadas", "Sal": "al gusto", "Mantequilla": "20 g" },
   "miso-soup": {
     "Dashi": "1 sobre o 1 cucharadita de dashi granulado",
@@ -1010,7 +1010,7 @@ const recipeAmountOverrides={
   "kimchi-pancake": {
     "Kimchi": "150 g bien fermentado",
     "Salmuera de kimchi": "60 ml",
-    "Cebolleta": "2 unidades",
+    "Cebolleta": "2 cebolletas",
     "Harina": "60 g",
     "Harina de arroz": "60 g",
     "Huevos": "1 huevo grande",
@@ -1022,7 +1022,7 @@ const recipeAmountOverrides={
     "Semillas de sésamo": "1 cucharadita"
   },
   "chilaquiles": {
-    "Tortillas de maíz": "12 unidades",
+    "Tortillas de maíz": "12 tortillas de maíz",
     "Tomate": "3 medianos (aprox. 400 g)",
     "Chile guajillo": "6 unidades, sin semillas",
     "Ajo": "2 dientes",
@@ -1030,16 +1030,16 @@ const recipeAmountOverrides={
     "Aceite vegetal": "150 ml para freír + 1 cucharada para la salsa",
     "Epazote": "2 ramas",
     "Sal": "al gusto",
-    "Huevos": "4 unidades",
+    "Huevos": "4 huevos",
     "Crema ácida": "200 ml",
     "Queso fresco": "250 g",
     "Frijoles negros": "2 tazas refritos, opcional"
   },
   "pabellon": {
     "Carne de res": "900 g de falda o flank steak",
-    "Caraotas negras": "400 g cocidas",
-    "Arroz": "300 g en crudo",
-    "Plátano maduro": "2 unidades",
+    "Caraotas negras": "400 g de caraotas negras cocidas",
+    "Arroz": "300 g de arroz en crudo",
+    "Plátano maduro": "2 plátanos maduros",
     "Cebolla": "2 medianas",
     "Pimiento rojo": "150 g",
     "Ajo": "3 dientes",
@@ -1067,8 +1067,8 @@ const recipeAmountOverrides={
   "gnocchi-patata": {
     "Patata": "600 g",
     "Harina": "250 g aprox.",
-    "Huevos": "4 unidades",
-    "Tomate": "4 medianos maduros (aprox. 500 g)",
+    "Huevos": "4 huevos",
+    "Tomate": "4 tomates medianos maduros (aprox. 500 g)",
     "Ajo": "2 dientes",
     "Aceite de oliva": "2 cucharadas",
     "Queso": "150 g rallado",
@@ -1125,13 +1125,13 @@ const recipeAmountOverrides={
     "Agua": "3 litros aprox. para cocer la carne, preparar el maíz y rehidratar los chiles",
     "Caldo": "2 litros de caldo de cocción del cerdo",
     "Repollo": "200 g finamente cortado",
-    "Rábano": "4 unidades",
-    "Limón": "2 unidades en gajos",
+    "Rábano": "4 rábanos",
+    "Limón": "2 limones en gajos",
     "Sal": "al gusto"
   },
   "empanada-gallega": {
     "Agua": "220 ml aprox. para la masa",
-    "Huevos": "2 unidades (uno para el relleno y otro para pintar)",
+    "Huevos": "2 huevos (uno para el relleno y otro para pintar)",
     "Harina": "500 g",
     "Levadura seca": "7 g",
     "Pollo": "400 g",
@@ -1159,14 +1159,14 @@ Object.assign(recipeAmountOverrides, {
   },
   "bruschetta": {
     "Pan": "8 rebanadas de pan rústico",
-    "Tomate": "300 g maduros",
+    "Tomate": "300 g de tomates maduros",
     "Ajo": "1 diente",
     "Aceite de oliva": "3 cucharadas",
     "Sal": "al gusto"
   },
   "quiche-verduras": {
     "Harina": "200 g para la masa",
-    "Huevos": "3 unidades",
+    "Huevos": "3 huevos",
     "Leche": "200 ml",
     "Queso": "100 g rallado",
     "Espinaca": "150 g",
@@ -1177,12 +1177,12 @@ Object.assign(recipeAmountOverrides, {
   "crepes": {
     "Harina": "250 g",
     "Leche": "500 ml",
-    "Huevos": "3 unidades",
+    "Huevos": "3 huevos",
     "Mantequilla": "40 g derretida, más un poco para la sartén"
   },
   "fried-rice": {
     "Arroz": "600 g de arroz cocido y frío",
-    "Huevos": "2 unidades",
+    "Huevos": "2 huevos",
     "Zanahoria": "1 mediana",
     "Guisantes": "100 g",
     "Cebolla": "½ mediana",
@@ -1190,8 +1190,8 @@ Object.assign(recipeAmountOverrides, {
     "Sal": "al gusto"
   },
   "bibimbap": {
-    "Arroz": "300 g en crudo",
-    "Huevos": "4 unidades",
+    "Arroz": "300 g de arroz en crudo",
+    "Huevos": "4 huevos",
     "Zanahoria": "1 mediana en tiras",
     "Espinaca": "150 g",
     "Champiñones": "150 g",
@@ -1213,7 +1213,7 @@ Object.assign(recipeAmountOverrides, {
   "pao-queijo": {
     "Almidón de tapioca": "250 g",
     "Queso": "150 g de queso curado rallado",
-    "Huevos": "2 unidades",
+    "Huevos": "2 huevos",
     "Leche": "120 ml",
     "Sal": "½ cucharadita"
   },
@@ -1221,7 +1221,7 @@ Object.assign(recipeAmountOverrides, {
     "Harina": "500 g",
     "Carne molida": "400 g",
     "Cebolla": "2 medianas",
-    "Huevos": "2 unidades (uno para el relleno y otro para pintar)",
+    "Huevos": "2 huevos (uno para el relleno y otro para pintar)",
     "Aceite de oliva": "2 cucharadas para el relleno",
     "Sal": "al gusto",
     "Pimienta negra": "al gusto"
@@ -1229,7 +1229,7 @@ Object.assign(recipeAmountOverrides, {
   "locro": {
     "Calabaza": "600 g en cubos",
     "Maíz": "250 g de maíz blanco partido, remojado",
-    "Frijoles": "200 g cocidos y escurridos",
+    "Frijoles": "200 g de frijoles cocidos y escurridos",
     "Cebolla": "1 mediana",
     "Patata": "2 medianas (aprox. 300 g)",
     "Aceite de oliva": "2 cucharadas",
@@ -1254,7 +1254,7 @@ Object.assign(recipeAmountOverrides, {
   },
   "chili": {
     "Carne molida": "500 g de res",
-    "Frijoles": "400 g cocidos y escurridos",
+    "Frijoles": "400 g de frijoles cocidos y escurridos",
     "Tomate": "400 g triturado",
     "Cebolla": "1 mediana",
     "Ajo": "2 dientes",
@@ -1265,7 +1265,7 @@ Object.assign(recipeAmountOverrides, {
   "banana-bread": {
     "Plátano": "3 plátanos muy maduros (aprox. 300 g sin piel)",
     "Harina": "250 g",
-    "Huevos": "2 unidades",
+    "Huevos": "2 huevos",
     "Leche": "60 ml",
     "Mantequilla": "80 g derretida",
     "Polvo de hornear": "1 cucharadita"
@@ -1281,13 +1281,13 @@ Object.assign(recipeAmountOverrides, {
   },
   "brownies": {
     "Harina": "100 g",
-    "Huevos": "2 unidades",
+    "Huevos": "2 huevos",
     "Mantequilla": "120 g",
     "Chocolate": "150 g negro",
     "Azúcar": "180 g"
   },
   "flan-huevo": {
-    "Huevos": "5 unidades",
+    "Huevos": "5 huevos",
     "Leche": "500 ml",
     "Azúcar": "150 g en total (100 g para el flan y 50 g para el caramelo)"
   },
@@ -1315,7 +1315,7 @@ Object.assign(recipeAmountOverrides, {
   "judias-patata-huevo": {
     "Judías verdes": "400 g",
     "Patata": "500 g",
-    "Huevos": "4 unidades",
+    "Huevos": "4 huevos",
     "Ajo": "2 dientes",
     "Aceite de oliva": "2 cucharadas",
     "Sal": "al gusto"
@@ -1339,14 +1339,14 @@ Object.assign(recipeAmountOverrides, {
     "Sal": "al gusto"
   },
   "arroz-cubana": {
-    "Arroz": "300 g en crudo",
-    "Huevos": "4 unidades",
-    "Tomate": "400 g triturado o 4 tomates maduros",
+    "Arroz": "300 g de arroz en crudo",
+    "Huevos": "4 huevos",
+    "Tomate": "400 g de tomate triturado o 4 tomates maduros",
     "Aceite de oliva": "4 cucharadas en total, para el tomate y los huevos",
     "Sal": "al gusto"
   },
   "tortilla-calabacin": {
-    "Huevos": "6 unidades",
+    "Huevos": "6 huevos",
     "Calabacín": "1 grande (aprox. 300 g)",
     "Cebolla": "1 mediana",
     "Aceite de oliva": "3 cucharadas",
@@ -1370,7 +1370,7 @@ Object.assign(recipeAmountOverrides, {
     "Sal": "al gusto"
   },
   "arroz-verduras-casero": {
-    "Arroz": "300 g en crudo",
+    "Arroz": "300 g de arroz en crudo",
     "Zanahoria": "1 mediana",
     "Guisantes": "100 g",
     "Pimiento": "½ mediano",
@@ -1420,8 +1420,8 @@ Object.assign(recipeAmountOverrides, {
     "Harina": "50 g para rebozar ligeramente, opcional"
   },
   "sopa-tomate-arroz": {
-    "Tomate": "600 g maduros o triturados",
-    "Arroz": "100 g en crudo",
+    "Tomate": "600 g de tomates maduros o 600 g de tomate triturado",
+    "Arroz": "100 g de arroz en crudo",
     "Caldo": "1 litro",
     "Cebolla": "1 mediana",
     "Ajo": "2 dientes",
