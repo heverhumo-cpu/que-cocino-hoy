@@ -104,21 +104,11 @@ export function formatRecipeAmount(amount,name,servings=2,baseServings=2){
     if(suffix.toLocaleLowerCase("es").includes(ingredient))return token+" "+(forms[unit[2].toLowerCase()]||unit[2])+suffix;
     return /^\s+[a-záéíóúñ]/i.test(suffix)?token+" "+(forms[unit[2].toLowerCase()]||unit[2])+suffix+" de "+ingredient:token+" "+(forms[unit[2].toLowerCase()]||unit[2])+" de "+ingredient+suffix;
   }
-  if(/^\d+(?:[,.]\d+)?$|^[½¼¾]$/.test(text))return text+" "+String(name).toLocaleLowerCase("es");
   const ingredient=String(name).trim().toLocaleLowerCase("es");
   const singular=ingredient.endsWith("s")?ingredient.slice(0,-1):ingredient;
   const lower=text.toLocaleLowerCase("es");
   if(lower.includes(ingredient)||lower.includes(singular))return text;
-  const adjective=text.match(/^(\\d+(?:[,.]\\d+)?(?:[½¼¾])?|[½¼¾])\\s+(grande|grandes|mediana|mediano|medianas|medianos|pequeña|pequeño|pequeñas|pequeños)$/i);
+  const adjective=text.match(/^(\d+(?:[,.]\d+)?(?:[½¼¾])?|[½¼¾])\s+(grande|grandes|mediana|mediano|medianas|medianos|pequeña|pequeño|pequeñas|pequeños)$/i);
   if(adjective)return adjective[1]+" "+ingredient+" "+adjective[2];
-  return text+" de "+ingredient;
-}");
-  if(new RegExp("\\b(?:"+escaped+"|"+ingredient.replace(/[.*+?^${}()|[\]\\]/g,"\\  if(/\b(taza|tazas|cucharada|cucharadas|cucharadita|cucharaditas|gramos?|kg|ml|litros?|diente|dientes|rebanadas?|filetes?|unidades?|puñados|lonchas|tortillas|raciones)\b/i.test(text))return text+" de "+String(name).toLocaleLowerCase("es");
-  return text+" de "+String(name).toLocaleLowerCase("es");
-}")+")\\b","i").test(text))return text;
-  if(/^\\d+(?:[,.]\\d+)?(?:[½¼¾])?\\s+(?:grande|grandes|mediano|mediana|medianos|medianas|pequeño|pequeña|pequeños|pequeñas)$/i.test(text)){
-    const parts=text.match(/^(\\d+(?:[,.]\\d+)?(?:[½¼¾])?)\\s+(.+)$/i);
-    return parts[1]+" "+ingredient+" "+parts[2];
-  }
   return text+" de "+ingredient;
 }
