@@ -164,6 +164,8 @@ test("recipes shown in the audit have coherent ingredient names and amounts",()=
   assert.doesNotMatch(carbonara.steps.join(" "),/nata|crema de leche/i);
   const butter=recipes.find(r=>r.id==="butter-chicken");
   assert.ok(butter.ingredients.includes("Agua"));
+  assert.match(butter.amounts.Nata,/180 ml/);
+  assert.match(butter.amounts.Mantequilla,/30 g/);
 });
 test("visible expanded recipes never reuse generic cooking templates",()=>{
   const visibleExpanded=expandedRecipes.filter(recipe=>!excludedRecipeIds.has(recipe.id));
