@@ -28,32 +28,34 @@ export const curatedRecipes = [
     "description": "Sopa bogotana de pollo con tres tipos de patata, mazorca y guascas; se sirve con crema y aguacate.",
     "ingredients": [
       "Pollo",
-      "Patata",
+      "Papa sabanera",
+      "Papa pastusa",
+      "Papa criolla",
       "Maíz",
-      "Cebolla",
+      "Cebolla larga",
       "Ajo",
       "Caldo",
-      "Crema",
-      "Aguacate",
       "Guascas",
-      "Aceite de oliva",
+      "Crema de leche",
+      "Alcaparras",
+      "Aguacate",
       "Sal",
-      "Pimienta",
       "Pimienta negra"
     ],
     "amounts": {
       "Pollo": "700 g de pechuga o muslos",
-      "Patata": "900 g (mezcla de variedades si es posible)",
-      "Maíz": "2 mazorcas en trozos",
-      "Cebolla": "1 mediana",
+      "Papa sabanera": "300 g",
+      "Papa pastusa": "300 g",
+      "Papa criolla": "300 g",
+      "Maíz": "2 mazorcas medianas en trozos",
+      "Cebolla larga": "1 tallo",
       "Ajo": "2 dientes",
-      "Caldo": "1,8 litros de caldo de pollo",
-      "Crema": "150 ml",
-      "Aguacate": "2 unidades",
+      "Caldo": "1,8 litros de caldo de pollo sin exceso de sal",
       "Guascas": "2 cucharadas secas",
-      "Aceite de oliva": "1 cucharada",
+      "Crema de leche": "120 ml",
+      "Alcaparras": "2 cucharadas, para servir",
+      "Aguacate": "1 grande, para servir",
       "Sal": "al gusto",
-      "Pimienta": "al gusto",
       "Pimienta negra": "al gusto"
     },
     "steps": [
@@ -85,11 +87,10 @@ export const curatedRecipes = [
       "Tomate",
       "Ajo",
       "Comino",
-      "Aceite de oliva",
+      "Agua",
+      "Aceite vegetal",
       "Sal",
-      "Pimienta",
-      "Pimienta negra",
-      "Harina"
+      "Pimienta negra"
     ],
     "amounts": {
       "Harina de maíz": "300 g de harina precocida de maíz amarillo",
@@ -99,11 +100,10 @@ export const curatedRecipes = [
       "Tomate": "2 medianos",
       "Ajo": "2 dientes",
       "Comino": "1 cucharadita",
-      "Aceite de oliva": "2 cucharadas para el hogao, más aceite para freír",
+      "Agua": "350–380 ml tibia para la masa, más la necesaria para cocer la patata",
+      "Aceite vegetal": "2 cucharadas para el hogao y cantidad abundante para freír",
       "Sal": "al gusto",
-      "Pimienta": "al gusto",
-      "Pimienta negra": "al gusto",
-      "Harina": "2 cucharadas"
+      "Pimienta negra": "al gusto"
     },
     "steps": [
       "Pela las patatas, córtalas en cubos pequeños y cuécelas en agua con sal 10–12 minutos, hasta que estén tiernas pero no deshechas. Escurre y aplasta solo una parte.",
@@ -136,7 +136,7 @@ export const curatedRecipes = [
       "Caldo",
       "Salsa de pescado",
       "Cilantro",
-      "Limón",
+      "Lima",
       "Brotes de soja",
       "Sal"
     ],
@@ -150,7 +150,7 @@ export const curatedRecipes = [
       "Caldo": "2,5 litros de caldo de ternera sin exceso de sal",
       "Salsa de pescado": "3 cucharadas",
       "Cilantro": "1 manojo pequeño",
-      "Limón": "2 unidades",
+      "Lima": "2 unidades",
       "Brotes de soja": "200 g",
       "Sal": "al gusto"
     },
@@ -204,12 +204,12 @@ export const curatedRecipes = [
       "Aceite de oliva": "2 cucharadas"
     },
     "steps": [
-      "Cuece los huevos 6½–7 minutos desde que el agua hierva. Pásalos a agua con hielo, pélalos y déjalos 20 minutos en una mezcla de 3 cucharadas de soja y 3 cucharadas de agua.",
+      "Cuece los huevos 6½–7 minutos desde que el agua hierva. Pásalos a un baño de agua con hielo, pélalos y déjalos 20 minutos en una mezcla de 3 cucharadas de salsa de soja y 3 cucharadas de agua.",
       "Dora los muslos de pollo en una olla con una cucharadita de aceite, primero por el lado de la piel si la tienen. Retira cuando estén dorados por fuera; terminarán de cocinarse en el caldo.",
       "En la misma olla sofríe cebolla, ajo y jengibre picados durante 2 minutos. Vierte el caldo y la salsa de soja restante; incorpora el pollo y cocina a hervor suave 18–22 minutos, hasta alcanzar 74 °C en el centro.",
       "Retira el pollo y córtalo en tiras. Cuela el caldo si deseas una textura más limpia y mantenlo caliente. Saltea los champiñones en una sartén hasta que se doren y añade la espinaca al final para que se marchite.",
       "Cuece los fideos ramen en una olla aparte siguiendo el tiempo del paquete. Escúrrelos bien; no los hiervas directamente en el caldo porque lo enturbiarían y absorberían demasiado líquido.",
-      "Reparte los fideos en cuencos. Añade pollo, setas y espinaca; vierte el caldo muy caliente y termina con medio huevo marinado y cebolleta en rodajas."
+      "Reparte los fideos en cuatro cuencos. Añade el pollo, las setas y la espinaca; vierte el caldo muy caliente y termina cada ración con un huevo marinado partido por la mitad y cebolleta en rodajas."
     ]
   },
   {
@@ -232,7 +232,6 @@ export const curatedRecipes = [
       "Queso",
       "Tomillo",
       "Sal",
-      "Pimienta",
       "Pimienta negra"
     ],
     "amounts": {
@@ -297,11 +296,11 @@ export const curatedRecipes = [
     },
     "steps": [
       "Limpia los mejillones y desecha los que estén rotos o no se cierren al golpearlos suavemente. Pela las gambas si lo prefieres y corta el calamar en anillas; seca el marisco.",
-      "Calienta el caldo y deja infusionar el azafrán 5 minutos. Mantén el caldo caliente durante toda la cocción para no interrumpir el hervor del arroz.",
+      "Calienta el caldo y deja infusionar el azafrán 5 minutos. Mantén el caldo caliente durante toda la cocción. Si utilizas mejillones con concha, ábrelos al vapor aparte; desecha los que permanezcan cerrados y añade los abiertos al final.",
       "En una paellera de 34–36 cm, dora las gambas 1 minuto por lado y retíralas. Saltea el calamar 2–3 minutos; añade el pimiento y cocina hasta que se ablande.",
       "Incorpora el ajo picado y el tomate rallado. Cocina el sofrito 6–8 minutos hasta que pierda el agua y quede concentrado. Distribuye el arroz y remueve 1 minuto para nacararlo.",
       "Vierte el caldo caliente, reparte el arroz en una capa uniforme y ajusta sal. Cocina 8 minutos a fuego medio-alto y luego 8–10 minutos a fuego medio-bajo; evita remover para formar una capa de arroz suelta.",
-      "Coloca mejillones y gambas sobre el arroz durante los últimos 7 minutos. Cuando el líquido se haya absorbido y el grano esté tierno pero firme, retira del fuego y reposa 5 minutos cubierta con un paño limpio.",
+      "Coloca las gambas sobre el arroz durante los últimos 5–7 minutos. Incorpora los mejillones ya abiertos al final. Cuando el líquido se haya absorbido y el grano esté tierno pero firme, retira del fuego y reposa 5 minutos cubierta con un paño limpio.",
       "Sirve con gajos de limón. El arroz debe quedar seco y separado, no caldoso; si el caldo se consume demasiado pronto, baja el fuego para evitar que se queme antes de terminar."
     ]
   },
@@ -342,14 +341,14 @@ export const curatedRecipes = [
       "Mantequilla": "30 g",
       "Sal": "al gusto",
       "Pimienta": "al gusto",
-      "Aceite de oliva": "2 cucharadas",
+      "Aceite de oliva": "cantidad suficiente para freír (aprox. 250–300 ml, según la sartén)",
       "Pimienta negra": "al gusto"
     },
     "steps": [
       "Aplana los filetes entre dos hojas de papel hasta obtener un grosor uniforme de 5–7 mm. Sazona ambos lados con sal y pimienta; sécalos con papel para que el empanado se adhiera.",
       "Prepara tres platos: harina, huevos batidos y pan rallado. Pasa cada filete por harina sacudiendo el exceso, luego por huevo y finalmente por pan rallado, presionando ligeramente para formar una capa uniforme.",
       "Pela las patatas, córtalas en trozos regulares y cuécelas en agua con sal 15–18 minutos, hasta que estén tiernas. Escurre, añade mantequilla y aplasta ligeramente con un tenedor.",
-      "Calienta una capa de aceite de 5–7 mm en una sartén amplia a fuego medio. Fríe los filetes de uno en uno o de dos en dos, 2–3 minutos por lado, hasta que el rebozado quede dorado y crujiente.",
+      "Calienta aceite suficiente para formar una capa de 5–7 mm en una sartén amplia a fuego medio. Fríe los filetes de uno en uno o de dos en dos, 2–3 minutos por lado, hasta que el rebozado quede dorado y crujiente.",
       "Comprueba que el centro del cerdo alcance 63 °C y deja reposar al menos 3 minutos. Si los filetes son gruesos, termina la cocción a fuego bajo para que el empanado no se queme.",
       "Aliña el repollo cortado fino con zumo de limón, sal y pimienta y masajea brevemente para ablandarlo. Sirve el kotlet con las patatas y la ensalada de col."
     ]
