@@ -172,3 +172,8 @@ Las fotografías se sirven desde los CDN de sus respectivas plataformas. La disp
 | Frijoles guisados | Mustafa Akın | https://www.pexels.com/photo/plate-of-cooked-beans-with-vegetables-36912393/ | Pexels License |
 
 | Sancocho | Caldobasico | https://commons.wikimedia.org/wiki/File:Sancocho_1.jpg | CC BY-SA 4.0 | 4.482 × 3.369 px |
+
+| Fabada asturiana | Cariyandres | https://commons.wikimedia.org/wiki/File:Fabada_Asturiana.jpg | CC BY-SA 4.0 |
+| Patatas a la riojana | Artistosteles | https://commons.wikimedia.org/wiki/File:Plato_de_patatas_a_la_riojana.jpg | CC BY-SA 4.0 |
+| Salmorejo cordobés | Juan Emilio Prades Bel | https://commons.wikimedia.org/wiki/File:Salmorejo.jpg | CC BY-SA 4.0 |
+| Pastel británico de pescado | Atelier Joly | https://commons.wikimedia.org/wiki/File:Fish_Pie.jpg | CC BY-SA 3.0 |
