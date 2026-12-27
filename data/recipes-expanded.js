@@ -17,20 +17,20 @@ const dishes = [
 ["minestrone","Sopa minestrone","Italia","Sopas","Cena",40,"Alubias,Tomate,Zanahoria,Calabacín,Cebolla,Ajo,Pasta,Caldo,Queso,Aceite de oliva,Sal,Pimienta negra","soup"],
 ["pollo-parmesana","Pollo a la parmesana","Italia","Italianas","Almuerzo",45,"Pechuga de pollo,Harina,Huevo,Pan rallado,Tomate triturado,Queso,Aceite de oliva","bake"],
 ["bruschetta","Bruschetta de tomate","Italia","Italianas","Desayuno · Cena",12,"Pan,Tomate,Ajo,Aceite de oliva,Sal","cold"],
-["moussaka","Musaka griega","Grecia","Griegas","Almuerzo",90,"Carne molida,Berenjena,Tomate,Cebolla,Ajo,Leche,Harina,Aceite de oliva,Mantequilla","bake"],
+["moussaka","Musaka griega","Grecia","Griegas","Almuerzo",90,"Carne de cordero molida,Berenjena,Patata,Tomate,Cebolla,Ajo,Aceite de oliva,Vino tinto,Orégano,Canela en polvo,Laurel,Azúcar,Mantequilla,Harina,Leche,Queso parmesano,Huevos,Nuez moscada,Sal,Pimienta negra","bake"],
 ["souvlaki-pollo","Souvlaki de pollo","Grecia","Griegas","Almuerzo",30,"Pollo,Limón,Ajo,Yogur,Pepino,Aceite de oliva,Sal,Pimienta negra","grill"],
 ["tzatziki","Tzatziki griego","Grecia","Griegas","Acompañamiento",10,"Yogur,Pepino,Ajo,Limón,Aceite de oliva,Sal,Pimienta negra","cold"],
 ["pierogi-carne","Pierogi polacos de carne","Polonia","Polacas","Almuerzo · Cena",75,"Harina,Carne molida,Cebolla,Huevos,Sal","dumpling"],
 ["bigos","Bigos polaco","Polonia","Polacas","Almuerzo",120,"Repollo,Cerdo,Chorizo,Cebolla,Tomate,Aceite de oliva","stew"],
 ["zurek","Żurek polaco casero","Polonia","Polacas","Almuerzo",70,"Caldo,Cerdo,Huevos,Ajo,Cebolla,Sal,Pimienta negra","soup"],
 ["placki-ziemniaczane","Placki ziemniaczane (tortitas polacas de patata)","Polonia","Polacas","Cena",30,"Patata,Huevos,Harina,Cebolla,Yogur,Aceite de oliva,Sal","fry"],
-["golabki","Gołąbki (rollitos polacos de repollo)","Polonia","Polacas","Almuerzo",80,"Repollo,Carne molida,Arroz,Tomate,Cebolla","stew"],
-["goulash","Goulash húngaro","Hungría","Europeas","Almuerzo",100,"Carne de res,Patata,Pimiento,Cebolla,Ajo,Tomate,Aceite de oliva,Sal,Pimienta negra,Pimentón dulce","stew"],
-["schnitzel","Schnitzel de pollo","Austria","Europeas","Almuerzo",30,"Pollo,Huevos,Harina,Pan,Limón,Aceite de oliva,Sal,Pimienta negra","fry"],
+["golabki","Gołąbki (rollitos polacos de repollo)","Polonia","Polacas","Almuerzo",80,"Repollo,Carne molida,Arroz,Cebolla,Ajo,Huevos,Perejil,Tomate,Sal,Pimienta negra","stew"],
+["goulash","Goulash húngaro","Hungría","Europeas","Almuerzo",100,"Carne de res,Patata,Zanahoria,Chirivía,Pimiento verde,Cebolla,Ajo,Tomate,Aceite vegetal,Sal,Pimienta negra,Pimentón dulce,Comino,Apio,Laurel","stew"],
+["schnitzel","Schnitzel de pollo","Austria","Europeas","Almuerzo",30,"Pollo,Huevos,Harina,Pan rallado,Limón,Aceite vegetal,Mantequilla,Sal,Pimienta negra","fry"],
 ["ratatouille","Ratatouille provenzal","Francia","Europeas","Cena",55,"Berenjena,Calabacín,Tomate,Pimiento,Cebolla,Ajo,Aceite de oliva,Sal,Pimienta negra","bake"],
 ["quiche-verduras","Quiche casera de verduras","Francia","Europeas","Cena",55,"Harina,Huevos,Leche,Queso,Espinaca,Cebolla,Sal,Mantequilla","bake"],
 ["crepes","Crepes caseros","Francia","Desayunos","Desayuno",25,"Harina,Leche,Huevos,Mantequilla","pancake"],
-["fish-pie","Pastel británico de pescado","Reino Unido","Europeas","Cena",55,"Pescado blanco,Patata,Leche,Mantequilla,Guisantes,Sal,Harina","bake"],
+["fish-pie","Pastel británico de pescado","Reino Unido","Europeas","Cena",55,"Pescado blanco,Patata,Leche,Mantequilla,Guisantes,Harina,Caldo de pescado,Perejil,Sal,Pimienta negra","bake"],
 ["manti","Manti turcos con yogur","Turquía","Árabes","Almuerzo",70,"Harina,Carne molida,Cebolla,Huevos,Yogur,Ajo,Sal,Pimienta negra","dumpling"],
 ["falafel","Falafel casero de garbanzos","Líbano","Árabes","Almuerzo · Cena",35,"Garbanzos,Cebolla,Ajo,Perejil,Harina,Aceite de oliva","fry"],
 ["hummus","Hummus tradicional","Líbano","Árabes","Acompañamiento",10,"Garbanzos,Limón,Ajo,Aceite de oliva,Sal","cold"],
@@ -150,7 +150,7 @@ Object.assign(recipeSpecificSteps,{
 "lasana-carne":["Pica cebolla y ajo y sofríelos en aceite a fuego medio. Añade la carne molida, deshaz los grumos y cocina hasta que se dore. Incorpora tomate y reduce 20–25 minutos hasta lograr un ragú espeso.","Para la bechamel, derrite mantequilla, añade harina y cocina 1–2 minutos removiendo. Incorpora leche poco a poco, batiendo para evitar grumos; cocina hasta que cubra el dorso de una cuchara.","Comprueba si las láminas requieren precocción según el paquete. En una fuente alterna ragú, pasta y bechamel; termina con bechamel y queso.","Hornea a 180 °C durante 30–40 minutos, hasta que burbujee y la superficie esté dorada. Si se dora demasiado pronto, cubre flojamente con aluminio.","Deja reposar 15 minutos antes de cortar para que las capas se asienten y no se desarmen."],
 "gnocchi-patata":["Cuece las patatas enteras con piel hasta que un cuchillo entre sin resistencia. Escurre, pela en caliente y pásalas por un prensapatatas; extiende el puré para que pierda vapor.","Cuando esté templado, añade huevo y harina poco a poco. Mezcla lo justo para formar una masa suave; amasar demasiado endurece los ñoquis.","Divide la masa, forma cilindros de 1,5–2 cm y corta piezas pequeñas. Marca surcos con un tenedor si lo deseas.","Hierve agua con sal y cocina los ñoquis por tandas. Cuando suban a la superficie, espera 30 segundos y retíralos con espumadera.","Calienta la salsa de tomate, incorpora los ñoquis y mezcla con cuidado un minuto. Termina con queso y sirve."],
 "minestrone":["Pica cebolla, ajo y zanahoria en dados pequeños; corta el calabacín algo mayor para que no se deshaga. Enjuaga y escurre las alubias cocidas.","Sofríe cebolla y zanahoria 5 minutos en aceite. Añade ajo y tomate y cocina hasta que el tomate pierda el sabor crudo.","Incorpora las verduras firmes y el caldo. Cocina a hervor suave 10–12 minutos; añade después calabacín y alubias.","Agrega la pasta pequeña y cocina el tiempo indicado en el paquete. Si la sopa espesa demasiado, añade caldo caliente.","Ajusta sal y pimienta. Sirve con aceite de oliva y queso si están incluidos; las verduras deben conservar su forma."],
-"moussaka":["Corta la berenjena en rodajas de 1 cm, sala ligeramente y deja reposar 20 minutos. Seca y dora por tandas con poco aceite o ásala a 220 °C hasta ablandarla.","Sofríe cebolla, añade carne molida y cocina hasta dorarla. Incorpora tomate, ajo y las especias previstas; reduce hasta que el relleno quede espeso, no caldoso.","Prepara una bechamel espesa cocinando mantequilla y harina y añadiendo leche poco a poco, sin dejar grumos.","En una fuente alterna capas de berenjena y ragú; termina con berenjena y cubre con bechamel.","Hornea a 180 °C durante 35–45 minutos hasta dorar. Reposa 20 minutos antes de cortar para que mantenga las capas."],
+"moussaka":["Corta las berenjenas en rodajas de 1 cm, espolvorea con sal y deja reposar 20 minutos. Sécalas y ásalas con un poco de aceite a 220 °C hasta que estén tiernas. Cuece las rodajas de patata 5–7 minutos y escúrrelas.","Para el ragú, sofríe la cebolla en aceite. Añade el cordero molido y dóralo; incorpora el ajo, el tomate, el vino tinto, el orégano, la canela y el laurel. Cocina a fuego bajo hasta que la salsa espese y el alcohol se evapore. Retira el laurel.","Prepara la bechamel: derrite la mantequilla, incorpora la harina y cocina un minuto. Añade la leche poco a poco sin dejar de batir hasta que espese. Retira del fuego, incorpora el parmesano, una pizca de nuez moscada y las yemas o huevos batidos, mezclando rápido para que no cuajen.","En una fuente aceitada coloca una capa de patata, una de berenjena y el ragú de carne. Cubre con el resto de berenjena y extiende la bechamel por encima.","Hornea a 180 °C durante 40–45 minutos, hasta que la superficie esté dorada y el centro burbujee. Deja reposar al menos 20 minutos antes de cortar para que las capas se asienten."],
 "falafel":["Usa garbanzos secos remojados 12–18 horas y muy bien escurridos; los garbanzos cocidos de lata tienen demasiada humedad para esta textura tradicional.","Procesa garbanzos, cebolla, ajo y perejil en pulsos cortos. La mezcla debe quedar granulada y cohesionarse al apretarla, no convertirse en puré liso.","Refrigera 30–60 minutos. Forma bolas o discos compactos del mismo tamaño; vuelve a enfriar si se desmoronan.","Fríe pocas piezas por tanda en aceite a 170–175 °C durante 3–4 minutos, girándolas hasta dorar. Evita que el exterior se oscurezca antes de calentarse el centro.","Escurre sobre rejilla y sirve caliente con salsa de yogur o tahini si corresponde."],
 "butter-chicken":["Corta el pollo en piezas regulares y marina en yogur con ajo y las especias indicadas durante al menos 20 minutos en refrigeración.","Dora el pollo por tandas en sartén caliente con un poco de aceite. Retira; terminará de cocinarse dentro de la salsa.","Sofríe cebolla hasta dorarla. Añade ajo y especias durante 30 segundos; incorpora tomate y cocina 10–12 minutos hasta reducir la acidez.","Tritura la salsa si buscas textura fina. Devuélvela a la sartén con el pollo y cocina suavemente hasta que alcance 74 °C en el centro.","Añade mantequilla y yogur o crema al final, a fuego bajo y sin hervor fuerte. Ajusta sal y sirve con arroz o naan."],
 "dal-tadka":["Enjuaga las lentejas y cuécelas en agua a hervor suave hasta que se deshagan y queden cremosas. Añade agua si espesan demasiado.","Pica cebolla, tomate, ajo y jengibre. Sofríe cebolla en ghee o aceite hasta dorarla; incorpora ajo y jengibre brevemente.","Añade tomate y las especias previstas. Cocina hasta que el tomate se reduzca y el aceite aparezca ligeramente en los bordes, sin quemar las especias.","Vierte el sofrito sobre las lentejas y mezcla. Ajusta con agua caliente: debe quedar cremoso y fluido, no seco ni acuoso.","Hierve suavemente 3–5 minutos para integrar sabores. Prueba sal y termina con cilantro o limón si están incluidos."],
@@ -180,7 +180,7 @@ Object.assign(recipeSpecificSteps,{
 "merluza-verde":["Seca la merluza y sazónala ligeramente. Pica ajo y perejil; disuelve la harina en un poco de caldo frío.","Calienta aceite a fuego bajo-medio y cocina el ajo 20–30 segundos sin dorarlo demasiado.","Añade la harina disuelta y remueve un minuto. Vierte el resto del caldo poco a poco hasta formar una salsa ligera; incorpora perejil.","Coloca la merluza en una sola capa y cocina suavemente 3–4 minutos por lado, según grosor, moviendo la sartén con cuidado.","Retira cuando el centro esté opaco y se separe en lascas (63 °C). Si la salsa espesa demasiado, añade una cucharada de caldo."],
 "salmorejo":["Lava los tomates, retira el pedúnculo y trocéalos. Pela el ajo y retira el germen si quieres un sabor más suave; corta el pan.","Tritura tomate y ajo con sal. Añade el pan y deja reposar 5–10 minutos para que absorba el tomate.","Tritura de nuevo y añade aceite en hilo fino hasta emulsionar y lograr una textura espesa. Si queda demasiado denso, añade una cucharada de agua fría.","Prueba, ajusta sal y refrigera tapado al menos una hora. Pasa por colador si deseas una textura más fina.","Cuece los huevos hasta que estén firmes, enfría, pela y pica. Sirve el salmorejo frío con el huevo por encima."],
 "lasana-carne":["Precalienta el horno a 190 °C. Sofríe cebolla picada; añade la carne y cocina hasta que pierda el color rosado y se dore ligeramente.","Incorpora tomate y cocina 12–15 minutos a fuego medio-bajo hasta obtener un relleno espeso, no acuoso. Ajusta sal y pimienta.","Para la bechamel, derrite mantequilla, añade harina y remueve 1–2 minutos. Vierte leche poco a poco batiendo y cocina hasta que cubra el dorso de una cuchara.","En una fuente alterna bechamel, pasta y salsa de carne. Termina con bechamel y queso. Precocina la pasta solo si el paquete lo indica.","Hornea 30–40 minutos, hasta que burbujee y se dore. Reposa 10–15 minutos antes de cortar para que las capas se asienten."],
-"golabki":["Separa hojas grandes de repollo y escáldalas unos minutos hasta que se doblen sin romperse. Escurre y recorta la parte gruesa del nervio.","Mezcla carne molida con arroz previamente cocido y cebolla picada. Divide el relleno en porciones iguales.","Coloca una porción en cada hoja, dobla los laterales y enrolla firmemente sin sobrellenar.","Pon los rollitos con la unión hacia abajo en una cazuela. Añade salsa de tomate diluida con un poco de agua, tapa y cocina a fuego bajo 40–50 minutos.","Comprueba que el centro del relleno esté completamente cocido (71 °C). Sirve con la salsa de cocción."],
+"golabki":["Separa las hojas exteriores del repollo y escáldalas en agua hirviendo unos minutos, hasta que se doblen sin romperse. Escúrrelas y recorta la parte más gruesa del nervio central.","Cuece el arroz en agua hasta que quede casi hecho; escúrrelo y deja que se enfríe. Sofríe la cebolla picada en un poco de aceite o mantequilla hasta que esté transparente.","Mezcla la carne molida con el arroz, la cebolla, el ajo picado, el huevo, el perejil, sal y pimienta. No amases en exceso; reparte el relleno en porciones.","Coloca una porción sobre cada hoja, dobla los laterales y enrolla firmemente. Pon los rollos con la unión hacia abajo en una cazuela, bien ajustados para que no se abran.","Cubre con tomate triturado diluido con un poco de agua o caldo. Tapa y cocina a fuego bajo 45–60 minutos, hasta que el repollo esté tierno y el centro de la carne alcance 71 °C. Sirve con la salsa."],
 "falafel":["Utiliza garbanzos secos remojados 12–18 horas y bien escurridos; los garbanzos cocidos de lata dejan la mezcla demasiado húmeda.","Tritura garbanzos con cebolla, ajo y perejil en pulsos cortos. La mezcla debe quedar granulosa y húmeda, no convertirse en puré.","Refrigera 30 minutos. Forma bolitas o discos pequeños y presiónalos ligeramente para que se cocinen de manera uniforme.","Fríe en aceite a 170–175 °C durante 3–4 minutos, en tandas pequeñas, hasta dorar por fuera y cocinar el centro.","Retira sobre rejilla o papel absorbente y deja que el aceite recupere temperatura entre tandas."],
 "hummus":["Escurre y enjuaga los garbanzos cocidos. Reserva un poco del líquido. Pela el ajo y empieza con poca cantidad.","Tritura garbanzos, ajo, limón y sal hasta obtener una pasta gruesa; raspa las paredes del vaso.","Añade aceite y una o dos cucharadas de agua fría o líquido reservado. Tritura hasta que quede cremoso y añade más líquido poco a poco si hace falta.","Prueba y ajusta limón y sal. Si queda granuloso, continúa triturando un minuto más.","Sirve en un cuenco, forma un surco con una cuchara y termina con unas gotas de aceite."]
 });
@@ -240,24 +240,14 @@ Object.assign(recipeSpecificSteps,{
 "Calienta una plancha o sartén a fuego medio-alto con una película de aceite. Cocina las brochetas girándolas cada pocos minutos hasta que el pollo alcance 74 °C en el centro.",
 "Deja reposar 2 minutos y sirve con el pepino y una cucharada de yogur aliñado con limón. Desecha la marinada que estuvo en contacto con el pollo crudo."
 ],
-"goulash":[
-"Corta la carne de res en cubos de 3 cm y seca su superficie. Pica la cebolla y el ajo; corta el pimiento y la patata en trozos regulares.",
-"Dora la carne por tandas en una olla con aceite caliente y retírala. Sofríe la cebolla 6 minutos; añade el ajo y el pimiento. Aparta la olla del fuego antes de incorporar pimentón si lo utilizas, para que no se queme.",
-"Devuelve la carne a la olla, añade el tomate y agua o caldo hasta cubrir parcialmente. Tapa y cocina a fuego muy bajo 60–75 minutos, hasta que la carne empiece a ablandarse.",
-"Añade la patata y continúa 20–25 minutos, hasta que esté tierna y la carne se pueda cortar fácilmente. Ajusta sal y pimienta; deja reposar 5 minutos."
-],
+"goulash":["Corta la carne de res en cubos de unos 3 cm. Pica la cebolla y el ajo; corta la zanahoria, la chirivía, el pimiento y la patata en trozos. Prepara el tomate, el apio y el laurel.","Calienta el aceite en una olla y sofríe la cebolla a fuego bajo hasta que esté dorada. Retira la olla del fuego, añade el pimentón dulce y remueve para que no se queme.","Incorpora la carne, el ajo, el comino, sal y pimienta. Añade agua hasta cubrir la carne, lleva a hervor y cocina tapado a fuego bajo hasta que empiece a ablandarse, aproximadamente 60–75 minutos.","Añade zanahoria, chirivía, pimiento, tomate, apio, laurel y patata. Vierte más agua caliente hasta conseguir una sopa espesa pero fluida.","Cocina a fuego suave 25–35 minutos, hasta que las verduras estén tiernas y la carne se pueda cortar fácilmente. Retira el laurel, ajusta la sal y sirve caliente."],
 "quiche-verduras":[
 "Precalienta el horno a 180 °C. Mezcla la harina con mantequilla fría en cubos y una pizca de sal hasta obtener migas; añade agua fría poco a poco hasta unir. Estira la masa y forra un molde, pincha la base y refrigera 15 minutos.",
 "Hornea la base cubierta con papel y peso durante 12 minutos; retira el peso y hornea 5 minutos más. Mientras tanto, sofríe cebolla y espinaca hasta que pierdan humedad y deja enfriar.",
 "Bate los huevos con la leche, incorpora el queso rallado y las verduras salteadas. Vierte sobre la base precocida sin llenarla hasta el borde.",
 "Hornea 30–35 minutos, hasta que el centro esté cuajado y la superficie dorada. Reposa 10 minutos antes de cortar para que el relleno se asiente."
 ],
-"fish-pie":[
-"Pela y corta las patatas; cuécelas en agua con sal 15–18 minutos, hasta que estén tiernas. Escurre y machaca con mantequilla y parte de la leche hasta obtener un puré suave.",
-"Corta el pescado blanco en trozos grandes y coloca en una fuente apta para horno junto con los guisantes. Calienta el resto de la leche en una olla; espesa con una pequeña mezcla de harina y agua fría, removiendo hasta obtener una salsa ligera.",
-"Vierte la salsa sobre el pescado y los guisantes, mezclando con cuidado para cubrirlos. Extiende el puré de patata por encima y marca la superficie con un tenedor.",
-"Hornea a 190 °C durante 25–30 minutos, hasta que burbujee en los bordes y el pescado esté opaco y se separe en lascas. Deja reposar 5 minutos antes de servir."
-],
+"fish-pie":["Pela las patatas, córtalas en trozos y cuécelas en agua con sal 15–20 minutos, hasta que estén tiernas. Escurre y machaca con una parte de la mantequilla y la leche hasta obtener un puré suave.","Calienta el resto de la leche con el laurel y una pizca de pimienta. Añade el pescado en trozos y cocina suavemente unos minutos, solo hasta que empiece a opacarse. Retira el pescado con cuidado y reserva la leche; desecha el laurel.","Derrite la mantequilla restante en una cazuela, incorpora la harina y cocina un minuto. Añade poco a poco la leche reservada y el caldo de pescado, batiendo hasta obtener una salsa cremosa. Incorpora los guisantes y el perejil.","Distribuye el pescado en una fuente para horno, vierte la salsa por encima y cubre con el puré de patata. Marca la superficie con un tenedor para que se dore.","Hornea a 200 °C durante 25–30 minutos, hasta que la superficie esté dorada y la salsa burbujee en los bordes. Deja reposar 5 minutos antes de servir."],
 "manti":[
 "Mezcla la harina con agua tibia, una pizca de sal y un poco de huevo si la masa lo necesita. Amasa 8 minutos, tapa y deja reposar 20 minutos. Mezcla la carne molida con cebolla muy picada, sal y pimienta.",
 "Estira la masa muy fina y corta cuadrados pequeños. Coloca una pequeña porción de carne en el centro de cada uno; junta las esquinas y pellizca los bordes para sellar bien.",
@@ -418,12 +408,7 @@ Object.assign(recipeSpecificSteps,{
 
 
 Object.assign(recipeSpecificSteps,{
-"schnitzel":[
-"Coloca los filetes de pollo entre dos hojas de papel y aplánalos hasta un grosor uniforme de 1–1,5 cm. Sazona con sal y pimienta. Prepara tres platos: harina, huevo batido y pan rallado.",
-"Pasa cada filete por harina, sacude el exceso, cubre con huevo y termina con pan rallado presionando suavemente. Deja reposar 5 minutos para que el empanado se adhiera.",
-"Calienta una capa de aceite en una sartén a fuego medio. Fríe los filetes sin amontonarlos, aproximadamente 3–4 minutos por lado, regulando el fuego para dorar sin quemar.",
-"Comprueba que el centro del pollo alcance 74 °C. Escurre sobre una rejilla o papel y sirve con limón."
-],
+"schnitzel":["Coloca los filetes de pollo entre dos hojas de papel de cocina y aplánalos hasta un grosor uniforme de aproximadamente 1 cm. Sazona ambos lados con sal y pimienta.","Prepara tres platos: harina, huevos batidos y pan rallado. Pasa cada filete primero por harina, sacude el exceso, después por huevo y finalmente por pan rallado, cubriendo toda la superficie.","Calienta en una sartén amplia una mezcla de aceite y mantequilla suficiente para cubrir generosamente el fondo. Cuando esté caliente, coloca los filetes sin amontonarlos.","Fríe 3–4 minutos por lado, regulando el fuego para que el empanado quede dorado sin quemarse. Comprueba que el centro del pollo alcance 74 °C.","Escurre sobre papel o rejilla y sirve enseguida con gajos de limón. El pan rallado y el huevo son parte esencial del empanado, no ingredientes opcionales."],
 "milanesa":[
 "Seca las pechugas y aplánalas entre dos hojas de papel hasta un grosor uniforme. Sazona con sal, pimienta y unas gotas de limón.",
 "Prepara tres platos: harina, huevos batidos y pan rallado. Pasa cada filete por harina, luego huevo y finalmente pan rallado, presionando para que quede bien cubierto.",
@@ -568,7 +553,15 @@ const recipeAmountOverrides={
     "Limón": "1 unidad (zumo y ralladura)"
   },
   "schnitzel": {
-    "Limón": "1 unidad (para servir)"
+    "Pollo": "4 filetes (600–700 g)",
+    "Huevos": "2 unidades",
+    "Harina": "100 g",
+    "Pan rallado": "150 g",
+    "Limón": "1 unidad",
+    "Aceite vegetal": "100 ml aprox.",
+    "Mantequilla": "40 g",
+    "Sal": "al gusto",
+    "Pimienta negra": "al gusto"
   },
   "tajine-pollo": {
     "Limón": "1 unidad (zumo y ralladura)"
@@ -600,7 +593,26 @@ const recipeAmountOverrides={
     "Queso": "40 g rallado"
   },
   "moussaka": {
-    "Ajo": "2 dientes"
+    "Carne de cordero molida": "800 g",
+    "Berenjena": "3 medianas",
+    "Patata": "550 g",
+    "Tomate": "400 g triturado",
+    "Cebolla": "1 mediana",
+    "Ajo": "2 dientes",
+    "Aceite de oliva": "6 cucharadas",
+    "Vino tinto": "200 ml",
+    "Orégano": "3 cucharaditas",
+    "Canela en polvo": "2 cucharaditas",
+    "Laurel": "2 hojas",
+    "Azúcar": "½ cucharada",
+    "Mantequilla": "40 g",
+    "Harina": "40 g",
+    "Leche": "450 ml",
+    "Queso parmesano": "40 g",
+    "Huevos": "1 huevo + 1 yema",
+    "Nuez moscada": "1 pizca",
+    "Sal": "al gusto",
+    "Pimienta negra": "al gusto"
   },
   "manti": {
     "Huevos": "1 huevo"
@@ -755,6 +767,47 @@ const recipeAmountOverrides={
     "Aceite de oliva": "1 cucharada",
     "Sal": "para el agua de cocción",
     "Pimienta negra": "al gusto"
+  },
+  "fish-pie": {
+    "Pescado blanco": "600 g",
+    "Patata": "700 g",
+    "Leche": "425 ml",
+    "Mantequilla": "50 g",
+    "Guisantes": "100 g",
+    "Harina": "25 g",
+    "Caldo de pescado": "150 ml",
+    "Perejil": "2 cucharadas picado",
+    "Sal": "al gusto",
+    "Pimienta negra": "1 pizca"
+  },
+  "golabki": {
+    "Repollo": "1 grande (12 hojas)",
+    "Carne molida": "500 g (mezcla de cerdo y ternera)",
+    "Arroz": "150 g en crudo",
+    "Cebolla": "1 grande",
+    "Ajo": "1 diente",
+    "Huevos": "1 unidad",
+    "Perejil": "2 cucharadas picado",
+    "Tomate": "500 ml de passata",
+    "Sal": "al gusto",
+    "Pimienta negra": "al gusto"
+  },
+  "goulash": {
+    "Carne de res": "800 g de morcillo o aguja",
+    "Patata": "500 g",
+    "Zanahoria": "2 medianas",
+    "Chirivía": "2 medianas",
+    "Pimiento verde": "2 unidades",
+    "Cebolla": "1 grande",
+    "Ajo": "2 dientes",
+    "Tomate": "2 medianos",
+    "Aceite vegetal": "3 cucharadas",
+    "Sal": "al gusto",
+    "Pimienta negra": "al gusto",
+    "Pimentón dulce": "2–3 cucharadas",
+    "Comino": "2 cucharaditas",
+    "Apio": "2 cucharadas de hojas picadas",
+    "Laurel": "1 hoja"
   }
 };
 export const expandedRecipes=dishes.map(([id,name,country,category,meal,time,ingredientText,kind],index)=>{
