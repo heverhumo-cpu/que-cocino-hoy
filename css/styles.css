@@ -524,3 +524,31 @@ main{max-width:1240px;padding:0 clamp(18px,3vw,34px)}
   .hero h1{font-size:32px}
 }
 @media(prefers-reduced-motion:reduce){.hero-mascot{animation:none}}
+
+
+/* Fotografías ampliables: affordance visible y visor accesible */
+.recipe-photo img,.detail-image>img,.baby-recipe-art img,.baby-detail-image img{cursor:zoom-in}
+.recipe-photo:after,.detail-image:after,.baby-recipe-art:after,.baby-detail-image:after{
+ content:"⌕";position:absolute;right:11px;bottom:10px;width:32px;height:32px;
+ display:grid;place-items:center;border-radius:50%;font-size:23px;font-weight:700;
+ color:#36583d;background:rgba(255,255,255,.94);box-shadow:0 3px 12px #203b2820;
+ pointer-events:none;opacity:.92
+}
+.detail-image:after{right:13px;top:13px;bottom:auto}
+.photo-viewer{
+ width:min(94vw,1100px);max-width:1100px;max-height:92dvh;padding:54px 18px 22px;
+ border:1px solid #ffffff50;border-radius:24px;background:rgba(20,29,22,.96);
+ color:#fff;overflow:hidden;box-shadow:0 24px 90px #0008
+}
+.photo-viewer::backdrop{background:rgba(12,20,14,.82);backdrop-filter:blur(7px)}
+.photo-viewer-image{display:block;width:100%;height:min(72dvh,780px);object-fit:contain;border-radius:12px;cursor:zoom-out}
+.photo-viewer-caption{margin:12px 4px 0;text-align:center;color:#fff;font-size:14px}
+.photo-viewer-hint{display:block;margin-top:8px;text-align:center;color:#cbd5c9;font-size:11px}
+.photo-viewer-close{
+ position:absolute;right:13px;top:11px;width:38px;height:38px;border:0;border-radius:50%;
+ background:#fff;color:#294b36;font-size:28px;line-height:1;cursor:pointer
+}
+@media(max-width:600px){
+ .photo-viewer{width:96vw;padding:54px 10px 18px;border-radius:18px}
+ .photo-viewer-image{height:74dvh}
+}
