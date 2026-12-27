@@ -82,7 +82,7 @@ const dishes = [
 ["salmon-horno","Salmón al horno con verduras","Noruega","Pescados","Cena",30,"Salmón,Patata,Zanahoria,Limón,Aceite de oliva,Sal,Pimienta negra","bake"],
 ["sopa-calabaza","Crema de calabaza","Global","Sopas","Cena",30,"Calabaza,Cebolla,Ajo,Leche,Aceite de oliva,Sal,Pimienta negra","soup"],
 ["ensalada-quinoa","Ensalada de quinoa y verduras","Global","Vegetarianas","Almuerzo · Cena",25,"Quinoa,Tomate,Pepino,Aguacate,Limón,Aceite de oliva,Sal,Pimienta negra","cold"],
-["brownies","Brownies caseros de chocolate","Estados Unidos","Postres","Postre",40,"Harina,Huevos,Leche,Mantequilla,Chocolate,Azúcar","bake"],
+["brownies","Brownies caseros de chocolate","Estados Unidos","Postres","Postre",40,"Harina,Huevos,Mantequilla,Chocolate,Azúcar","bake"],
 ["flan-huevo","Flan casero de huevo","España","Postres","Postre",55,"Huevos,Leche,Azúcar","dessert"],
 ["albondigas-tomate","Albóndigas caseras en salsa de tomate","España","Caseras","Almuerzo",45,"Carne molida,Huevos,Pan,Tomate,Cebolla,Ajo,Aceite de oliva,Sal,Pimienta negra","stew"],
 ["pollo-guisado-patatas","Pollo guisado con patatas","Casera","Caseras","Almuerzo",50,"Pollo,Patata,Zanahoria,Tomate,Cebolla,Ajo,Aceite de oliva,Sal","stew"],
