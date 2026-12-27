@@ -158,8 +158,11 @@ test("recipes shown in the audit have coherent ingredient names and amounts",()=
   const arroz=recipes.find(r=>r.id==="arroz-leche");
   assert.ok(arroz.ingredients.includes("Agua"));
   assert.ok(arroz.ingredients.includes("Mantequilla"));
-  assert.match(arroz.amounts.Agua,/200 ml/);
-  assert.match(arroz.amounts.Mantequilla,/65 g/);
+  assert.match(arroz.amounts.Agua,/250 ml/);
+  assert.match(arroz.amounts.Mantequilla,/50 g/);
+  assert.match(arroz.amounts.Leche,/1,2 litros/);
+  assert.match(arroz.amounts.Azúcar,/180 g/);
+  assert.match(arroz.steps.join(" "),/2–2½ horas/);
   assert.ok(arroz.steps.join(" ").includes("leche"));
   const carbonara=recipes.find(r=>r.id==="carbonara");
   assert.match(carbonara.amounts["Yemas de huevo"],/4 yemas/);
