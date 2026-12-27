@@ -39,7 +39,7 @@ const dishes = [
 ["tajine-pollo","Tajín marroquí de pollo y limón","Marruecos","Árabes","Almuerzo",65,"Pollo,Cebolla,Ajo,Jengibre,Miel,Azafrán,Aceitunas,Limón encurtido,Caldo,Aceite de oliva,Sal,Pimienta negra","stew"],
 ["biryani","Biryani de pollo","India","Asiáticas","Almuerzo",60,"Arroz basmati,Pollo,Yogur,Cebolla,Ajo,Jengibre,Garam masala,Cúrcuma,Chile en polvo,Comino,Canela en rama,Cardamomo,Clavo,Cilantro,Menta,Ghee,Sal","rice"],
 ["butter-chicken","Pollo mantequilla indio","India","Asiáticas","Almuerzo",45,"Pollo,Yogur,Tomate concentrado,Cebolla,Ajo,Jengibre,Mantequilla,Nata,Garam masala,Comino,Chile en polvo,Mostaza en grano,Aceite vegetal,Sal,Pimienta negra","stew"],
-["dal-tadka","Dal tadka de lentejas","India","Asiáticas","Almuerzo · Cena",35,"Lentejas,Tomate,Cebolla,Ajo,Jengibre,Comino,Cúrcuma,Semillas de mostaza,Chile seco,Aceite de oliva,Cilantro,Sal","stew"],
+["dal-tadka","Dal tadka de lentejas","India","Asiáticas","Almuerzo · Cena",35,"Lentejas,Agua,Tomate,Cebolla,Ajo,Jengibre,Comino,Cúrcuma,Semillas de mostaza,Chile seco,Aceite de oliva,Cilantro,Sal","stew"],
 ["naan","Pan naan casero","India","Asiáticas","Acompañamiento",40,"Harina,Yogur,Leche,Aceite de oliva,Sal","bake"],
 ["pad-thai","Pad thai casero de pollo","Tailandia","Asiáticas","Almuerzo",30,"Fideos de arroz,Pollo,Huevos,Zanahoria,Cebolla,Aceite de oliva","stir"],
 ["fried-rice","Arroz frito chino con verduras","China","Asiáticas","Almuerzo",20,"Arroz,Huevos,Zanahoria,Guisantes,Cebolla,Aceite de oliva,Sal","stir"],
@@ -179,8 +179,8 @@ Object.assign(recipeSpecificSteps,{
 "pollo-chilindron":["Seca el pollo y sazónalo. Corta pimientos en tiras, cebolla en plumas y pica ajo y tomate.","Dora el pollo por tandas en aceite a fuego medio-alto. Retíralo; no es necesario cocinarlo por dentro todavía.","Sofríe cebolla y pimiento 7–8 minutos. Añade ajo 30 segundos y luego el tomate.","Cocina el tomate hasta reducirlo; devuelve el pollo con sus jugos, tapa y cocina a fuego bajo 20–25 minutos.","Comprueba que el pollo alcance 74 °C en el centro. Reduce la salsa destapada si está líquida y ajusta sal."],
 "merluza-verde":["Seca la merluza y sazónala ligeramente. Pica ajo y perejil; disuelve la harina en un poco de caldo frío.","Calienta aceite a fuego bajo-medio y cocina el ajo 20–30 segundos sin dorarlo demasiado.","Añade la harina disuelta y remueve un minuto. Vierte el resto del caldo poco a poco hasta formar una salsa ligera; incorpora perejil.","Coloca la merluza en una sola capa y cocina suavemente 3–4 minutos por lado, según grosor, moviendo la sartén con cuidado.","Retira cuando el centro esté opaco y se separe en lascas (63 °C). Si la salsa espesa demasiado, añade una cucharada de caldo."],
 "salmorejo":["Lava los tomates, retira el pedúnculo y trocéalos. Pela el ajo y retira el germen si quieres un sabor más suave; corta el pan.","Tritura tomate y ajo con sal. Añade el pan y deja reposar 5–10 minutos para que absorba el tomate.","Tritura de nuevo y añade aceite en hilo fino hasta emulsionar y lograr una textura espesa. Si queda demasiado denso, añade una cucharada de agua fría.","Prueba, ajusta sal y refrigera tapado al menos una hora. Pasa por colador si deseas una textura más fina.","Cuece los huevos hasta que estén firmes, enfría, pela y pica. Sirve el salmorejo frío con el huevo por encima."],
-"lasana-carne":["Precalienta el horno a 190 °C. Sofríe cebolla picada; añade la carne y cocina hasta que pierda el color rosado y se dore ligeramente.","Incorpora tomate y cocina 12–15 minutos a fuego medio-bajo hasta obtener un relleno espeso, no acuoso. Ajusta sal y pimienta.","Para la bechamel, derrite mantequilla, añade harina y remueve 1–2 minutos. Vierte leche poco a poco batiendo y cocina hasta que cubra el dorso de una cuchara.","En una fuente alterna bechamel, pasta y salsa de carne. Termina con bechamel y queso. Precocina la pasta solo si el paquete lo indica.","Hornea 30–40 minutos, hasta que burbujee y se dore. Reposa 10–15 minutos antes de cortar para que las capas se asienten."],
-"golabki":["Separa las hojas grandes del repollo y escáldalas en agua hirviendo unos minutos, hasta que se doblen sin romperse. Escúrrelas y recorta la parte más gruesa del nervio central."," cuece el arroz en agua hasta que quede casi hecho; escúrrelo y deja que se enfríe. Sofríe la cebolla picada en aceite de oliva hasta que esté transparente.","Mezcla la carne molida con el arroz, la cebolla, el ajo picado, el huevo, el perejil, sal y pimienta. Reparte el relleno en porciones iguales.","Coloca una porción sobre cada hoja, dobla los laterales y enrolla firmemente. Pon los rollos con la unión hacia abajo en una cazuela, bien ajustados para que no se abran.","Cubre con tomate triturado diluido con agua o caldo. Tapa y cocina a fuego bajo 45–60 minutos, hasta que el repollo esté tierno y el centro de la carne alcance 71 °C. Sirve con la salsa."],
+"lasana-carne":["Pica cebolla y ajo. Sofríelos en aceite de oliva a fuego medio hasta que estén transparentes. Añade la carne molida, deshaz los grumos y cocina hasta que se dore. Incorpora el tomate y reduce 20–25 minutos hasta lograr un ragú espeso.","Para la bechamel, derrite mantequilla, añade harina y cocina 1–2 minutos removiendo. Incorpora leche poco a poco, batiendo para evitar grumos; cocina hasta que cubra el dorso de una cuchara.","Comprueba si las láminas requieren precocción según el paquete. En una fuente alterna ragú, pasta y bechamel; termina con bechamel y queso.","Hornea a 180 °C durante 30–40 minutos, hasta que burbujee y la superficie esté dorada. Si se dora demasiado pronto, cubre flojamente con aluminio.","Deja reposar 15 minutos antes de cortar para que las capas se asienten y no se desarmen."],
+"golabki":["Separa las hojas grandes del repollo y escáldalas en agua hirviendo unos minutos, hasta que se doblen sin romperse. Escúrrelas y recorta la parte más gruesa del nervio central.","Cuece el arroz en agua hasta que quede casi hecho; escúrrelo y deja que se enfríe. Sofríe la cebolla picada en aceite de oliva hasta que esté transparente.","Mezcla la carne molida con el arroz, la cebolla, el ajo picado, el huevo, el perejil, sal y pimienta. Reparte el relleno en porciones iguales.","Coloca una porción sobre cada hoja, dobla los laterales y enrolla firmemente. Pon los rollos con la unión hacia abajo en una cazuela, bien ajustados para que no se abran.","Cubre con tomate triturado diluido con agua o caldo. Tapa y cocina a fuego bajo 45–60 minutos, hasta que el repollo esté tierno y el centro de la carne alcance 71 °C. Sirve con la salsa."],
 "falafel":["Utiliza garbanzos secos remojados 12–18 horas y bien escurridos; los garbanzos cocidos de lata dejan la mezcla demasiado húmeda.","Tritura garbanzos con cebolla, ajo y perejil en pulsos cortos. La mezcla debe quedar granulosa y húmeda, no convertirse en puré.","Refrigera 30 minutos. Forma bolitas o discos pequeños y presiónalos ligeramente para que se cocinen de manera uniforme.","Fríe en aceite a 170–175 °C durante 3–4 minutos, en tandas pequeñas, hasta dorar por fuera y cocinar el centro.","Retira sobre rejilla o papel absorbente y deja que el aceite recupere temperatura entre tandas."],
 "hummus":["Escurre y enjuaga los garbanzos cocidos. Reserva un poco del líquido. Pela el ajo y empieza con poca cantidad.","Tritura garbanzos, ajo, limón y sal hasta obtener una pasta gruesa; raspa las paredes del vaso.","Añade aceite y una o dos cucharadas de agua fría o líquido reservado. Tritura hasta que quede cremoso y añade más líquido poco a poco si hace falta.","Prueba y ajusta limón y sal. Si queda granuloso, continúa triturando un minuto más.","Sirve en un cuenco, forma un surco con una cuchara y termina con unas gotas de aceite."]
 });
@@ -851,12 +851,12 @@ const recipeAmountOverrides={
     "Queso feta": "80 g"
   },
   "miso-soup": {
-    "Dashi": "1 litro preparado",
+    "Dashi": "1 sobre o 1 cucharadita de dashi granulado",
     "Miso": "3 cucharadas (45 g)",
     "Tofu": "200 g",
     "Wakame": "5 g seco",
-    "Cebolleta": "1 tallo (20 g)",
-    "Agua": "1 litro, para preparar el dashi"
+    "Cebolleta": "1 tallo",
+    "Agua": "1 litro para preparar el caldo"
   },
   "kimchi-pancake": {
     "Kimchi": "150 g bien fermentado",
@@ -937,7 +937,8 @@ const recipeAmountOverrides={
     "Chile seco": "1 pequeño, opcional",
     "Aceite de oliva": "2 cucharadas",
     "Cilantro": "½ manojo",
-    "Sal": "al gusto"
+    "Sal": "al gusto",
+    "Agua": "1 litro aprox. para cocer las lentejas"
   },
   "pho": {
     "Pollo": "700 g de pollo con hueso",
@@ -962,7 +963,7 @@ const recipeAmountOverrides={
     "Cebolla": "1 mediana",
     "Orégano": "1 cucharadita",
     "Laurel": "2 hojas",
-    "Agua": "500 ml para hidratar los chiles",
+    "Agua": "3 litros aprox. para cocer la carne, preparar el maíz y rehidratar los chiles",
     "Caldo": "2 litros de caldo de cocción del cerdo",
     "Repollo": "200 g finamente cortado",
     "Rábano": "4 unidades",
@@ -970,7 +971,8 @@ const recipeAmountOverrides={
     "Sal": "al gusto"
   },
   "empanada-gallega": {
-    "Agua": "150 ml aprox. para la masa"
+    "Agua": "150 ml aprox. para la masa",
+    "Huevos": "2 unidades (uno para el relleno y otro para pintar)"
   }
 };
 export const expandedRecipes=dishes.map(([id,name,country,category,meal,time,ingredientText,kind],index)=>{
