@@ -140,6 +140,13 @@ test("Polish potato pancakes use traditional proportions and a starch-saving met
   assert.ok(placki.steps.some(step=>/fécula blanca del fondo/i.test(step)));
   assert.ok(placki.steps.some(step=>/inmediatamente/i.test(step)));
 });
+test("Polish żurek includes potatoes and adjusts fermented rye starter to taste",()=>{
+  const zurek=recipes.find(r=>r.id==="zurek");
+  assert.ok(zurek.ingredients.includes("Patata"));
+  assert.match(zurek.amounts["Zakwas de centeno"],/ajustar según acidez/);
+  assert.ok(zurek.steps.some(step=>/patatas en cubos/i.test(step)));
+  assert.ok(zurek.steps.some(step=>/más zakwas/i.test(step)));
+});
 test("visible expanded recipes never reuse generic cooking templates",()=>{
   const visibleExpanded=expandedRecipes.filter(recipe=>!excludedRecipeIds.has(recipe.id));
   const stepArrays=visibleExpanded.map(recipe=>recipe.steps);
