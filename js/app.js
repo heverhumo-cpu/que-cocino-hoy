@@ -430,9 +430,10 @@ function initLimon(){
     const recipeButton=event.target.closest("[data-limon-recipe]");
     if(recipeButton){close();showRecipe(recipeButton.dataset.limonRecipe);}
   });
-  const hero=document.querySelector(".hero-mascot");
+  const hero=document.querySelector(".hero-art");
   if(hero){
-    hero.addEventListener("click",open);hero.setAttribute("role","button");hero.setAttribute("tabindex","0");hero.setAttribute("aria-label","Hablar con Limón");
+    hero.setAttribute("role","button");hero.setAttribute("tabindex","0");hero.setAttribute("aria-label","Abrir asistente de Limón");
+    hero.addEventListener("click",event=>{if(event.target.closest(".hero-mascot,.mascot-note,.floating"))open();});
     hero.addEventListener("keydown",event=>{if(event.key==="Enter"||event.key===" "){event.preventDefault();open();}});
   }
   document.addEventListener("keydown",event=>{if(event.key==="Escape"&&!panel.hidden)close();});
