@@ -97,7 +97,7 @@ test("every recipe ingredient has a defined amount and specific cooking steps",(
 test("ingredient quantities scale from each recipe's own serving base and read naturally",()=>{
   assert.equal(formatRecipeAmount("2 tazas cocidas","Arroz",4,4),"2 tazas cocidas de arroz");
   assert.equal(formatRecipeAmount("1 grande (250–300 g)","Patata",2,2),"1 patata grande (250–300 g)");
-  assert.equal(formatRecipeAmount("1½ tazas","Lentejas",2,4),"¾ tazas de lentejas");
+  assert.equal(formatRecipeAmount("1½ tazas","Lentejas",2,4),"¾ taza de lentejas");
   assert.equal(formatRecipeAmount("2","Huevos",4,2),"4 huevos");
 });
 
