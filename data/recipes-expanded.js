@@ -861,7 +861,7 @@ const recipeAmountOverrides={
     "Miso": "3 cucharadas (45 g)",
     "Tofu": "200 g",
     "Wakame": "5 g seco",
-    "Cebolleta": "1 unidad",
+    "Cebolleta": "1 tallo (20 g)",
     "Agua": "1 litro, para preparar el dashi"
   },
   "kimchi-pancake": {
@@ -870,7 +870,7 @@ const recipeAmountOverrides={
     "Cebolleta": "2 unidades",
     "Harina": "60 g",
     "Harina de arroz": "60 g",
-    "Huevos": "1 unidad",
+    "Huevos": "1 huevo grande",
     "Aceite vegetal": "4 cucharadas",
     "Azúcar": "½ cucharadita",
     "Salsa de soja": "2 cucharadas",
