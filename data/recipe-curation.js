@@ -60,7 +60,7 @@ export const curatedRecipes = [
     },
     "steps": [
       "Pon el pollo en una olla grande con el caldo, la cebolla partida en dos y los dientes de ajo. Lleva a hervor suave, retira la espuma y cocina parcialmente tapado durante 25 minutos.",
-      "Saca el pollo, comprueba que el centro alcance 74 °C y resérvalo tapado. Retira cebolla y ajo del caldo. Añade las mazorcas y las patatas más firmes cortadas en trozos medianos.",
+      "Saca el pollo, comprueba que el centro alcance 74 °C y resérvalo tapado. Retira la cebolla y el ajo del caldo. Incorpora las mazorcas y deja que hiervan unos minutos antes de añadir las papas.",
       "Añade primero la papa sabanera y cocina unos 10 minutos; incorpora después la papa pastusa y, pasados 5–10 minutos, la papa criolla. Continúa a hervor suave hasta que la criolla se deshaga parcialmente y espese el caldo, sin convertir toda la sopa en puré.",
       "Incorpora las guascas y cocina 10–15 minutos más, hasta que el maíz esté tierno y el caldo tenga cuerpo. Remueve con cuidado para no romper las mazorcas ni deshacer por completo las papas sabanera y pastusa.",
       "Desmenuza el pollo en hebras gruesas y devuélvelo a la olla durante los últimos 5 minutos. Ajusta sal y pimienta; añade un poco de caldo caliente si queda excesivamente espeso.",
