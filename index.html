@@ -12,7 +12,7 @@
   <title>¿Qué Cocino Hoy?</title>
   <link rel="manifest" href="./manifest.json">
   <link rel="icon" href="./assets/icon.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="./css/styles.css?v=18">
+  <link rel="stylesheet" href="./css/styles.css?v=19">
 </head>
 <body>
   <header class="topbar">
@@ -25,7 +25,7 @@
       <div class="hero-copy"><span class="eyebrow">TU COCINA, SIN COMPLICACIONES</span><h1>Algo rico empieza<br>con lo que <em>tienes.</em></h1><p>Dinos qué hay en tu cocina. Nosotros ponemos las ideas.</p><div class="hero-actions"><button class="primary-button" data-go="despensa">Ver qué puedo cocinar <span>→</span></button><button class="surprise-button" id="surpriseMe">🎲 Sorpréndeme</button></div><div class="hero-proof"><span>✓ Sin complicaciones</span><span>✓ Menos desperdicio</span></div></div>
       <div class="hero-art" aria-hidden="true"><div class="plate">🥑</div><span class="floating tomato">🍅</span><span class="floating leaf">🌿</span><span class="floating pasta">🍝</span></div>
     </section>
-    <section class="baby-promo section-block"><div class="baby-promo-copy"><span class="eyebrow">UN ESPACIO PARA LOS MÁS PEQUEÑOS</span><h2>¿Empezamos a descubrir sabores?</h2><p>Guía y recetas para acompañar la alimentación complementaria, paso a paso.</p><button class="primary-button" data-go="peques">Entrar en Pequeños Comensales →</button></div><div class="baby-promo-art">🥑🥕🥦</div></section><section class="section-block" id="ideas"><div class="section-heading"><div><span class="eyebrow">INSPIRACIÓN DIARIA</span><h2>¿Qué se te antoja?</h2></div><button class="text-button" data-go="recetas">Ver todas <span>→</span></button></div><div class="category-row" id="categories"></div><div class="recipe-grid" id="featuredRecipes"></div></section>
+    <section class="baby-promo section-block"><div class="baby-promo-copy"><span class="eyebrow">UN ESPACIO PARA LOS MÁS PEQUEÑOS</span><h2>¿Empezamos a descubrir sabores?</h2><p>Guía y recetas para acompañar la alimentación complementaria, paso a paso.</p><button class="primary-button" data-go="peques">Entrar en Pequeños Comensales →</button></div><div class="baby-promo-art">🥑🥕🥦</div></section><section class="section-block home-recipes-section" id="ideas"><div class="section-heading"><div><span class="eyebrow">ENCUENTRA ALGO RICO</span><h2>¿Qué se te antoja?</h2><p class="muted" id="homeRecipeCount" aria-live="polite">Todas las recetas</p></div></div><div class="category-row" id="categories" aria-label="Filtrar recetas por categoría"></div><div class="recipe-grid" id="featuredRecipes"></div></section>
 
     </div>
     <div class="page-view" hidden id="page-despensa" data-page="despensa">
@@ -102,7 +102,7 @@
   <div class="toast" id="toast" role="status" aria-live="polite"></div>
   <script src="./js/navigation.js?v=1"></script>
   <script type="module" src="./js/locale.js?v=1"></script>
-  <script type="module" src="./js/app.js?v=45"></script>
+  <script type="module" src="./js/app.js?v=46"></script>
   <script type="module" src="./js/baby-food.js?v=4"></script>
   <script type="module" src="./js/kitchen-lab.js?v=16"></script>
 </body>
