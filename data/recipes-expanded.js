@@ -1643,6 +1643,7 @@ const recipeAmountOverrides={
   "arroz-chaufa": { "Arroz": "300 g en crudo, cocido y enfriado", "Huevos": "2 unidades", "Pollo": "250 g en dados", "Cebolla": "½ mediana", "Zanahoria": "1 mediana", "Cebolleta": "2 tallos", "Salsa de soja": "3 cucharadas", "Aceite de oliva": "2 cucharadas" },
   "feijoada": { "Frijoles": "400 g secos", "Cerdo": "500 g en trozos", "Chorizo": "200 g", "Cebolla": "1 mediana", "Ajo": "3 dientes", "Aceite vegetal": "1 cucharada", "Arroz": "300 g en crudo", "Sal": "al gusto" },
   "falafel": { "Sal": "1 cucharadita" },
+  "spring-rolls": { "Pollo": "250 g", "Zanahoria": "1 mediana", "Pepino": "½ mediano", "Lechuga": "8 hojas", "Papel de arroz": "8 obleas grandes" },
   "zurek": { "Caldo": "1,5 litros", "Salchicha blanca polaca": "400 g", "Huevos": "4 unidades", "Ajo": "2 dientes", "Cebolla": "1 mediana", "Zakwas de centeno": "400 ml", "Mejorana": "1 cucharada seca", "Sal": "al gusto", "Pimienta negra": "¼ cucharadita" },
   "naan": { "Harina": "400 g", "Yogur": "150 g natural", "Leche": "120 ml tibia", "Levadura seca": "5 g", "Aceite de oliva": "1 cucharada", "Sal": "1 cucharadita" },
   "bigos": {
