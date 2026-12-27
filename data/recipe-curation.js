@@ -108,7 +108,7 @@ export const curatedRecipes = [
     "steps": [
       "Pela las patatas, córtalas en cubos pequeños y cuécelas en agua con sal 10–12 minutos, hasta que estén tiernas pero no deshechas. Escurre y aplasta solo una parte.",
       "Prepara el hogao: sofríe la cebolla picada en aceite 4 minutos; añade ajo, tomate rallado, comino, sal y pimienta. Cocina 8 minutos hasta obtener una salsa concentrada.",
-      "Agrega la carne molida al hogao y cocina deshaciendo los grumos hasta que esté completamente hecha. Incorpora la patata, mezcla y deja enfriar el relleno para que no humedezca la masa.",
+      "Agrega la carne molida al hogao y cocina deshaciendo los grumos hasta que alcance 71 °C en el centro y esté completamente hecha. Incorpora la patata, mezcla y deja enfriar el relleno para que no humedezca la masa.",
       "Mezcla la harina precocida con 350–380 ml de agua tibia y sal. Amasa 2–3 minutos y deja reposar 5 minutos; debe quedar flexible, húmeda y sin grietas. Ajusta con pequeñas cantidades de agua.",
       "Divide la masa en 10–12 porciones. Coloca cada una entre dos plásticos y aplana hasta formar discos de unos 2 mm. Pon una cucharada de relleno en el centro, dobla y sella presionando con los dedos o un molde.",
       "Calienta aceite abundante a 170–175 °C. Fríe pocas empanadas a la vez durante 4–5 minutos, girándolas hasta que estén doradas y crujientes. Escurre sobre rejilla o papel y sirve calientes."
@@ -160,7 +160,7 @@ export const curatedRecipes = [
       "Cocina parcialmente tapado entre 1 hora 45 minutos y 2 horas, hasta que la carne esté tierna. Cuela el caldo, retira la grasa superficial y sazona con salsa de pescado y sal.",
       "Retira la carne cocida, córtala en láminas y mantenla caliente. Corta el filete tierno en lonchas muy finas y reserva refrigerado hasta montar los cuencos.",
       "Hidrata o cuece los fideos de arroz según el envase y repártelos en cuatro cuencos calientes. Coloca encima las carnes y la cebolla restante cortada muy fina.",
-      "Vierte el caldo en ebullición sobre la ternera cruda laminada para cocinarla en el propio cuenco. Añade cilantro, brotes de soja y zumo de lima; sirve inmediatamente."
+      "Vierte el caldo en ebullición sobre la ternera cruda laminada y asegúrate de que las lonchas queden sumergidas y completamente cocidas. Si prefieres evitar carne poco hecha, escáldalas primero en la olla de caldo hirviendo durante 1–2 minutos. Añade cilantro, brotes de soja y zumo de lima; sirve inmediatamente."
     ]
   },
   {
@@ -204,7 +204,7 @@ export const curatedRecipes = [
       "Aceite de oliva": "2 cucharadas"
     },
     "steps": [
-      "Cuece los huevos 6½–7 minutos desde que el agua hierva. Pásalos a un baño de agua con hielo, pélalos y déjalos 20 minutos en una mezcla de 3 cucharadas de salsa de soja y 3 cucharadas de agua.",
+      "Cuece los huevos 6½–7 minutos desde que el agua hierva para obtener la yema cremosa. Pásalos a un baño de agua con hielo, pélalos y déjalos 20 minutos en una mezcla de 3 cucharadas de salsa de soja y 3 cucharadas de agua. Para mayor seguridad alimentaria, utiliza huevos pasteurizados si vas a servir la yema poco hecha; si no, prolonga la cocción hasta que quede cuajada.",
       "Dora los muslos de pollo en una olla con una cucharadita de aceite, primero por el lado de la piel si la tienen. Retira cuando estén dorados por fuera; terminarán de cocinarse en el caldo.",
       "En la misma olla sofríe cebolla, ajo y jengibre picados durante 2 minutos. Vierte el caldo y la salsa de soja restante; incorpora el pollo y cocina a hervor suave 18–22 minutos, hasta alcanzar 74 °C en el centro.",
       "Retira el pollo y córtalo en tiras. Cuela el caldo si deseas una textura más limpia y mantenlo caliente. Saltea los champiñones en una sartén hasta que se doren y añade la espinaca al final para que se marchite.",
