@@ -332,6 +332,7 @@ export const recipes = [
     "description": "Guiso casero de lentejas con zanahoria y patata en un caldo espeso de tomate.",
     "ingredients": [
       "Lentejas",
+      "Agua",
       "Zanahoria",
       "Patata",
       "Tomate",
@@ -342,6 +343,7 @@ export const recipes = [
     ],
     "amounts": {
       "Lentejas": "1 taza (200 g)",
+      "Agua": "1 litro, añadir más caliente si hace falta",
       "Zanahoria": "1 mediana",
       "Patata": "1 mediana (180 g)",
       "Tomate": "1 mediano",
@@ -662,6 +664,7 @@ export const recipes = [
       "Zanahoria",
       "Cebolla",
       "Tomate",
+      "Agua",
       "Espinaca",
       "Aceite de oliva",
       "Sal",
@@ -672,6 +675,7 @@ export const recipes = [
       "Zanahoria": "1",
       "Cebolla": "½",
       "Tomate": "1",
+      "Agua": "750 ml",
       "Espinaca": "1 puñado",
       "Aceite de oliva": "2 cucharadas",
       "Sal": "al gusto",
@@ -1053,6 +1057,7 @@ export const recipes = [
       "Zanahoria",
       "Patata",
       "Cebolla",
+      "Agua",
       "Crema",
       "Aceite de oliva",
       "Sal"
@@ -1061,6 +1066,7 @@ export const recipes = [
       "Zanahoria": "3",
       "Patata": "1",
       "Cebolla": "½",
+      "Agua": "700–800 ml, o lo necesario para cubrir las verduras",
       "Crema": "2 cucharadas",
       "Aceite de oliva": "2 cucharadas",
       "Sal": "al gusto"
@@ -1199,6 +1205,7 @@ export const recipes = [
       "Patata",
       "Cebolla",
       "Ajo",
+      "Agua",
       "Sal"
     ],
     "amounts": {
@@ -1207,6 +1214,7 @@ export const recipes = [
       "Patata": "1",
       "Cebolla": "½",
       "Ajo": "1 diente",
+      "Agua": "1,5 litros",
       "Sal": "al gusto"
     },
     "steps": [
@@ -1231,12 +1239,14 @@ export const recipes = [
     "ingredients": [
       "Pollo",
       "Patata",
+      "Agua",
       "Aceite de oliva",
       "Sal"
     ],
     "amounts": {
       "Pollo": "300 g",
       "Patata": "2 medianas",
+      "Agua": "100 ml para terminar la cocción",
       "Aceite de oliva": "2 cucharadas",
       "Sal": "al gusto"
     },
@@ -1262,12 +1272,14 @@ export const recipes = [
     "ingredients": [
       "Pollo",
       "Patata",
+      "Agua",
       "Sal",
       "Pimienta"
     ],
     "amounts": {
       "Pollo": "300 g",
       "Patata": "2 medianas",
+      "Agua": "500–600 ml, para cubrir parcialmente",
       "Sal": "al gusto",
       "Pimienta": "al gusto"
     },
@@ -1604,6 +1616,7 @@ export const recipes = [
       "Brócoli",
       "Patata",
       "Cebolla",
+      "Agua",
       "Leche",
       "Sal"
     ],
@@ -1611,6 +1624,7 @@ export const recipes = [
       "Brócoli": "1 pequeño",
       "Patata": "1",
       "Cebolla": "½",
+      "Agua": "700–800 ml para cocer las verduras",
       "Leche": "½ taza",
       "Sal": "al gusto"
     },
@@ -1637,6 +1651,7 @@ export const recipes = [
       "Cerdo",
       "Cebolla",
       "Ajo",
+      "Agua",
       "Aceite de oliva",
       "Sal"
     ],
@@ -1644,6 +1659,7 @@ export const recipes = [
       "Cerdo": "300 g",
       "Cebolla": "1",
       "Ajo": "1 diente",
+      "Agua": "150 ml para el estofado",
       "Aceite de oliva": "1 cucharada",
       "Sal": "al gusto"
     },
