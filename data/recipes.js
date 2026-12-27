@@ -448,7 +448,6 @@ export const recipes = [
       "Plátano",
       "Huevos",
       "Leche",
-      "Aceite de oliva",
       "Sal",
       "Mantequilla",
       "Canela"
