@@ -495,7 +495,7 @@ const recipeAmountOverrides={
     "Tomate": "1 kg",
     "Pepino": "1 unidad mediana",
     "Pimiento": "1 verde italiano",
-    "Ajo": "1–2 dientes",
+    "Ajo": "2 dientes",
     "Pan": "50 g de pan duro",
     "Aceite de oliva": "30 ml",
     "Vinagre de Jerez": "30 ml",
@@ -571,7 +571,7 @@ const recipeAmountOverrides={
   },
   "ceviche": {
     "Pescado blanco": "500 g de pescado apto para consumo en crudo y previamente congelado según las recomendaciones sanitarias",
-    "Lima": "8–10 unidades (aprox. 200–250 ml de zumo)",
+    "Lima": "9 unidades, ajustar según jugo y acidez",
     "Cebolla roja": "1 mediana",
     "Ají": "1 pequeño, al gusto",
     "Cilantro": "½ manojo",
@@ -689,7 +689,7 @@ const recipeAmountOverrides={
   },
   "hallacas": {
     "Harina de maíz": "350 g de harina de maíz precocida",
-    "Agua": "400–450 ml tibia, añadir gradualmente",
+    "Agua": "425 ml tibia, añadir gradualmente",
     "Pollo": "250 g en dados pequeños",
     "Cerdo": "250 g en dados pequeños",
     "Tomate": "2 medianos (250–300 g), picados",
@@ -697,7 +697,7 @@ const recipeAmountOverrides={
     "Ajo": "2 dientes",
     "Aceite vegetal": "3 cucharadas",
     "Onoto": "1 cucharadita de semillas o ½ cucharadita molido",
-    "Aceitunas": "8–10 unidades sin hueso, en mitades",
+    "Aceitunas": "9 unidades sin hueso, en mitades",
     "Alcaparras": "2 cucharadas escurridas",
     "Pasas": "40 g",
     "Hojas de plátano": "8 hojas grandes limpias",
@@ -706,7 +706,7 @@ const recipeAmountOverrides={
   },
   "pupusas": {
     "Harina de maíz": "300 g de harina para masa (nixtamalizada o precocida)",
-    "Agua": "300–350 ml tibia, añadir gradualmente",
+    "Agua": "325 ml tibia, añadir gradualmente",
     "Queso": "200 g rallado",
     "Frijoles": "200 g cocidos y escurridos",
     "Sal": "½ cucharadita"
@@ -796,7 +796,7 @@ const recipeAmountOverrides={
     "Patata": "1 kg",
     "Chorizo": "250 g",
     "Pimiento verde": "2 unidades",
-    "Pimiento rojo seco": "1–2 unidades",
+    "Pimiento rojo seco": "1 unidad grande",
     "Cebolla": "1 mediana (150 g)",
     "Ajo": "2 dientes",
     "Caldo": "700 ml aprox.",
@@ -877,7 +877,7 @@ const recipeAmountOverrides={
     "Huevos": "1 huevo grande",
     "Perejil": "2 cucharadas picado",
     "Tomate": "500 ml de passata",
-    "Agua": "150–200 ml para diluir la salsa",
+    "Agua": "175 ml para diluir la salsa",
     "Sal": "al gusto",
     "Pimienta negra": "al gusto",
     "Aceite de oliva": "1 cucharada"
@@ -895,7 +895,7 @@ const recipeAmountOverrides={
     "Aceite vegetal": "3 cucharadas",
     "Sal": "al gusto",
     "Pimienta negra": "al gusto",
-    "Pimentón dulce": "2–3 cucharadas",
+    "Pimentón dulce": "2½ cucharadas",
     "Comino": "2 cucharaditas",
     "Apio": "2 cucharadas de hojas picadas",
     "Laurel": "1 hoja"
@@ -958,7 +958,7 @@ const recipeAmountOverrides={
   },
   "pollo-parmesana": { "Sal": "al gusto" },
   "arroz-chaufa": { "Arroz": "300 g en crudo, cocido y enfriado", "Huevos": "2 unidades", "Pollo": "250 g en dados", "Cebolla": "½ mediana", "Zanahoria": "1 mediana", "Cebolleta": "2 tallos", "Salsa de soja": "3 cucharadas", "Aceite de oliva": "2 cucharadas" },
-  "feijoada": { "Frijoles": "400 g secos, remojados 8–12 horas", "Cerdo": "500 g en trozos", "Chorizo": "200 g", "Cebolla": "1 mediana", "Ajo": "3 dientes", "Aceite vegetal": "1 cucharada", "Arroz": "300 g en crudo", "Agua": "1,5–2 litros, añadir según absorción", "Sal": "al gusto" },
+  "feijoada": { "Frijoles": "400 g secos, remojados 8–12 horas", "Cerdo": "500 g en trozos", "Chorizo": "200 g", "Cebolla": "1 mediana", "Ajo": "3 dientes", "Aceite vegetal": "1 cucharada", "Arroz": "300 g en crudo", "Agua": "1,75 litros, añadir según absorción", "Sal": "al gusto" },
   "falafel": { "Garbanzos": "250 g secos, remojados 12–18 horas y bien escurridos", "Cebolla": "1 pequeña", "Ajo": "3 dientes", "Perejil": "1 manojo pequeño", "Aceite vegetal": "500 ml aprox. para freír por inmersión", "Sal": "1 cucharadita" },
   "pancakes": { "Harina": "200 g", "Leche": "200 ml", "Huevos": "2 unidades", "Mantequilla": "25 g derretida", "Polvo de hornear": "2 cucharaditas", "Sal": "¼ cucharadita" },
     "spring-rolls": { "Pollo": "250 g", "Zanahoria": "1 mediana", "Pepino": "½ mediano", "Lechuga": "8 hojas", "Papel de arroz": "8 obleas grandes" },
@@ -966,7 +966,7 @@ const recipeAmountOverrides={
   "naan": { "Harina": "400 g", "Yogur": "150 g natural", "Leche": "120 ml tibia", "Levadura seca": "5 g", "Aceite de oliva": "1 cucharada", "Sal": "1 cucharadita" },
   "bigos": {
     "Repollo": "500 g de col blanca fresca, cortada fina",
-    "Agua": "250–350 ml, más la necesaria para hidratar las setas",
+    "Agua": "300 ml, más la necesaria para hidratar las setas",
     "Chucrut": "700 g escurrido",
     "Cerdo": "400 g de paleta o aguja en cubos",
     "Salchicha ahumada polaca": "250 g de kiełbasa en rodajas",
@@ -1063,7 +1063,7 @@ const recipeAmountOverrides={
     "Levadura seca": "3 g",
     "Tomate triturado": "300 g",
     "Queso mozzarella": "350 g",
-    "Albahaca fresca": "8–10 hojas",
+    "Albahaca fresca": "8 hojas",
     "Aceite de oliva": "2 cucharadas",
     "Sal": "10 g"
   },
