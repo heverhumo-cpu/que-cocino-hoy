@@ -1,4 +1,4 @@
-const CACHE_NAME = "que-cocino-hoy-v119";
+const CACHE_NAME = "que-cocino-hoy-v120";
 const APP_SHELL = ["./","./index.html","./css/styles.css?v=21","./js/navigation.js?v=1","./js/app.js?v=48","./js/locale.js","./js/recipe-matching.js","./js/kitchen-lab.js","./js/baby-food.js","./data/recipes.js?v=22","./data/recipes-expanded.js?v=35","./data/recipe-photos.js?v=45","./data/recipe-curation.js?v=2","./manifest.json","./assets/icon.svg","./assets/limon-mascota.svg","./assets/food-ingredients-recipes.webp","./assets/food-world-recipes.webp","./assets/infant-choking-first-aid.svg"];
 
 self.addEventListener("install", event => {
