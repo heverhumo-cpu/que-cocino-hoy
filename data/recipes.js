@@ -406,7 +406,7 @@ export const recipes = [
     "difficulty": "Fácil",
     "budget": true,
     "emoji": "🫘",
-    "image": "https://que-cocino-hoy-ai.cze-amigo-hever.workers.dev/recipe-images/frijoles-guisados?v=2",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/0/06/Guiso_de_porotos_rojos_con_arroz_blanco_y_cubiertos_en_la_mesa.jpg",
     "description": "Un plato casero, rendidor y lleno de sabor latinoamericano.",
     "ingredients": [
       "Frijoles",
@@ -419,7 +419,7 @@ export const recipes = [
       "Pimienta"
     ],
     "amounts": {
-      "Frijoles": "1½ tazas cocidas (aprox. 250 g)",
+      "Frijoles": "250 g de frijoles cocidos (aprox. 1½ tazas)",
       "Tomate": "1",
       "Cebolla": "½",
       "Ajo": "1 diente",
