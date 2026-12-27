@@ -107,8 +107,11 @@ export function formatRecipeAmount(amount,name,servings=2,baseServings=2){
   if(/^\d+(?:[,.]\d+)?$|^[½¼¾]$/.test(text))return text+" "+String(name).toLocaleLowerCase("es");
   const ingredient=String(name).trim().toLocaleLowerCase("es");
   const singular=ingredient.endsWith("s")?ingredient.slice(0,-1):ingredient;
-  const escaped=singular.replace(/[.*+?^${}()|[\]\\]/g,"\\  if(/\b(taza|tazas|cucharada|cucharadas|cucharadita|cucharaditas|gramos?|kg|ml|litros?|diente|dientes|rebanadas?|filetes?|unidades?|puñados|lonchas|tortillas|raciones)\b/i.test(text))return text+" de "+String(name).toLocaleLowerCase("es");
-  return text+" de "+String(name).toLocaleLowerCase("es");
+  const lower=text.toLocaleLowerCase("es");
+  if(lower.includes(ingredient)||lower.includes(singular))return text;
+  const adjective=text.match(/^(\\d+(?:[,.]\\d+)?(?:[½¼¾])?|[½¼¾])\\s+(grande|grandes|mediana|mediano|medianas|medianos|pequeña|pequeño|pequeñas|pequeños)$/i);
+  if(adjective)return adjective[1]+" "+ingredient+" "+adjective[2];
+  return text+" de "+ingredient;
 }");
   if(new RegExp("\\b(?:"+escaped+"|"+ingredient.replace(/[.*+?^${}()|[\]\\]/g,"\\  if(/\b(taza|tazas|cucharada|cucharadas|cucharadita|cucharaditas|gramos?|kg|ml|litros?|diente|dientes|rebanadas?|filetes?|unidades?|puñados|lonchas|tortillas|raciones)\b/i.test(text))return text+" de "+String(name).toLocaleLowerCase("es");
   return text+" de "+String(name).toLocaleLowerCase("es");
