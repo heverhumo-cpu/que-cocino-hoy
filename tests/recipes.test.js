@@ -132,6 +132,14 @@ test("Colombian recipes list the components used in their methods",()=>{
     assert.ok(bandeja.steps.some(step=>step.toLowerCase().includes(name.toLowerCase())), "Bandeja paisa method should prepare "+name);
   }
 });
+test("Polish potato pancakes use traditional proportions and a starch-saving method",()=>{
+  const placki=recipes.find(r=>r.id==="placki-ziemniaczane");
+  assert.ok(placki);
+  assert.match(placki.amounts.Patata,/1 kg/);
+  assert.match(placki.amounts.Harina,/20–30 g/);
+  assert.ok(placki.steps.some(step=>/fécula blanca del fondo/i.test(step)));
+  assert.ok(placki.steps.some(step=>/inmediatamente/i.test(step)));
+});
 test("visible expanded recipes never reuse generic cooking templates",()=>{
   const visibleExpanded=expandedRecipes.filter(recipe=>!excludedRecipeIds.has(recipe.id));
   const stepArrays=visibleExpanded.map(recipe=>recipe.steps);
