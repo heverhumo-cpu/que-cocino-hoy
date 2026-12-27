@@ -7,7 +7,7 @@ const dishes = [
 ["pollo-chilindron","Pollo al chilindrón","España","Españolas","Almuerzo",60,"Pollo,Pimiento verde,Tomate,Cebolla,Ajo,Jamón serrano,Vino blanco,Aceite de oliva,Patata,Sal,Pimienta negra","stew"],
 ["merluza-verde","Merluza en salsa verde","España","Pescados","Cena",25,"Merluza,Ajo,Perejil,Caldo de pescado,Harina,Aceite de oliva,Sal","stew"],
 ["salmorejo","Salmorejo cordobés","España","Españolas","Almuerzo",15,"Tomate,Pan,Ajo,Huevos,Aceite de oliva,Vinagre de Jerez,Jamón serrano,Sal","cold"],
-["empanada-gallega","Empanada gallega de pollo","España","Españolas","Cena",105,"Harina,Agua,Levadura seca,Pollo,Tomate,Cebolla,Pimiento,Huevos,Aceite de oliva,Sal","bake"],
+["empanada-gallega","Empanada gallega de pollo","España","Españolas","Cena",105,"Harina,Agua,Levadura seca,Aceite de oliva,Sal,Pollo,Cebolla,Pimiento,Tomate,Huevos","bake"],
 ["arroz-leche","Arroz con leche asturiano","España","Postres","Postre",150,"Arroz,Leche,Agua,Azúcar,Canela en rama,Corteza de limón,Mantequilla,Sal","dessert"],
 ["lasana-carne","Lasaña casera de carne","Italia","Italianas","Almuerzo · Cena",75,"Pasta,Carne molida,Tomate,Cebolla,Ajo,Aceite de oliva,Queso,Leche,Harina,Sal,Pimienta negra,Mantequilla","bake"],
 ["risotto-champinones","Risotto de champiñones","Italia","Italianas","Almuerzo",35,"Arroz,Champiñones,Cebolla,Ajo,Queso,Caldo,Aceite de oliva,Sal,Pimienta negra,Mantequilla","rice"],
@@ -223,7 +223,7 @@ recipeSpecificSteps["miso-soup"]=[
 
 
 Object.assign(recipeSpecificSteps,{
-"empanada-gallega":["Mezcla la harina con la levadura seca y la sal. Añade el agua tibia y el aceite de oliva poco a poco; amasa 8–10 minutos hasta obtener una masa lisa y elástica. Tapa y deja fermentar 45–60 minutos, hasta que aumente de volumen.","Pocha la cebolla y el pimiento picados en una sartén con un poco de aceite. Añade el pollo cortado en dados pequeños y cocina, removiendo, hasta que alcance 74 °C en el centro. Incorpora el tomate y cocina hasta que el relleno pierda el exceso de líquido.","Deja enfriar completamente el relleno para que no humedezca la masa. Cuece los huevos, enfría, pela y córtalos en rodajas o trozos; incorpóralos al relleno frío.","Divide la masa en dos partes. Estira una base, colócala en una bandeja y distribuye el relleno dejando un borde libre. Cubre con la segunda lámina de masa.","Sella los bordes, haz un pequeño orificio central para que salga el vapor y pinta con huevo batido. Hornea a 190 °C durante 30–40 minutos, hasta que la superficie esté dorada."],
+"empanada-gallega":["Mezcla la harina con la levadura seca y media cucharadita de sal. Añade poco a poco los 220 ml de agua y 2 cucharadas de aceite de oliva. Amasa 8–10 minutos hasta obtener una masa lisa y firme; si la harina lo necesita, incorpora unas gotas adicionales de agua. Tapa y deja fermentar 45–60 minutos, hasta que aumente de volumen.","Pica la cebolla y el pimiento. Sofríelos con las 2 cucharadas de aceite restantes a fuego medio durante 8–10 minutos, hasta que estén tiernos. Añade el pollo en dados pequeños y cocina hasta que alcance 74 °C en el centro. Incorpora el tomate picado y cocina hasta que el relleno pierda el exceso de líquido. Ajusta con la media cucharadita de sal restante.","Deja enfriar completamente el relleno para que no humedezca la masa. Cuece un huevo durante 10–11 minutos, enfría, pela y córtalo; incorpóralo al relleno frío. Reserva el segundo huevo batido para pintar.","Divide la masa en dos partes, una ligeramente mayor para la base. Estira la base, colócala en una bandeja y distribuye el relleno dejando un borde libre. Cubre con la segunda lámina de masa.","Sella los bordes, haz un pequeño orificio central para que salga el vapor y pinta con el huevo batido reservado. Hornea a 190 °C durante 30–40 minutos, hasta que la superficie esté dorada y la masa bien cocida."],
 "pollo-parmesana":[
 "Precalienta el horno a 200 °C. Corta la pechuga de pollo en dos filetes de grosor uniforme, sécalos y sazónalos con sal. Prepara tres platos: uno con harina, otro con el huevo batido y otro con pan rallado.",
 "Pasa cada filete primero por harina, sacude el exceso, después por huevo y finalmente por pan rallado, presionando suavemente para que quede cubierto. Dora en una sartén con el aceite caliente, unos 2 minutos por lado; terminará de cocinarse en el horno.",
@@ -1130,7 +1130,7 @@ const recipeAmountOverrides={
     "Sal": "al gusto"
   },
   "empanada-gallega": {
-    "Agua": "220 ml aprox. para la masa",
+    "Agua": "220 ml de agua aproximadamente, para la masa; añadir poco a poco",
     "Huevos": "2 huevos (uno para el relleno y otro para pintar)",
     "Harina": "500 g",
     "Levadura seca": "7 g",
@@ -1476,54 +1476,11 @@ Object.keys({
   "pancakes": {
     "Polvo de hornear": "2 cucharaditas"
   }
-}).forEach(id => Object.assign(recipeAmountOverrides[id] || (recipeAmountOverrides[id] = {}), {
-  "bigos": {
-    "Chucrut": "700 g escurrido",
-    "Salchicha ahumada polaca": "250 g de kiełbasa en rodajas",
-    "Setas secas": "20 g",
-    "Ciruelas pasas": "50 g sin hueso",
-    "Laurel": "2 hojas",
-    "Agua": "300 ml, más la necesaria para hidratar las setas"
-  },
-  "zurek": {
-    "Salchicha blanca polaca": "400 g",
-    "Zakwas de centeno": "300–400 ml, según acidez",
-    "Mejorana": "1 cucharada seca"
-  },
-  "falafel": {
-    "Aceite vegetal": "500 ml aprox. para freír por inmersión"
-  },
-  "naan": {
-    "Levadura seca": "5 g"
-  },
-  "miso-soup": {
-    "Dashi": "1 sobre o 1 cucharadita de dashi granulado",
-    "Wakame": "5 g seco",
-    "Cebolleta": "1 tallo",
-    "Agua": "1 litro para el caldo"
-  },
-  "spring-rolls": {
-    "Papel de arroz": "8 obleas grandes"
-  },
-  "lomo-saltado": {
-    "Salsa de soja": "3 cucharadas",
-    "Vinagre": "2 cucharadas"
-  },
-  "arroz-chaufa": {
-    "Cebolleta": "2 tallos",
-    "Salsa de soja": "3 cucharadas"
-  },
-  "feijoada": {
-    "Aceite vegetal": "1 cucharada",
-    "Agua": "1,75 litros, añadir según absorción"
-  },
-  "mangú": {
-    "Vinagre": "2 cucharadas"
-  },
-  "pancakes": {
-    "Polvo de hornear": "2 cucharaditas"
-  }
-}));
+}).forEach(([id, amounts]) => Object.assign(recipeAmountOverrides[id] || (recipeAmountOverrides[id] = {}), amounts));
+/*export const expandedRecipes=dishes.map(([id,name,country,category,meal,time,ingredientText,kind],index)=>{
+ const names=ingredientText.split(",");
+ return {id,name,country,category,meal,time,difficulty:time>90?"Alta":time>40?"Media":"Fácil",budget:time<60,emoji:emoji[names[0]]||"🍽️",description:({"albondigas-tomate":"Albóndigas tiernas cocinadas en una salsa de tomate y cebolla hecha en casa.","croquetas-pollo":"Croquetas de pollo con bechamel espesa y rebozado crujiente; la masa necesita al menos 3 horas de refrigeración antes de freír.","gazpacho-andaluz":"Sopa fría de verduras; requiere al menos 2 horas de refrigeración, no incluidas en el tiempo de preparación.","salmorejo":"Crema fría de tomate y pan; necesita al menos 1 hora de refrigeración, no incluida en el tiempo de preparación.","flan-huevo":"Flan horneado al baño María; necesita enfriarse y refrigerarse al menos 4 horas antes de desmoldar.","pizza-margarita":"Pizza casera con masa fermentada; el tiempo total incluye 60–90 minutos de levado.","fabada-asturiana":"Fabada de fabes secas y compango; requiere 10–12 horas de remojo previo, no incluidas en los 150 minutos.","falafel":"Falafel de garbanzos secos; necesita 12–18 horas de remojo y 30 minutos de reposo, no incluidos en los 35 minutos.","feijoada":"Feijoada de frijoles negros secos y carnes; los frijoles necesitan remojo durante la noche, no incluido en los 150 minutos.","zurek":"Sopa polaca de centeno fermentado con salchicha blanca y huevo; el zakwas debe comprarse preparado o fermentarse varios días antes.","naan":"Pan naan fermentado con yogur y levadura; el tiempo total incluye el levado de la masa.","biryani":"Arroz especiado con pollo; el tiempo contempla el remojo del arroz y el marinado breve del pollo.","pollo-guisado-patatas":"Pollo dorado y guisado lentamente con patatas, zanahoria y un sofrito sencillo.","judias-patata-huevo":"Verduras cocidas con un refrito suave de ajo y huevo: comida cotidiana y económica.","pasta-verduras":"Macarrones con verduras de sartén y una salsa ligera de tomate.","crema-calabacin":"Crema suave de calabacín y patata, sin técnicas complicadas ni ingredientes difíciles.","arroz-cubana":"Arroz blanco con tomate casero y huevo frito, un clásico sencillo de diario.","tortilla-calabacin":"Tortilla jugosa de calabacín y cebolla, hecha en una sola sartén.","patatas-pobres":"Patatas, cebolla y pimiento cocinados lentamente hasta quedar tiernos y sabrosos.","sopa-pollo-casera":"Caldo casero con pollo, patata y zanahoria, sencillo y reconfortante.","arroz-verduras-casero":"Arroz de cazuela con verduras habituales y un sofrito casero."}[id]||"Preparación casera de "+country+" con ingredientes cotidianos y pasos sencillos."),ingredients:names,amounts:Object.fromEntries(names.map((n,i)=>[n,recipeAmountOverrides[id]?.[n]||amount(n)])),steps:recipeSpecificSteps[id]||steps[kind],recommendations:({"pollo-parmesana":["Lávate las manos y limpia las superficies después de manipular pollo crudo.","No reutilices platos, pinzas ni utensilios que hayan estado en contacto con el pollo crudo.","Comprueba que el centro del filete alcance 74 °C."]}[id]||[]),servings:id==="hallacas"?8:4,image:({"lentejas-caseras-verduras":"./assets/recipes/lentejas-caseras-con-verduras.jpg","pollo-sudado-colombiano":"./assets/recipes/pollo-sudado-colombiano.jpg","carne-molida-papas":"./assets/recipes/carne-molida-con-papas.jpg","huevos-pericos":"./assets/recipes/huevos-pericos.jpg","kotlet-mielony":"./assets/recipes/kotlet-mielony-polaco.jpg","sopa-tomate-arroz":"./assets/recipes/sopa-de-tomate-con-arroz.jpg","albondigas-tomate":"https://cdn.pixabay.com/photo/2015/02/08/10/31/albondigas-628290_1280.jpg","arroz-cubana":"./assets/recipes/arroz-a-la-cubana.jpg","crema-calabacin":"./assets/recipes/crema-de-calabacin.jpg","pasta-verduras":"./assets/recipes/macarrones-con-verduras.jpg","judias-patata-huevo":"./assets/recipes/judias-verdes-con-patatas-y-huevo.jpg","tortilla-calabacin":"./assets/recipes/tortilla-de-calabacin.jpg","patatas-pobres":"./assets/recipes/patatas-a-lo-pobre.jpg","sopa-pollo-casera":"./assets/recipes/sopa-casera-de-pollo.jpg","arroz-verduras-casero":"./assets/recipes/arroz-con-verduras-hd.jpg"})[id]||("https://que-cocino-hoy-ai.cze-amigo-hever.workers.dev/recipe-images/"+id+"?v=4")};
+});
 export const expandedRecipes=dishes.map(([id,name,country,category,meal,time,ingredientText,kind],index)=>{
  const names=ingredientText.split(",");
  return {id,name,country,category,meal,time,difficulty:time>90?"Alta":time>40?"Media":"Fácil",budget:time<60,emoji:emoji[names[0]]||"🍽️",description:({"albondigas-tomate":"Albóndigas tiernas cocinadas en una salsa de tomate y cebolla hecha en casa.","croquetas-pollo":"Croquetas de pollo con bechamel espesa y rebozado crujiente; la masa necesita al menos 3 horas de refrigeración antes de freír.","gazpacho-andaluz":"Sopa fría de verduras; requiere al menos 2 horas de refrigeración, no incluidas en el tiempo de preparación.","salmorejo":"Crema fría de tomate y pan; necesita al menos 1 hora de refrigeración, no incluida en el tiempo de preparación.","flan-huevo":"Flan horneado al baño María; necesita enfriarse y refrigerarse al menos 4 horas antes de desmoldar.","pizza-margarita":"Pizza casera con masa fermentada; el tiempo total incluye 60–90 minutos de levado.","fabada-asturiana":"Fabada de fabes secas y compango; requiere 10–12 horas de remojo previo, no incluidas en los 150 minutos.","falafel":"Falafel de garbanzos secos; necesita 12–18 horas de remojo y 30 minutos de reposo, no incluidos en los 35 minutos.","feijoada":"Feijoada de frijoles negros secos y carnes; los frijoles necesitan remojo durante la noche, no incluido en los 150 minutos.","zurek":"Sopa polaca de centeno fermentado con salchicha blanca y huevo; el zakwas debe comprarse preparado o fermentarse varios días antes.","naan":"Pan naan fermentado con yogur y levadura; el tiempo total incluye el levado de la masa.","biryani":"Arroz especiado con pollo; el tiempo contempla el remojo del arroz y el marinado breve del pollo.","pollo-guisado-patatas":"Pollo dorado y guisado lentamente con patatas, zanahoria y un sofrito sencillo.","judias-patata-huevo":"Verduras cocidas con un refrito suave de ajo y huevo: comida cotidiana y económica.","pasta-verduras":"Macarrones con verduras de sartén y una salsa ligera de tomate.","crema-calabacin":"Crema suave de calabacín y patata, sin técnicas complicadas ni ingredientes difíciles.","arroz-cubana":"Arroz blanco con tomate casero y huevo frito, un clásico sencillo de diario.","tortilla-calabacin":"Tortilla jugosa de calabacín y cebolla, hecha en una sola sartén.","patatas-pobres":"Patatas, cebolla y pimiento cocinados lentamente hasta quedar tiernos y sabrosos.","sopa-pollo-casera":"Caldo casero con pollo, patata y zanahoria, sencillo y reconfortante.","arroz-verduras-casero":"Arroz de cazuela con verduras habituales y un sofrito casero."}[id]||"Preparación casera de "+country+" con ingredientes cotidianos y pasos sencillos."),ingredients:names,amounts:Object.fromEntries(names.map((n,i)=>[n,recipeAmountOverrides[id]?.[n]||amount(n)])),steps:recipeSpecificSteps[id]||steps[kind],recommendations:({"pollo-parmesana":["Lávate las manos y limpia las superficies después de manipular pollo crudo.","No reutilices platos, pinzas ni utensilios que hayan estado en contacto con el pollo crudo.","Comprueba que el centro del filete alcance 74 °C."]}[id]||[]),servings:id==="hallacas"?8:4,image:({"lentejas-caseras-verduras":"./assets/recipes/lentejas-caseras-con-verduras.jpg","pollo-sudado-colombiano":"./assets/recipes/pollo-sudado-colombiano.jpg","carne-molida-papas":"./assets/recipes/carne-molida-con-papas.jpg","huevos-pericos":"./assets/recipes/huevos-pericos.jpg","kotlet-mielony":"./assets/recipes/kotlet-mielony-polaco.jpg","sopa-tomate-arroz":"./assets/recipes/sopa-de-tomate-con-arroz.jpg","albondigas-tomate":"https://cdn.pixabay.com/photo/2015/02/08/10/31/albondigas-628290_1280.jpg","arroz-cubana":"./assets/recipes/arroz-a-la-cubana.jpg","crema-calabacin":"./assets/recipes/crema-de-calabacin.jpg","pasta-verduras":"./assets/recipes/macarrones-con-verduras.jpg","judias-patata-huevo":"./assets/recipes/judias-verdes-con-patatas-y-huevo.jpg","tortilla-calabacin":"./assets/recipes/tortilla-de-calabacin.jpg","patatas-pobres":"./assets/recipes/patatas-a-lo-pobre.jpg","sopa-pollo-casera":"./assets/recipes/sopa-casera-de-pollo.jpg","arroz-verduras-casero":"./assets/recipes/arroz-con-verduras-hd.jpg"})[id]||("https://que-cocino-hoy-ai.cze-amigo-hever.workers.dev/recipe-images/"+id+"?v=4")};
