@@ -1440,7 +1440,7 @@ Object.entries({
   },
   "zurek": {
     "Salchicha blanca polaca": "400 g",
-    "Zakwas de centeno": "300–400 ml, según acidez",
+    "Zakwas de centeno": "300–400 ml (ajustar según acidez)",
     "Mejorana": "1 cucharada seca"
   },
   "falafel": {
