@@ -65,17 +65,17 @@ const dishes = [
 ["ceviche","Ceviche peruano de pescado","Perú","Peruanas","Almuerzo",25,"Pescado blanco,Lima,Cebolla roja,Ají,Cilantro,Sal","cold"],
 ["arroz-chaufa","Arroz chaufa peruano","Perú","Peruanas","Almuerzo",25,"Arroz,Huevos,Pollo,Cebolla,Zanahoria,Cebolleta,Salsa de soja,Aceite de oliva","stir"],
 ["pabellon","Pabellón criollo venezolano","Venezuela","Latinoamericanas","Almuerzo",90,"Carne de res,Caraotas negras,Arroz,Plátano maduro,Cebolla,Pimiento rojo,Ajo,Tomate triturado,Aceite vegetal,Comino,Orégano,Salsa inglesa,Laurel,Caldo,Sal,Pimienta negra","plate"],
-["hallacas","Hallacas venezolanas sencillas","Venezuela","Latinoamericanas","Almuerzo",120,"Harina de maíz,Pollo,Cerdo,Tomate,Cebolla,Ajo,Aceite de oliva,Sal,Harina","steam"],
+["hallacas","Hallacas venezolanas sencillas","Venezuela","Latinoamericanas","Almuerzo",120,"Harina de maíz,Pollo,Cerdo,Tomate,Cebolla,Ajo,Aceite de oliva,Sal","steam"],
 ["feijoada","Feijoada brasileña","Brasil","Latinoamericanas","Almuerzo",150,"Frijoles,Cerdo,Chorizo,Cebolla,Ajo,Aceite vegetal,Arroz,Sal","stew"],
 ["pao-queijo","Pão de queijo brasileño","Brasil","Latinoamericanas","Desayuno",35,"Almidón de tapioca,Queso,Huevos,Leche,Sal","bake"],
 ["asado-empanadas","Empanadas argentinas de carne","Argentina","Latinoamericanas","Almuerzo · Cena",55,"Harina,Carne molida,Cebolla,Huevos,Aceite de oliva,Sal,Pimienta negra","bake"],
 ["locro","Locro argentino de calabaza","Argentina","Latinoamericanas","Almuerzo",100,"Calabaza,Maíz,Frijoles,Cebolla,Patata,Aceite de oliva,Sal","stew"],
 ["milanesa","Milanesa casera de pollo","Argentina","Latinoamericanas","Almuerzo",30,"Pollo,Huevos,Pan,Harina,Limón,Aceite de oliva,Sal,Pimienta negra","fry"],
 ["gallo-pinto","Gallo pinto costarricense","Costa Rica","Latinoamericanas","Desayuno",20,"Arroz,Frijoles,Cebolla,Pimiento,Aceite de oliva,Sal","stir"],
-["pupusas","Pupusas salvadoreñas de queso y frijol","El Salvador","Latinoamericanas","Cena",35,"Harina de maíz,Queso,Frijoles,Sal,Harina","grill"],
+["pupusas","Pupusas salvadoreñas de queso y frijol","El Salvador","Latinoamericanas","Cena",35,"Harina de maíz,Queso,Frijoles,Sal","grill"],
 ["mangú","Mangú dominicano con cebolla","República Dominicana","Latinoamericanas","Desayuno",30,"Plátano,Cebolla,Aceite de oliva,Vinagre,Sal,Mantequilla","mash"],
 ["jerk-chicken","Pollo jamaicano especiado","Jamaica","Latinoamericanas","Almuerzo",50,"Pollo,Ajo,Limón,Cebolla,Sal,Pimienta negra","bake"],
-["pancakes","Pancakes esponjosos","Estados Unidos","Desayunos","Desayuno",20,"Harina,Leche,Huevos,Mantequilla,Sal","pancake"],
+["pancakes","Pancakes esponjosos","Estados Unidos","Desayunos","Desayuno",20,"Harina,Leche,Huevos,Mantequilla,Polvo de hornear,Sal","pancake"],
 ["mac-cheese","Macarrones con queso","Estados Unidos","Italianas","Cena",25,"Pasta,Leche,Queso,Mantequilla,Harina,Sal,Pimienta negra","pasta"],
 ["chili","Chili con carne","Estados Unidos","Latinoamericanas","Almuerzo",50,"Carne molida,Frijoles,Tomate,Cebolla,Ajo,Aceite de oliva,Sal,Pimienta negra","stew"],
 ["banana-bread","Pan de banano casero","Estados Unidos","Postres","Merienda",60,"Plátano,Harina,Huevos,Leche,Mantequilla","bake"],
@@ -320,10 +320,10 @@ Object.assign(recipeSpecificSteps,{
 "Deja reposar 5 minutos y sirve con los jugos de cocción. Ajusta el limón al final si deseas más frescura."
 ],
 "pancakes":[
-"Mezcla la harina con una pizca de sal. En otro cuenco bate la leche con los huevos y la mantequilla derretida ya tibia; incorpora los líquidos a la harina sin batir en exceso.",
-"Deja reposar la masa 5–10 minutos. Si queda demasiado espesa, añade un poco de leche; debe caer de la cuchara en una cinta gruesa.",
-"Calienta una sartén antiadherente a fuego medio-bajo y engrasa ligeramente. Vierte pequeñas porciones de masa y cocina hasta que aparezcan burbujas y los bordes se vean firmes.",
-"Voltea y cocina 1–2 minutos más, hasta que el centro esté hecho. Repite con el resto de la masa y sirve calientes."
+"Mezcla la harina, el polvo de hornear y la sal en un cuenco. En otro bate la leche con los huevos y la mantequilla derretida ya tibia.",
+"Vierte los líquidos sobre los ingredientes secos y mezcla solo hasta integrar; no batas en exceso. Deja reposar 5 minutos. La masa debe quedar espesa y caer lentamente de la cuchara.",
+"Calienta una sartén antiadherente a fuego medio-bajo y engrasa ligeramente. Vierte pequeñas porciones de masa y cocina hasta que aparezcan burbujas en la superficie y los bordes comiencen a fijarse.",
+"Voltea y cocina 1–2 minutos más, hasta que el centro esté hecho y ambos lados dorados. Repite con el resto de la masa y sirve calientes."
 ],
 "chili":[
 "Pica la cebolla y el ajo. Calienta una olla con un poco de aceite y sofríe la cebolla 4 minutos; añade el ajo y cocina 30 segundos.",
@@ -1647,6 +1647,7 @@ const recipeAmountOverrides={
   "arroz-chaufa": { "Arroz": "300 g en crudo, cocido y enfriado", "Huevos": "2 unidades", "Pollo": "250 g en dados", "Cebolla": "½ mediana", "Zanahoria": "1 mediana", "Cebolleta": "2 tallos", "Salsa de soja": "3 cucharadas", "Aceite de oliva": "2 cucharadas" },
   "feijoada": { "Frijoles": "400 g secos", "Cerdo": "500 g en trozos", "Chorizo": "200 g", "Cebolla": "1 mediana", "Ajo": "3 dientes", "Aceite vegetal": "1 cucharada", "Arroz": "300 g en crudo", "Sal": "al gusto" },
   "falafel": { "Sal": "1 cucharadita" },
+  "pancakes": { "Harina": "200 g", "Leche": "200 ml", "Huevos": "2 unidades", "Mantequilla": "25 g derretida", "Polvo de hornear": "2 cucharaditas", "Sal": "¼ cucharadita" },
   "spring-rolls": { "Pollo": "250 g", "Zanahoria": "1 mediana", "Pepino": "½ mediano", "Lechuga": "8 hojas", "Papel de arroz": "8 obleas grandes" },
   "zurek": { "Caldo": "1,5 litros", "Salchicha blanca polaca": "400 g", "Huevos": "4 unidades", "Ajo": "2 dientes", "Cebolla": "1 mediana", "Zakwas de centeno": "400 ml", "Mejorana": "1 cucharada seca", "Sal": "al gusto", "Pimienta negra": "¼ cucharadita" },
   "naan": { "Harina": "400 g", "Yogur": "150 g natural", "Leche": "120 ml tibia", "Levadura seca": "5 g", "Aceite de oliva": "1 cucharada", "Sal": "1 cucharadita" },
