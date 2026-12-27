@@ -95,12 +95,12 @@ function recipeMatchesCategory(recipe, category) {
   if(selected==="colombianas")return country.includes("colomb")||recipeCategory.includes("colomb");
   if(selected==="vegetarianas"){
     if(recipeCategory===selected)return true;
-    const animalFoods=/\\b(carne|pollo|pavo|cerdo|ternera|res|cordero|conejo|pescado|atun|salmon|merluza|gamba|camaron|marisco|chorizo|jamon|tocino|bacon|anchoa|sardina|bacalao)\\b/;
+    const animalFoods=/\b(carne|pollo|pavo|cerdo|ternera|res|cordero|conejo|pescado|atun|salmon|merluza|gamba|camaron|marisco|chorizo|jamon|tocino|bacon|anchoa|sardina|bacalao)\b/;
     return !items.some(item=>animalFoods.test(item));
   }
-  if(selected==="pescados")return recipeCategory===selected||items.some(item=>/\\b(pescado|merluza|salmon|atun|bacalao|sardina|trucha|lubina|dorada|gamba|camaron|langostino|marisco)\\b/.test(item));
-  if(selected==="sopas")return recipeCategory===selected||/\\b(sopa|crema|caldo)\\b/.test(name);
-  if(selected==="postres")return recipeCategory===selected||/\\b(postre|tarta|bizcocho|flan|galleta|pudin|arroz con leche)\\b/.test(name);
+  if(selected==="pescados")return recipeCategory===selected||items.some(item=>/\b(pescado|merluza|salmon|atun|bacalao|sardina|trucha|lubina|dorada|gamba|camaron|langostino|marisco)\b/.test(item));
+  if(selected==="sopas")return recipeCategory===selected||/\b(sopa|crema|caldo)\b/.test(name);
+  if(selected==="postres")return recipeCategory===selected||/\b(postre|tarta|bizcocho|flan|galleta|pudin|arroz con leche)\b/.test(name);
   return recipeCategory===selected||country===selected||recipeCategory.includes(selected);
 }
 function homeCategoryRecipes(){return recipes.filter(recipe=>recipeMatchesCategory(recipe,state.category));}
