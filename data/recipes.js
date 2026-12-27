@@ -222,16 +222,18 @@ export const recipes = [
       "Cebolla",
       "Ajo",
       "Zanahoria",
+      "Aceite de oliva",
       "Sal",
       "Pimienta"
     ],
     "amounts": {
-      "Arroz": "1 taza",
+      "Arroz": "1 taza (180–200 g)",
       "Pollo": "300 g",
       "Tomate": "1",
       "Cebolla": "½",
       "Ajo": "1 diente",
-      "Zanahoria": "1",
+      "Zanahoria": "1 mediana",
+      "Aceite de oliva": "1 cucharada",
       "Sal": "al gusto",
       "Pimienta": "al gusto"
     },
@@ -260,6 +262,7 @@ export const recipes = [
       "Ajo",
       "Cebolla",
       "Queso",
+      "Aceite de oliva",
       "Sal"
     ],
     "amounts": {
@@ -268,12 +271,13 @@ export const recipes = [
       "Ajo": "2 dientes",
       "Cebolla": "¼",
       "Queso": "30 g",
+      "Aceite de oliva": "1 cucharada",
       "Sal": "al gusto"
     },
     "steps": [
       "Cuece la pasta en agua con sal siguiendo el tiempo del paquete.",
       "Pica el ajo, la cebolla y el tomate.",
-      "Sofríe el ajo y la cebolla; añade el tomate y cocina diez minutos.",
+      "Calienta el aceite de oliva en una sartén. Sofríe la cebolla 2–3 minutos; añade el ajo y cocina 30 segundos. Incorpora el tomate picado y cocina a fuego medio-bajo 10–12 minutos, hasta que se deshaga y forme una salsa.",
       "Escurre la pasta reservando un poco de agua de cocción.",
       "Mezcla la pasta con la salsa, ajusta la textura y termina con queso."
     ]
