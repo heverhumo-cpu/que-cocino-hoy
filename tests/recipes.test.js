@@ -120,7 +120,7 @@ test("recipe instructions do not use key vegetables absent from the ingredient l
   [/\bpepino(?:s)?\b/i,"Pepino"],
   [/\baguacate(?:s)?\b/i,"Aguacate"],
   [/\bzanahoria(?:s)?\b/i,"Zanahoria"],
-  [/\bpimiento(?:s)?\b/i,"Pimiento"],
+  [/\bpimiento(?:s)?\b/i,["Pimiento","Pimiento verde","Pimiento rojo seco","Pimiento rojo"]],
   [/\bguisantes\b/i,"Guisantes"],
   [/\bespinaca\b/i,"Espinaca"],
   [/\bchampiñones\b/i,"Champiñones"],
@@ -129,7 +129,7 @@ test("recipe instructions do not use key vegetables absent from the ingredient l
  for(const recipe of recipes){
   const text=recipe.steps.join(" ");
   for(const [pattern,name] of checks){
-   if(pattern.test(text))assert.ok(recipe.ingredients.some(x=>x.toLowerCase()===name.toLowerCase()),recipe.name+" mentions "+name+" in the method but does not list it");
+   if(pattern.test(text)){const names=Array.isArray(name)?name:[name];assert.ok(recipe.ingredients.some(x=>names.some(n=>x.toLowerCase()===n.toLowerCase())),recipe.name+" mentions "+names[0]+" in the method but does not list it");}
   }
  }
 });
