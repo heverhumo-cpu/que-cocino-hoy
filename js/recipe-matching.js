@@ -28,7 +28,7 @@ export function rankRecipes(recipes, pantry) {
 const FRACTIONS={"½":0.5,"¼":0.25,"¾":0.75};
 function scaleAdditionalQuantities(value,factor,leadingUnit){
   const countUnit=/^(?:unidades?|filetes?|rebanadas?|tortillas?|raciones?|hojas?|manojos?|ramitas?|ramas?|piezas?|porciones?)$/i.test(String(leadingUnit||""));
-  const pattern=/(\d+(?:[.,]\d+)?(?:[½¼¾])?|[½¼¾])(\s*(?:[–-]\s*\d+(?:[.,]\d+)?(?:[½¼¾])?)?)\s*(tazas?|cucharadas?|cucharaditas?|gramos?|g|kg|ml|litros?|l|dientes?|rebanadas?|filetes?|unidades?|puñados?|lonchas?|tortillas?|raciones?|hojas?|manojos?|ramitas?|ramas?|piezas?|porciones?)/gi;
+  const pattern=/(\d+(?:[.,]\d+)?(?:[½¼¾])?|[½¼¾])((?:\s*[–-]\s*\d+(?:[.,]\d+)?(?:[½¼¾])?)?)\s*(tazas?|cucharadas?|cucharaditas?|gramos?|g|kg|ml|litros?|l|dientes?|rebanadas?|filetes?|unidades?|puñados?|lonchas?|tortillas?|raciones?|hojas?|manojos?|ramitas?|ramas?|piezas?|porciones?)/gi;
   const quantity=token=>{
     const mixed=token.match(/^(\d+)([½¼¾])$/);
     return mixed?Number(mixed[1])+FRACTIONS[mixed[2]]:(FRACTIONS[token]??Number(token.replace(",",".")));
