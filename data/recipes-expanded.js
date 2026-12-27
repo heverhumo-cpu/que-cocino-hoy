@@ -1,17 +1,17 @@
 const dishes = [
-["paella-valenciana","Paella valenciana","España","Españolas","Almuerzo",65,"Arroz,Pollo,Pimiento,Tomate,Ajo,Caldo,Aceite de oliva,Sal","rice"],
-["gazpacho-andaluz","Gazpacho andaluz","España","Españolas","Almuerzo · Cena",15,"Tomate,Pepino,Pimiento,Ajo,Pan,Limón,Aceite de oliva,Sal","cold"],
-["croquetas-pollo","Croquetas caseras de pollo","España","Españolas","Cena",50,"Pollo,Leche,Harina,Mantequilla,Huevos,Pan,Aceite de oliva,Sal","fry"],
-["fabada-asturiana","Fabada asturiana","España","Españolas","Almuerzo",150,"Alubias,Chorizo,Cerdo,Cebolla,Ajo,Sal","stew"],
-["patatas-riojana","Patatas a la riojana","España","Españolas","Almuerzo",40,"Patata,Chorizo,Pimiento,Cebolla,Ajo,Caldo,Aceite de oliva,Sal,Pimentón dulce","stew"],
-["pollo-chilindron","Pollo al chilindrón","España","Españolas","Almuerzo",45,"Pollo,Pimiento,Tomate,Cebolla,Ajo,Aceite de oliva,Sal","stew"],
-["merluza-verde","Merluza en salsa verde","España","Pescados","Cena",25,"Pescado blanco,Ajo,Perejil,Caldo,Harina,Aceite de oliva","stew"],
+["paella-valenciana","Paella valenciana","España","Españolas","Almuerzo",65,"Arroz,Pollo,Conejo,Judías verdes,Garrofón,Tomate,Aceite de oliva,Pimentón dulce,Azafrán,Sal","rice"],
+["gazpacho-andaluz","Gazpacho andaluz","España","Españolas","Almuerzo · Cena",15,"Tomate,Pepino,Pimiento,Ajo,Pan,Aceite de oliva,Vinagre de Jerez,Agua,Sal","cold"],
+["croquetas-pollo","Croquetas caseras de pollo","España","Españolas","Cena",50,"Pollo,Leche,Harina,Mantequilla,Huevos,Pan rallado,Aceite de oliva,Sal,Nuez moscada","fry"],
+["fabada-asturiana","Fabada asturiana","España","Españolas","Almuerzo",150,"Fabes,Chorizo,Morcilla,Lacón,Panceta,Cebolla,Ajo,Laurel,Azafrán,Sal","stew"],
+["patatas-riojana","Patatas a la riojana","España","Españolas","Almuerzo",40,"Patata,Chorizo,Pimiento verde,Pimiento rojo seco,Cebolla,Ajo,Caldo,Aceite de oliva,Sal,Pimentón dulce,Laurel,Guindilla,Perejil","stew"],
+["pollo-chilindron","Pollo al chilindrón","España","Españolas","Almuerzo",45,"Pollo,Pimiento rojo,Pimiento verde,Tomate,Cebolla,Ajo,Jamón serrano,Vino blanco,Aceite de oliva,Sal","stew"],
+["merluza-verde","Merluza en salsa verde","España","Pescados","Cena",25,"Merluza,Ajo,Perejil,Caldo de pescado,Harina,Aceite de oliva,Sal","stew"],
 ["salmorejo","Salmorejo cordobés","España","Españolas","Almuerzo",15,"Tomate,Pan,Ajo,Huevos,Aceite de oliva,Sal","cold"],
 ["empanada-gallega","Empanada gallega de pollo","España","Españolas","Cena",60,"Harina,Pollo,Tomate,Cebolla,Pimiento,Huevos,Aceite de oliva,Sal","bake"],
-["arroz-leche","Arroz con leche","España","Postres","Postre",45,"Arroz,Leche,Canela,Azúcar","dessert"],
+["arroz-leche","Arroz con leche","España","Postres","Postre",45,"Arroz,Leche,Canela en rama,Corteza de limón,Azúcar,Mantequilla,Sal","dessert"],
 ["lasana-carne","Lasaña casera de carne","Italia","Italianas","Almuerzo · Cena",75,"Pasta,Carne molida,Tomate,Cebolla,Queso,Leche,Harina,Sal,Pimienta negra,Mantequilla","bake"],
 ["risotto-champinones","Risotto de champiñones","Italia","Italianas","Almuerzo",35,"Arroz,Champiñones,Cebolla,Ajo,Queso,Caldo,Aceite de oliva,Sal,Pimienta negra,Mantequilla","rice"],
-["carbonara","Pasta a la carbonara","Italia","Italianas","Cena",25,"Pasta,Huevos,Queso,Cerdo,Sal,Pimienta negra","pasta"],
+["carbonara","Pasta a la carbonara","Italia","Italianas","Cena",25,"Pasta,Guanciale,Pecorino romano,Yemas de huevo,Aceite de oliva,Sal,Pimienta negra","pasta"],
 ["pizza-margarita","Pizza margarita casera","Italia","Italianas","Cena",55,"Harina,Tomate,Queso,Aceite de oliva,Sal","bake"],
 ["gnocchi-patata","Ñoquis de patata con salsa de tomate","Italia","Italianas","Almuerzo",50,"Patata,Harina,Huevos,Tomate,Queso,Sal","pasta"],
 ["minestrone","Sopa minestrone","Italia","Sopas","Cena",40,"Alubias,Tomate,Zanahoria,Calabacín,Cebolla,Ajo,Pasta,Caldo,Queso,Aceite de oliva,Sal,Pimienta negra","soup"],
@@ -124,11 +124,11 @@ plate:["Prepara cada componente por separado, respetando sus tiempos de cocción
 mash:["Pela y corta los ingredientes principales en trozos similares.","Cuécelos en agua hasta que estén muy tiernos y se puedan aplastar fácilmente.","Escurre, reserva un poco del líquido y machaca hasta obtener la textura deseada.","Acompaña con el sofrito o guarnición tradicional y sirve caliente."]
 };
 const recipeSpecificSteps={
-"paella-valenciana":["Prepara todos los ingredientes antes de empezar. Corta el pollo en piezas pequeñas, pica el tomate y el ajo y corta el pimiento. Calienta el caldo en otra olla; debe añadirse caliente.","En una paellera amplia calienta 2 cucharadas de aceite a fuego medio. Dora el pollo por todos sus lados y retíralo a un borde. Añade el pimiento y cocina 3 minutos; incorpora el ajo y el tomate y sofríe hasta que el tomate pierda el agua.","Devuelve el pollo a la paellera, añade el arroz y remueve 1 minuto para impregnarlo. Vierte el caldo caliente medido (aproximadamente 3 partes de caldo por 1 de arroz, ajustando al tipo de arroz) y distribuye todo en una capa uniforme. Prueba el punto de sal.","Cocina destapado a hervor moderado 8 minutos y luego baja a fuego suave otros 8–10 minutos. No remuevas el arroz. Si el líquido se consume antes de que el arroz esté tierno, añade un poco de caldo caliente por los bordes.","Cuando el arroz esté tierno y casi seco, sube el fuego 30–60 segundos para formar una ligera capa tostada en el fondo, sin quemarla. Apaga, cubre con un paño limpio y deja reposar 5 minutos."],
+"paella-valenciana":["Prepara el pollo y el conejo en trozos, corta las judías verdes y ralla los tomates. Ten a mano el garrofón, el arroz, el pimentón, el azafrán, el aceite y la sal. Calienta agua en una olla aparte.","Calienta el aceite en una paellera amplia. Dora bien el pollo y el conejo por todos sus lados. Añade las judías verdes y sofríelas; aparta un momento del fuego para incorporar el pimentón sin quemarlo y agrega enseguida el tomate rallado.","Cuando el tomate esté sofrito, vierte el agua caliente y añade el garrofón y la sal. Cuece a fuego medio para que se forme el caldo y se cocinen las carnes; si hace falta, repón agua caliente manteniendo el nivel.","Cuando el caldo haya reducido y las carnes estén casi tiernas, añade el azafrán y el arroz, distribuyéndolo uniformemente. Cocina a fuego fuerte unos 5 minutos, después a fuego medio 5 minutos y termina a fuego suave 5–8 minutos. No remuevas el arroz.","Retira del fuego cuando el arroz esté cocido y el líquido se haya absorbido. Deja reposar 5 minutos antes de servir. La receta valenciana tradicional no lleva pimiento morrón, ajo ni caldo preparado."],
 "risotto-champinones":["Limpia los champiñones con un paño húmedo y córtalos en láminas. Pica la cebolla y el ajo. Mantén el caldo caliente en una olla aparte; el risotto necesita añadirlo poco a poco.","Derrite una cucharada de mantequilla o calienta aceite en una olla a fuego medio. Dora los champiñones 4–5 minutos hasta que suelten el agua y tomen color. Retíralos. En la misma olla cocina la cebolla 3 minutos y añade el ajo 30 segundos.","Incorpora el arroz y remueve 1–2 minutos hasta que los bordes se vean ligeramente translúcidos. Añade un cucharón de caldo caliente y remueve con frecuencia hasta que casi se absorba.","Continúa añadiendo caldo de cucharón en cucharón, removiendo y esperando a que se absorba antes de añadir más. Cocina unos 18–20 minutos; el arroz debe quedar cremoso y al dente, no seco ni convertido en sopa.","Devuelve los champiñones, añade el queso rallado y mezcla fuera del fuego. Ajusta sal y pimienta. Deja reposar 1 minuto y sirve inmediatamente."],
-"carbonara":["Pon agua abundante a hervir, añade sal con moderación y cuece la pasta hasta que quede al dente según el paquete. Antes de escurrir, reserva una taza del agua de cocción.","Corta el cerdo en dados pequeños. Dóralo en una sartén fría que llevarás a fuego medio, removiendo hasta que suelte grasa y quede dorado. Apaga el fuego.","Bate los huevos con el queso rallado y pimienta negra en un cuenco. No añadas la mezcla de huevo con la sartén caliente: se convertiría en huevo revuelto.","Pasa la pasta escurrida a la sartén con el cerdo y su grasa, ya fuera del fuego. Espera 20–30 segundos y vierte la mezcla de huevo y queso mientras remueves continuamente. Añade agua de cocción poco a poco hasta formar una salsa cremosa que se adhiera a la pasta.","Sirve enseguida con más pimienta y queso. La salsa debe quedar brillante y cremosa, nunca cuajada en grumos."],
+"carbonara":["Corta el guanciale en tiras. Ralla el pecorino romano y mezcla la mayor parte con las yemas de huevo y abundante pimienta negra hasta formar una crema espesa.","Pon agua abundante a hervir y añade sal con moderación. Cuece la pasta hasta que quede al dente; reserva una taza del agua de cocción antes de escurrir.","Dora el guanciale en una sartén a fuego medio hasta que esté crujiente y haya soltado su grasa. Apaga el fuego y deja que la sartén pierda parte del calor; reserva la grasa en la sartén.","Pasa la pasta caliente a la sartén y mezcla para impregnarla. Añade un poco de agua de cocción y, fuera del fuego, incorpora la crema de yemas y pecorino mientras remueves rápidamente.","Ajusta la textura con pequeñas cantidades de agua de cocción hasta obtener una salsa cremosa, sin cuajar el huevo. Sirve enseguida con el resto del pecorino y pimienta. No lleva nata ni cebolla."],
 "pizza-margarita":["Precalienta el horno a su temperatura máxima (idealmente 240–250 °C) con una bandeja gruesa dentro. Disuelve la levadura en agua tibia si la masa la requiere; mezcla con harina y sal y amasa hasta que quede lisa.","Deja reposar la masa tapada hasta que aumente de volumen. Divide y estira una base fina sobre papel de horno, dejando un borde algo más grueso.","Extiende una capa fina de tomate sobre la masa; no la empapes. Distribuye el queso en trozos o rallado y añade unas gotas de aceite de oliva.","Desliza la pizza con el papel sobre la bandeja caliente. Hornea 7–12 minutos, según el horno, hasta que el borde esté inflado y dorado y el queso burbujee.","Retira con cuidado, deja reposar 1 minuto y añade albahaca si dispones de ella. Corta y sirve caliente."],
-"croquetas-pollo":["Pica o desmenuza muy fino el pollo ya cocido. Calienta 40 g de mantequilla en una olla a fuego medio y añade 50 g de harina; remueve 2 minutos para cocinar la harina sin que se dore demasiado.","Vierte la leche poco a poco mientras bates para evitar grumos. Cocina 8–10 minutos removiendo hasta obtener una bechamel muy espesa. Incorpora el pollo, sal y nuez moscada si tienes.","Extiende la masa en una bandeja, cúbrela al contacto y refrigera al menos 3 horas hasta que esté firme. Forma croquetas pequeñas con las manos ligeramente húmedas.","Pasa cada croqueta por harina, huevo batido y pan rallado. Presiona suavemente el pan para que quede adherido y refrigera 15 minutos para que mantengan la forma.","Calienta aceite suficiente para cubrirlas a 170–175 °C. Fríe pocas a la vez hasta que estén doradas por fuera; escurre sobre rejilla o papel. Deja enfriar el interior antes de comer."],
+"croquetas-pollo":["Desmenuza o pica muy fino el pollo ya cocido. Derrite la mantequilla en una cazuela a fuego medio, añade la harina y cocina 2 minutos removiendo para que pierda el sabor a crudo sin dorarse.","Vierte la leche poco a poco, batiendo para evitar grumos. Cocina a fuego medio-bajo, removiendo continuamente, hasta obtener una bechamel muy espesa. Añade el pollo, sal y una pizca de nuez moscada; mezcla.","Extiende la masa en una fuente, cúbrela a contacto y refrigera al menos 3 horas, hasta que esté firme. Forma croquetas del mismo tamaño.","Prepara tres platos: harina, huevos batidos y pan rallado. Pasa cada croqueta primero por harina, después por huevo y finalmente por pan rallado. Refrigera 15–20 minutos para fijar el rebozado.","Calienta aceite abundante a 170–175 °C y fríe las croquetas por tandas hasta que estén doradas. Escurre sobre una rejilla o papel absorbente y deja reposar un minuto antes de servir."],
 "pierogi-carne":["Mezcla la harina con huevo, una pizca de sal y agua tibia poco a poco hasta formar una masa suave. Amasa 5 minutos, tapa y deja reposar 20 minutos.","Cocina la carne molida con cebolla picada en una sartén a fuego medio hasta que esté completamente hecha; deja enfriar y desmenuza el relleno.","Estira la masa fina sobre una superficie enharinada y corta círculos. Coloca una cucharadita de relleno en el centro, humedece el borde y cierra en media luna presionando para sellar bien.","Hierve una olla grande con agua y una pizca de sal. Añade los pierogi por tandas; cuando floten, cocina 2–3 minutos más y retira con espumadera.","Si lo deseas, dóralos brevemente en una sartén con cebolla. Sirve calientes; no los amontones mientras estén húmedos."],
 "bigos":["Corta el cerdo y la salchicha en trozos pequeños. Si el repollo fermentado está muy ácido o salado, enjuágalo brevemente y escúrrelo. Pica la cebolla.","Dora el cerdo en una olla con una cucharada de aceite a fuego medio. Añade la cebolla y cocina 4 minutos; incorpora la salchicha y deja que tome color.","Agrega el repollo fermentado, el repollo fresco si lo usas, el tomate y un poco de agua. Mezcla y lleva a hervor suave.","Tapa parcialmente y cocina a fuego bajo 60–90 minutos, removiendo de vez en cuando y añadiendo pequeñas cantidades de agua si se seca. La carne debe quedar muy tierna y los sabores integrados.","Prueba y ajusta la sazón al final. El bigos gana sabor con reposo; sirve caliente y evita que se pegue al fondo."],
 "zurek":["Calienta el caldo en una olla. Añade ajo y cebolla picados y cocina a hervor suave 10 minutos para perfumarlo.","Incorpora la salchicha en rodajas y cocina 8–10 minutos hasta que esté completamente caliente y cocida. Si usas masa madre de centeno para żurek, remuévela antes de añadirla para repartir el sedimento.","Vierte poco a poco el fermento de centeno, mezclando y probando para controlar la acidez. Cocina suavemente 5–8 minutos; evita un hervor violento.","Cuece los huevos aparte hasta que estén duros, enfría, pela y corta por la mitad. Ajusta la sopa con sal, pimienta y mejorana.","Sirve el żurek caliente con las rodajas de salchicha y medio huevo en cada cuenco."],
@@ -138,15 +138,15 @@ const recipeSpecificSteps={
 "ajiaco":["Pon el pollo en una olla con agua o caldo, cebolla y ajo. Lleva a hervor suave y retira la espuma de la superficie.","Añade las patatas más firmes primero y cocina a fuego medio-bajo. Incorpora las variedades que se deshacen después para que espesen el caldo; añade las mazorcas en trozos.","Cocina hasta que el pollo alcance 74 °C en el centro y las patatas estén muy blandas. Retira el pollo, desmenúzalo y vuelve a incorporarlo.","Remueve algunas patatas contra el borde de la olla para espesar el caldo. Ajusta sal y cocina unos minutos más hasta obtener una sopa espesa, no un puré.","Sirve caliente con los acompañamientos tradicionales disponibles, como crema, alcaparras y aguacate, aparte para que cada persona los añada."],
 "sancocho":["Corta el pollo en piezas, pela y trocea la patata, la yuca y el plátano en porciones grandes. Divide la mazorca en trozos y pica la cebolla.","Coloca el pollo y la cebolla en una olla grande con agua suficiente para cubrir. Lleva a hervor suave y retira la espuma que aparezca.","Añade primero la yuca y el plátano, que necesitan más tiempo; incorpora después la patata y el maíz según su tamaño. Mantén un hervor suave y tapa parcialmente.","Cocina hasta que el pollo alcance 74 °C en el centro y los tubérculos se atraviesen fácilmente con un tenedor. Retira cualquier hueso suelto y ajusta la sal.","Deja reposar 5 minutos y sirve con caldo y piezas de pollo y tubérculos en cada plato."],
 "patacones":["Pela los plátanos verdes y córtalos en trozos gruesos de 3–4 cm. Calienta aceite a fuego medio, suficiente para cubrirlos parcialmente.","Fríe los trozos 3–4 minutos por lado hasta que estén amarillos y blandos, sin dorarlos demasiado. Retira y deja escurrir un momento.","Aplasta cada trozo entre dos superficies planas hasta formar discos de aproximadamente 1 cm. Hazlo mientras aún estén calientes, pero sin quemarte.","Vuelve a freír los discos a fuego medio-alto hasta que queden dorados y crujientes por ambos lados. Retira y escurre.","Machaca el ajo con una pizca de sal y mézclalo con unas cucharadas de agua; pincela ligeramente los patacones si deseas ese sabor. Sirve calientes."],
-"arroz-leche":["Enjuaga el arroz brevemente. Ponlo en una olla con agua suficiente para cubrirlo y cocina a fuego medio hasta que el agua casi se absorba.","Añade la leche y una rama de canela. Baja el fuego y cocina destapado o parcialmente tapado, removiendo con frecuencia para que no se pegue.","Mantén un hervor muy suave 25–35 minutos, hasta que el arroz esté tierno y la mezcla cremosa. Añade un poco más de leche si espesa antes de que el grano esté cocido.","Incorpora azúcar al gusto solo cuando el arroz esté tierno y remueve hasta disolver. Retira la rama de canela.","Sirve tibio o deja enfriar y refrigera. Al enfriarse espesará; ajusta con un chorrito de leche antes de servir si lo prefieres más suelto."],
+"arroz-leche":["Lava brevemente el arroz. Ponlo en una cazuela con el agua justa para cubrirlo, una pizca de sal, la corteza de limón y la canela en rama. Cocina a fuego bajo hasta que el agua casi se absorba.","Calienta la leche aparte sin dejar que hierva con fuerza. Añade una parte al arroz y continúa cocinando lentamente, removiendo con frecuencia para que no se pegue.","Cuando el arroz absorba la leche y espese, incorpora más leche caliente poco a poco. Mantén un hervor muy suave hasta que el grano esté tierno y la mezcla cremosa; puede tardar 35–50 minutos según el arroz.","Cuando el arroz esté tierno, añade el azúcar y la mantequilla. Remueve hasta que se disuelvan y retira la canela y la corteza de limón. No añadas el azúcar demasiado pronto, porque puede retrasar el ablandamiento del grano.","Reparte en cuencos y deja templar. Sirve tibio o frío; al enfriarse espesará, por lo que puedes añadir un poco de leche antes de servir si lo prefieres más cremoso."],
 "flan-huevo":["Precalienta el horno a 160 °C. Prepara una fuente profunda para baño María y calienta agua aparte.","Para el caramelo, derrite azúcar en una sartén pequeña a fuego medio sin remover constantemente; mueve la sartén cuando se funda y tome color ámbar. Vierte con cuidado en el molde y cubre la base.","Bate los huevos con la leche y el azúcar restante solo hasta integrar, evitando incorporar demasiada espuma. Pasa la mezcla por un colador al molde caramelizado.","Coloca el molde dentro de la fuente y vierte agua caliente hasta llegar aproximadamente a la mitad de su altura. Hornea 45–60 minutos, hasta que los bordes estén cuajados y el centro tiemble ligeramente.","Retira el molde del baño María, deja enfriar y refrigera al menos 4 horas. Pasa un cuchillo fino por el borde y desmolda sobre un plato para que caiga el caramelo."]
 };
 Object.assign(recipeSpecificSteps,{
-"fabada-asturiana":["Remoja las fabes secas 10–12 horas en abundante agua fría. Escurre y ponlas en una olla con agua limpia que las cubra dos dedos.","Añade chorizo y cerdo. Calienta lentamente hasta un hervor muy suave y retira la espuma. No remuevas con cuchara: mueve la olla con balanceos suaves para no romper las fabes.","Mantén burbujas pequeñas durante 2–3 horas, según la legumbre. Si quedan descubiertas, añade pequeñas cantidades de agua fría. No permitas un hervor fuerte.","Cuando estén cremosas por dentro y enteras por fuera, ajusta la sal con cuidado porque el embutido ya aporta. Cocina unos minutos más si el centro sigue duro.","Deja reposar 15 minutos. Corta las carnes y sirve con las fabes y su caldo ligado."],
-"patatas-riojana":["Pela las patatas y córtalas chascándolas: empieza el corte con cuchillo y rompe el trozo al final para liberar almidón. Corta el chorizo en rodajas y pica cebolla y ajo.","Sofríe la cebolla 5 minutos en una cazuela con aceite a fuego medio. Añade el chorizo y cocina 2 minutos para que suelte su grasa; incorpora el ajo brevemente.","Aparta la cazuela del fuego, añade el pimentón y remueve unos segundos. Incorpora las patatas y mezcla para impregnarlas sin quemar la especia.","Cubre apenas con caldo caliente. Cocina a hervor suave 25–30 minutos, moviendo la cazuela en círculos de vez en cuando. Las patatas deben quedar tiernas y el caldo ligeramente ligado.","Prueba y ajusta sal al final. Reposa 5 minutos; la salsa debe ser rojiza y algo espesa, no una sopa aguada."],
-"pollo-chilindron":["Corta y seca el pollo. Corta los pimientos en tiras y pica cebolla y ajo. Dora el pollo por tandas en aceite a fuego medio-alto y reserva.","Sofríe la cebolla y los pimientos 7–8 minutos hasta ablandarlos. Añade el ajo 30 segundos y luego el tomate picado.","Cocina el tomate hasta que pierda el exceso de agua y se concentre. Devuelve el pollo y mezcla para cubrirlo con el sofrito.","Añade un poco de caldo, tapa parcialmente y cocina a fuego bajo 20–25 minutos, hasta que el pollo alcance 74 °C en el centro y la salsa esté concentrada.","Retira la grasa superficial si es excesiva, ajusta sal y deja reposar 5 minutos antes de servir."],
-"merluza-verde":["Seca los filetes y comprueba que no tengan espinas. Pica ajo y perejil. Disuelve la harina en una cucharada de agua fría para evitar grumos.","Calienta aceite a fuego bajo y cocina el ajo 20–30 segundos sin dorarlo. Añade la harina y remueve 1 minuto.","Vierte caldo poco a poco hasta formar una salsa ligera. Añade perejil y deja hervir suavemente 2 minutos.","Coloca la merluza en la salsa y cocina a fuego bajo 3–4 minutos; gira con cuidado y cocina otros 2–3 minutos según el grosor, hasta que se separe en lascas.","Mueve la sartén suavemente para ligar la salsa sin romper el pescado. Ajusta sal y sirve enseguida."],
-"salmorejo":["Tritura los tomates troceados hasta obtener un puré. Si buscas una textura muy fina, pásalo por un colador para retirar pieles y semillas.","Añade el pan del día anterior y deja que se hidrate 5–10 minutos. Incorpora ajo sin germen central y una pizca de sal.","Tritura hasta que no queden trozos. Con la batidora en marcha, vierte el aceite de oliva poco a poco para emulsionar: debe quedar espeso, liso y uniforme.","Prueba y ajusta sal y ajo. Refrigera al menos una hora para servirlo bien frío.","Sirve con huevo duro picado y jamón si forman parte de los ingredientes. La textura correcta es cremosa y densa, no líquida."],
+"fabada-asturiana":["Pon las fabes en remojo en abundante agua fría durante 10–12 horas. Escúrrelas. Si el lacón está muy salado, desálalo previamente según las indicaciones del producto.","Blanquea brevemente el compango —chorizo, morcilla, lacón y panceta— en agua hirviendo y escúrrelo para retirar impurezas. Coloca las fabes en una olla y cúbrelas con agua fría.","Añade el compango, la cebolla, el ajo y el laurel. Lleva lentamente a ebullición y retira la espuma que aparezca en la superficie.","Cocina a fuego muy suave, sin remover con cuchara, durante unas 2–3 horas o hasta que las fabes estén tiernas. Si necesitan más líquido, añade pequeñas cantidades de agua fría; mueve la olla suavemente para que el caldo ligue.","Tuesta ligeramente el azafrán y añádelo al final. Prueba antes de salar, porque el compango aporta sal. Deja reposar unos minutos y sirve las fabes con las carnes troceadas."],
+"patatas-riojana":["Pela las patatas y córtalas chascándolas en trozos medianos. Corta el chorizo en rodajas, la cebolla en dados, el pimiento verde en tiras y el pimiento rojo seco en trozos; pica el ajo y el perejil.","Calienta aceite de oliva en una cazuela. Sofríe la cebolla y los pimientos a fuego medio-bajo hasta que se ablanden. Añade el ajo y cocina unos segundos.","Retira un momento la cazuela del fuego, incorpora el pimentón y remueve para que no se queme. Añade el chorizo y las patatas chascadas; mezcla para impregnarlas.","Cubre casi por completo con caldo caliente, añade el laurel y cocina 25–30 minutos a fuego suave. Incorpora la guindilla durante los últimos 5 minutos si deseas un punto picante.","Maja o mezcla el perejil con una pizca de sal y un poco de ajo si se desea, incorpóralo al guiso. Comprueba que las patatas estén tiernas, ajusta la sal con prudencia y sirve caliente."],
+"pollo-chilindron":["Corta el pollo en piezas, seca la piel y sazona ligeramente. Corta los pimientos en tiras, la cebolla en plumas, pica el ajo y trocea los tomates. Corta el jamón serrano en tiras.","Dora el pollo por tandas en una cazuela con aceite de oliva caliente. Retíralo cuando esté bien dorado por fuera; terminará de cocinarse en la salsa.","En la misma cazuela sofríe la cebolla y los pimientos. Añade el ajo y el jamón serrano y cocina un minuto; incorpora el tomate y deja que reduzca.","Vierte el vino blanco y deja que hierva unos minutos para evaporar el alcohol. Devuelve el pollo con sus jugos, tapa y cocina a fuego bajo 20–30 minutos, hasta que esté completamente hecho.","Comprueba que el pollo alcance 74 °C en la parte más gruesa. Destapa y reduce la salsa si está demasiado líquida. Prueba antes de añadir más sal, porque el jamón ya aporta sazón."],
+"merluza-verde":["Seca los lomos de merluza y sazónalos ligeramente. Pica finamente el ajo y el perejil. Disuelve la harina en un poco de caldo frío para evitar grumos.","Calienta el aceite de oliva en una cazuela amplia y sofríe el ajo a fuego bajo durante 20–30 segundos, sin dejar que se dore.","Añade la harina disuelta y remueve. Vierte poco a poco el resto del caldo de pescado, removiendo hasta obtener una salsa ligera; incorpora la mitad del perejil.","Coloca la merluza en una sola capa dentro de la salsa. Cocina a fuego suave unos 3–4 minutos por lado, según el grosor, moviendo la cazuela con cuidado para ligar la salsa.","Retira cuando el pescado esté opaco y se separe en lascas. Añade el perejil restante, prueba la sal y sirve enseguida. No prolongues la cocción porque la merluza se seca."],
+"salmorejo":["Lava los tomates, retira el pedúnculo y trocéalos. Pela el ajo, retira el germen si quieres un sabor más suave y corta el pan en dados.","Tritura los tomates con el ajo y la sal hasta obtener un puré. Añade el pan y deja reposar unos minutos para que se empape con el jugo del tomate.","Tritura de nuevo y vierte el aceite de oliva en hilo fino mientras bates para emulsionar. Debe quedar una crema espesa, lisa y homogénea.","Prueba y ajusta la sal. Pasa por un colador fino si buscas una textura más sedosa y refrigera tapado al menos una hora.","Cuece los huevos hasta que estén duros, enfríalos, pélalos y pícalos. Sirve el salmorejo bien frío con huevo picado por encima; el jamón serrano es una guarnición opcional que debe añadirse a la lista si se incorpora."],
 "lasana-carne":["Pica cebolla y ajo y sofríelos en aceite a fuego medio. Añade la carne molida, deshaz los grumos y cocina hasta que se dore. Incorpora tomate y reduce 20–25 minutos hasta lograr un ragú espeso.","Para la bechamel, derrite mantequilla, añade harina y cocina 1–2 minutos removiendo. Incorpora leche poco a poco, batiendo para evitar grumos; cocina hasta que cubra el dorso de una cuchara.","Comprueba si las láminas requieren precocción según el paquete. En una fuente alterna ragú, pasta y bechamel; termina con bechamel y queso.","Hornea a 180 °C durante 30–40 minutos, hasta que burbujee y la superficie esté dorada. Si se dora demasiado pronto, cubre flojamente con aluminio.","Deja reposar 15 minutos antes de cortar para que las capas se asienten y no se desarmen."],
 "gnocchi-patata":["Cuece las patatas enteras con piel hasta que un cuchillo entre sin resistencia. Escurre, pela en caliente y pásalas por un prensapatatas; extiende el puré para que pierda vapor.","Cuando esté templado, añade huevo y harina poco a poco. Mezcla lo justo para formar una masa suave; amasar demasiado endurece los ñoquis.","Divide la masa, forma cilindros de 1,5–2 cm y corta piezas pequeñas. Marca surcos con un tenedor si lo deseas.","Hierve agua con sal y cocina los ñoquis por tandas. Cuando suban a la superficie, espera 30 segundos y retíralos con espumadera.","Calienta la salsa de tomate, incorpora los ñoquis y mezcla con cuidado un minuto. Termina con queso y sirve."],
 "minestrone":["Pica cebolla, ajo y zanahoria en dados pequeños; corta el calabacín algo mayor para que no se deshaga. Enjuaga y escurre las alubias cocidas.","Sofríe cebolla y zanahoria 5 minutos en aceite. Añade ajo y tomate y cocina hasta que el tomate pierda el sabor crudo.","Incorpora las verduras firmes y el caldo. Cocina a hervor suave 10–12 minutos; añade después calabacín y alubias.","Agrega la pasta pequeña y cocina el tiempo indicado en el paquete. Si la sopa espesa demasiado, añade caldo caliente.","Ajusta sal y pimienta. Sirve con aceite de oliva y queso si están incluidos; las verduras deben conservar su forma."],
@@ -173,7 +173,7 @@ export const expandedCategories=categories.map(name=>({name,emoji:({Españolas:"
 export const expandedIngredients=allNames.map(name=>({name,emoji:emoji[name]||"🥬"}));
 
 Object.assign(recipeSpecificSteps,{
-"gazpacho-andaluz":["Lava tomates, pepino y pimiento; retira semillas y pela el pepino si la piel es gruesa. Pela el ajo y comienza con poca cantidad.","Tritura las verduras con pan, sal, aceite y unas gotas de limón. Añade agua fría poco a poco si la batidora necesita líquido.","Tritura hasta que no queden trozos. Prueba y corrige sal y acidez; pasa por un colador fino si buscas una textura más sedosa.","Refrigera tapado al menos una hora. No añadas hielo directamente para no aguar la preparación.","Remueve y sirve muy frío. Debe quedar fluido, pero con cuerpo."],
+"gazpacho-andaluz":["Lava los tomates y el pimiento. Pela el pepino y el ajo; trocea todas las hortalizas y corta el pan duro en dados.","Coloca tomate, pepino, pimiento, ajo y pan en la batidora. Añade vinagre de Jerez, sal y parte del agua fría; tritura hasta obtener una mezcla homogénea.","Con la batidora en marcha, incorpora el aceite de oliva poco a poco para emulsionar. Añade el resto del agua hasta lograr la textura fluida que prefieras.","Prueba y ajusta sal y vinagre. Si quieres una textura muy fina, pasa el gazpacho por un colador; no añadas limón, porque el ácido de esta versión es el vinagre.","Tapa y refrigera al menos 2 horas. Remueve antes de servir muy frío; los picatostes y las verduras picadas pueden ofrecerse aparte como guarnición."],
 "fabada-asturiana":["Remoja las alubias secas 10–12 horas y escúrrelas. Ponlas en una olla con agua fría que las cubra dos dedos.","Lleva lentamente a hervor y retira la espuma. Añade chorizo, cerdo, cebolla y ajo; baja el fuego al mínimo.","Cocina parcialmente tapado 2–3 horas, hasta que las alubias estén tiernas. Evita remover con cuchara; mueve la olla suavemente.","Mantén las alubias cubiertas con líquido; añade un poco de agua si hace falta. Evita el hervor fuerte para que no se rompan.","Prueba y ajusta sal al final, deja reposar 10 minutos y sirve con las carnes cortadas."],
 "patatas-riojana":["Pela las patatas y córtalas chascándolas para liberar almidón. Corta el chorizo en rodajas, el pimiento en tiras y pica cebolla y ajo.","Sofríe cebolla y pimiento con aceite a fuego medio durante 5 minutos. Añade ajo y cocina 30 segundos.","Retira la cazuela del fuego, añade el pimentón si lo tienes y remueve unos segundos sin quemarlo. Incorpora chorizo y patatas.","Cubre apenas con caldo caliente. Cocina a hervor suave y parcialmente tapado 20–25 minutos, moviendo la cazuela ocasionalmente.","Comprueba que las patatas estén tiernas y el caldo ligeramente espeso. Ajusta sal al final, teniendo en cuenta el chorizo."],
 "pollo-chilindron":["Seca el pollo y sazónalo. Corta pimientos en tiras, cebolla en plumas y pica ajo y tomate.","Dora el pollo por tandas en aceite a fuego medio-alto. Retíralo; no es necesario cocinarlo por dentro todavía.","Sofríe cebolla y pimiento 7–8 minutos. Añade ajo 30 segundos y luego el tomate.","Cocina el tomate hasta reducirlo; devuelve el pollo con sus jugos, tapa y cocina a fuego bajo 20–25 minutos.","Comprueba que el pollo alcance 74 °C en el centro. Reduce la salsa destapada si está líquida y ajusta sal."],
@@ -553,17 +553,209 @@ Object.assign(recipeSpecificSteps,{
 ]
 });
 const recipeAmountOverrides={
- "gazpacho-andaluz":{"Limón":"2 cucharadas de zumo"},
- "souvlaki-pollo":{"Limón":"1 unidad (zumo y ralladura)"},
- "schnitzel":{"Limón":"1 unidad (para servir)"},
- "tajine-pollo":{"Limón":"1 unidad (zumo y ralladura)"},
- "teriyaki":{"Limón":"½ unidad (zumo)"},
- "tacos-pollo":{"Limón":"1 unidad (en gajos)"},
- "ceviche":{"Limón":"8–10 unidades (250 ml de zumo)"},
- "milanesa":{"Limón":"1 unidad (en gajos)"},
- "jerk-chicken":{"Limón":"1 unidad (zumo)"},
- "salmon-horno":{"Limón":"1 unidad (zumo y rodajas)"},
- "ensalada-quinoa":{"Aguacate":"1 unidad mediana","Limón":"1 unidad (zumo)"},"minestrone":{"Ajo":"2 dientes","Queso":"40 g rallado"},"moussaka":{"Ajo":"2 dientes"},"manti":{"Cebolla":"½ unidad pequeña","Huevos":"1 unidad"},"butter-chicken":{"Cebolla":"1 mediana","Arroz":"250 g"},"enchiladas":{"Ajo":"2 dientes"},"bandeja-paisa":{"Cebolla":"1 mediana","Ajo":"2 dientes","Aguacate":"1 unidad"},"ajiaco":{"Pechuga de pollo":"2 unidades (600 g)","Papa sabanera":"4 unidades (600 g)","Papa criolla":"2 unidades (200 g)","Papa pastusa":"2 unidades (300 g)","Mazorca de maíz":"1 unidad","Cebolla larga":"1 tallo","Ajo":"2 dientes","Guascas":"1 cucharada","Crema de leche":"100 ml","Alcaparras":"2 cucharadas","Aguacate":"1 unidad","Sal":"al gusto"},"sancocho":{"Muslos de pollo":"4 unidades (800 g)","Yuca":"350 g","Plátano verde":"1 unidad","Mazorca de maíz":"1 unidad","Patata":"2 medianas (350 g)","Cebolla larga":"1 tallo","Ajo":"2 dientes","Cilantro":"½ manojo","Caldo":"1,5 litros","Sal":"al gusto"},"aji-gallina":{"Patata":"2 medianas (350 g)"},"hallacas":{"Ajo":"2 dientes"},"tzatziki":{"Limón":"1 cucharada de zumo"},"hummus":{"Limón":"2 cucharadas de zumo"},"pico-gallo":{"Limón":"1 cucharada de zumo"},"bandeja-paisa":{"Aguacate":"1 mediano"},"ajiaco":{"Mazorca de maíz":"1 unidad (250–300 g)","Aguacate":"1 mediano"},"sancocho":{"Plátano verde":"1 unidad (250–300 g)","Mazorca de maíz":"1 unidad (250–300 g)"},"manti":{"Huevos":"1 huevo"},"pad-thai":{"Fideos de arroz":"250 g"},"huevos-pericos":{"Huevos":"8 unidades","Tomate":"2 medianos","Cebolla larga":"4 cucharadas picada","Aceite de oliva":"2 cucharadas","Sal":"al gusto"},"ratatouille":{"Berenjena":"1 mediana (350–400 g)","Calabacín":"2 medianos (400 g)","Tomate":"3 medianos (450 g)","Pimiento":"1 mediano (150 g)","Cebolla":"1 mediana (150 g)","Ajo":"2 dientes","Aceite de oliva":"3 cucharadas","Sal":"½ cucharadita","Pimienta negra":"½ cucharadita"}
+  "gazpacho-andaluz": {
+    "Tomate": "1 kg",
+    "Pepino": "1 unidad mediana",
+    "Pimiento": "1 verde italiano",
+    "Ajo": "1–2 dientes",
+    "Pan": "50 g de pan duro",
+    "Aceite de oliva": "30 ml",
+    "Vinagre de Jerez": "30 ml",
+    "Agua": "250 ml",
+    "Sal": "5 g"
+  },
+  "souvlaki-pollo": {
+    "Limón": "1 unidad (zumo y ralladura)"
+  },
+  "schnitzel": {
+    "Limón": "1 unidad (para servir)"
+  },
+  "tajine-pollo": {
+    "Limón": "1 unidad (zumo y ralladura)"
+  },
+  "teriyaki": {
+    "Limón": "½ unidad (zumo)"
+  },
+  "tacos-pollo": {
+    "Limón": "1 unidad (en gajos)"
+  },
+  "ceviche": {
+    "Limón": "8–10 unidades (250 ml de zumo)"
+  },
+  "milanesa": {
+    "Limón": "1 unidad (en gajos)"
+  },
+  "jerk-chicken": {
+    "Limón": "1 unidad (zumo)"
+  },
+  "salmon-horno": {
+    "Limón": "1 unidad (zumo y rodajas)"
+  },
+  "ensalada-quinoa": {
+    "Aguacate": "1 unidad mediana",
+    "Limón": "1 unidad (zumo)"
+  },
+  "minestrone": {
+    "Ajo": "2 dientes",
+    "Queso": "40 g rallado"
+  },
+  "moussaka": {
+    "Ajo": "2 dientes"
+  },
+  "manti": {
+    "Huevos": "1 huevo"
+  },
+  "butter-chicken": {
+    "Cebolla": "1 mediana",
+    "Arroz": "250 g"
+  },
+  "enchiladas": {
+    "Ajo": "2 dientes"
+  },
+  "bandeja-paisa": {
+    "Aguacate": "1 mediano"
+  },
+  "ajiaco": {
+    "Mazorca de maíz": "1 unidad (250–300 g)",
+    "Aguacate": "1 mediano"
+  },
+  "sancocho": {
+    "Plátano verde": "1 unidad (250–300 g)",
+    "Mazorca de maíz": "1 unidad (250–300 g)"
+  },
+  "aji-gallina": {
+    "Patata": "2 medianas (350 g)"
+  },
+  "hallacas": {
+    "Ajo": "2 dientes"
+  },
+  "tzatziki": {
+    "Limón": "1 cucharada de zumo"
+  },
+  "hummus": {
+    "Limón": "2 cucharadas de zumo"
+  },
+  "pico-gallo": {
+    "Limón": "1 cucharada de zumo"
+  },
+  "pad-thai": {
+    "Fideos de arroz": "250 g"
+  },
+  "huevos-pericos": {
+    "Huevos": "8 unidades",
+    "Tomate": "2 medianos",
+    "Cebolla larga": "4 cucharadas picada",
+    "Aceite de oliva": "2 cucharadas",
+    "Sal": "al gusto"
+  },
+  "ratatouille": {
+    "Berenjena": "1 mediana (350–400 g)",
+    "Calabacín": "2 medianos (400 g)",
+    "Tomate": "3 medianos (450 g)",
+    "Pimiento": "1 mediano (150 g)",
+    "Cebolla": "1 mediana (150 g)",
+    "Ajo": "2 dientes",
+    "Aceite de oliva": "3 cucharadas",
+    "Sal": "½ cucharadita",
+    "Pimienta negra": "½ cucharadita"
+  },
+  "paella-valenciana": {
+    "Arroz": "400 g",
+    "Pollo": "480 g",
+    "Conejo": "320 g",
+    "Judías verdes": "200 g",
+    "Garrofón": "24 unidades",
+    "Tomate": "2 maduros rallados",
+    "Aceite de oliva": "120 ml",
+    "Pimentón dulce": "¾ cucharadita",
+    "Azafrán": "unas 32 hebras",
+    "Sal": "28 g aprox."
+  },
+  "croquetas-pollo": {
+    "Pollo": "300 g cocido y picado",
+    "Leche": "700 ml",
+    "Harina": "100 g + 50 g para rebozar",
+    "Mantequilla": "150 g",
+    "Huevos": "3 unidades",
+    "Pan rallado": "250 g",
+    "Aceite de oliva": "suficiente para freír",
+    "Sal": "al gusto",
+    "Nuez moscada": "1 pizca"
+  },
+  "fabada-asturiana": {
+    "Fabes": "500 g secas",
+    "Chorizo": "2 unidades",
+    "Morcilla": "2 unidades",
+    "Lacón": "1 trozo (250 g)",
+    "Panceta": "1 trozo (150 g)",
+    "Cebolla": "½ unidad",
+    "Ajo": "2 dientes",
+    "Laurel": "1 hoja",
+    "Azafrán": "unas hebras",
+    "Sal": "al gusto, al final"
+  },
+  "patatas-riojana": {
+    "Patata": "1 kg",
+    "Chorizo": "250 g",
+    "Pimiento verde": "2 unidades",
+    "Pimiento rojo seco": "1–2 unidades",
+    "Cebolla": "1 unidad",
+    "Ajo": "2 dientes",
+    "Caldo": "700 ml aprox.",
+    "Aceite de oliva": "3 cucharadas",
+    "Sal": "al gusto",
+    "Pimentón dulce": "1 cucharadita",
+    "Laurel": "1 hoja",
+    "Guindilla": "1 unidad pequeña, opcional",
+    "Perejil": "1 cucharada picado"
+  },
+  "pollo-chilindron": {
+    "Pollo": "1,2 kg troceado",
+    "Pimiento rojo": "1 grande",
+    "Pimiento verde": "1 grande",
+    "Tomate": "4 maduros",
+    "Cebolla": "1 grande",
+    "Ajo": "4 dientes",
+    "Jamón serrano": "100 g",
+    "Vino blanco": "250 ml",
+    "Aceite de oliva": "3 cucharadas",
+    "Sal": "al gusto"
+  },
+  "merluza-verde": {
+    "Merluza": "4 lomos (600–700 g)",
+    "Ajo": "2 dientes",
+    "Perejil": "½ manojo",
+    "Caldo de pescado": "200 ml",
+    "Harina": "1 cucharada",
+    "Aceite de oliva": "2 cucharadas",
+    "Sal": "al gusto"
+  },
+  "salmorejo": {
+    "Tomate": "1 kg maduro",
+    "Pan": "200 g de miga de pan",
+    "Ajo": "1 diente",
+    "Huevos": "2 unidades para guarnición",
+    "Aceite de oliva": "150 ml",
+    "Sal": "al gusto"
+  },
+  "arroz-leche": {
+    "Arroz": "100 g",
+    "Leche": "1,2 litros",
+    "Canela en rama": "2 ramas",
+    "Corteza de limón": "1 tira",
+    "Azúcar": "180 g",
+    "Mantequilla": "50 g",
+    "Sal": "1 pizca"
+  },
+  "carbonara": {
+    "Pasta": "350 g de espaguetis",
+    "Guanciale": "100 g",
+    "Pecorino romano": "60 g rallado",
+    "Yemas de huevo": "4 unidades",
+    "Aceite de oliva": "1 cucharada",
+    "Sal": "para el agua de cocción",
+    "Pimienta negra": "al gusto"
+  }
 };
 export const expandedRecipes=dishes.map(([id,name,country,category,meal,time,ingredientText,kind],index)=>{
  const names=ingredientText.split(",");
