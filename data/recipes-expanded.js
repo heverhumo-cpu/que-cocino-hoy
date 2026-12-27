@@ -66,7 +66,7 @@ const dishes = [
 ["arroz-chaufa","Arroz chaufa peruano","Perú","Peruanas","Almuerzo",25,"Arroz,Huevos,Pollo,Cebolla,Zanahoria,Cebolleta,Salsa de soja,Aceite de oliva","stir"],
 ["pabellon","Pabellón criollo venezolano","Venezuela","Latinoamericanas","Almuerzo",90,"Carne de res,Caraotas negras,Arroz,Plátano maduro,Cebolla,Pimiento rojo,Ajo,Tomate triturado,Aceite vegetal,Comino,Orégano,Salsa inglesa,Laurel,Caldo,Sal,Pimienta negra","plate"],
 ["hallacas","Hallacas venezolanas sencillas","Venezuela","Latinoamericanas","Almuerzo",150,"Harina de maíz,Agua,Pollo,Cerdo,Tomate,Cebolla,Ajo,Aceite vegetal,Onoto,Aceitunas,Alcaparras,Pasas,Hojas de plátano,Hilo de cocina,Sal","steam"],
-["feijoada","Feijoada brasileña","Brasil","Latinoamericanas","Almuerzo",150,"Frijoles,Cerdo,Chorizo,Cebolla,Ajo,Aceite vegetal,Arroz,Sal","stew"],
+["feijoada","Feijoada brasileña","Brasil","Latinoamericanas","Almuerzo",150,"Frijoles,Cerdo,Chorizo,Cebolla,Ajo,Aceite vegetal,Arroz,Agua,Sal","stew"],
 ["pao-queijo","Pão de queijo brasileño","Brasil","Latinoamericanas","Desayuno",35,"Almidón de tapioca,Queso,Huevos,Leche,Sal","bake"],
 ["asado-empanadas","Empanadas argentinas de carne","Argentina","Latinoamericanas","Almuerzo · Cena",55,"Harina,Carne molida,Cebolla,Huevos,Aceite de oliva,Sal,Pimienta negra","bake"],
 ["locro","Locro argentino de calabaza","Argentina","Latinoamericanas","Almuerzo",100,"Calabaza,Maíz,Frijoles,Cebolla,Patata,Aceite de oliva,Sal","stew"],
@@ -708,37 +708,7 @@ const recipeAmountOverrides={
     "Frijoles": "200 g cocidos y escurridos",
     "Sal": "½ cucharadita"
   },
-  "zurek": {
-    "Salchicha blanca polaca": "300 g",
-    "Zakwas de centeno": "300 ml",
-    "Mejorana": "1 cucharadita seca"
-  },
-  "naan": {
-    "Levadura seca": "7 g"
-  },
-  "spring-rolls": {
-    "Papel de arroz": "8 obleas grandes"
-  },
-  "lomo-saltado": {
-    "Salsa de soja": "2 cucharadas",
-    "Vinagre": "1 cucharada"
-  },
-  "arroz-chaufa": {
-    "Cebolleta": "2 tallos",
-    "Salsa de soja": "3 cucharadas",
-    "Aceite de oliva": "2 cucharadas"
-  },
-  "feijoada": {
-    "Frijoles": "350 g secos, remojados 8–12 horas",
-    "Agua": "1,5–2 litros, según absorción",
-    "Aceite vegetal": "2 cucharadas"
-  },
-  "mangú": {
-    "Vinagre": "2 cucharadas"
-  },
-  "pancakes": {
-    "Polvo de hornear": "2 cucharaditas"
-  },
+
   "tzatziki": {
     "Limón": "1 cucharada de zumo"
   },
@@ -983,7 +953,7 @@ const recipeAmountOverrides={
   },
   "pollo-parmesana": { "Sal": "al gusto" },
   "arroz-chaufa": { "Arroz": "300 g en crudo, cocido y enfriado", "Huevos": "2 unidades", "Pollo": "250 g en dados", "Cebolla": "½ mediana", "Zanahoria": "1 mediana", "Cebolleta": "2 tallos", "Salsa de soja": "3 cucharadas", "Aceite de oliva": "2 cucharadas" },
-  "feijoada": { "Frijoles": "400 g secos", "Cerdo": "500 g en trozos", "Chorizo": "200 g", "Cebolla": "1 mediana", "Ajo": "3 dientes", "Aceite vegetal": "1 cucharada", "Arroz": "300 g en crudo", "Sal": "al gusto" },
+  "feijoada": { "Frijoles": "400 g secos, remojados 8–12 horas", "Cerdo": "500 g en trozos", "Chorizo": "200 g", "Cebolla": "1 mediana", "Ajo": "3 dientes", "Aceite vegetal": "1 cucharada", "Arroz": "300 g en crudo", "Agua": "1,5–2 litros, añadir según absorción", "Sal": "al gusto" },
   "falafel": { "Sal": "1 cucharadita" },
   "pancakes": { "Harina": "200 g", "Leche": "200 ml", "Huevos": "2 unidades", "Mantequilla": "25 g derretida", "Polvo de hornear": "2 cucharaditas", "Sal": "¼ cucharadita" },
     "spring-rolls": { "Pollo": "250 g", "Zanahoria": "1 mediana", "Pepino": "½ mediano", "Lechuga": "8 hojas", "Papel de arroz": "8 obleas grandes" },
