@@ -8,7 +8,7 @@ Las imágenes de este catálogo son fotografías reales seleccionadas para plato
 | Tortilla española | Agustina Tolosa | https://www.pexels.com/photo/spanish-omelette-on-a-plate-20416752/ | Pexels License |
 | Lentejas | Snappr | https://www.pexels.com/photo/warm-and-hearty-lentil-soup-in-terra-cotta-bowl-29850843/ | Pexels License |
 | Tortitas de plátano | Micheile Henderson | https://www.pexels.com/photo/pancakes-with-bananas-on-top-9428259/ | Pexels License |
-| Bandeja paisa | Christian Bolaños | https://www.pexels.com/photo/traditional-colombian-bandeja-paisa-with-grilled-meat-37024910/ | Pexels License |
+| Bandeja paisa | PapiPijuan | https://commons.wikimedia.org/wiki/File:Bandeja_Paisa.jpg | CC BY-SA 4.0 |
 | Salmón al horno | Ayşe Nur | https://www.pexels.com/photo/baked-salmon-with-onions-and-potatoes-in-oven-34624944/ | Pexels License |
 | Sopa de verduras | DΛVΞ GΛRCIΛ | https://www.pexels.com/photo/delicious-vegetable-soup-with-fresh-herbs-33626558/ | Pexels License |
 | Pollo guisado | Muhammad Khawar Nazir | https://www.pexels.com/photo/delicious-chicken-stew-with-potatoes-and-herbs-35156472/ | Pexels License |
