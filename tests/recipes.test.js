@@ -103,6 +103,8 @@ test("ingredient quantities scale from each recipe's own serving base and read n
   assert.equal(formatRecipeAmount("80 g para la bechamel + 50 g para rebozar","Harina",4,2),"160 g para la bechamel + 100 g para rebozar de harina");
   assert.equal(formatRecipeAmount("4 filetes de lomo de 150 g","Cerdo",4,2),"8 filetes de lomo de 150 g de cerdo");
   assert.equal(formatRecipeAmount("1 taza (180–200 g) de harina de maíz","Harina de maíz",4,2),"2 tazas (360–400 g) de harina de maíz");
+  assert.equal(formatRecipeAmount("150 ml para freír + 1 cucharada para la salsa","Aceite vegetal",4,2),"300 ml para freír + 2 cucharadas para la salsa de aceite vegetal");
+  assert.equal(formatRecipeAmount("3 cucharadas (45 g) + 1 cucharadita","Miso",4,2),"6 cucharadas (90 g) + 2 cucharaditas de miso");
 });
 
 test("visible expanded recipes never reuse generic cooking templates",()=>{
