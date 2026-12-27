@@ -642,7 +642,7 @@ export const recipes = [
       "Zanahoria": "1",
       "Aceite de oliva": "2 cucharadas",
       "Sal": "al gusto",
-      "Agua": "200–250 ml de agua caliente, añadir algo más si hace falta"
+      "Agua": "250 ml de agua caliente, añadir algo más si hace falta"
     },
     "steps": [
       "Pela las patatas y la zanahoria y córtalas en cubos de aproximadamente 1 cm para que se cocinen al mismo tiempo. Pica la cebolla y el tomate.",
@@ -1287,7 +1287,7 @@ export const recipes = [
     "amounts": {
       "Pollo": "300 g",
       "Patata": "2 medianas",
-      "Agua": "350–400 ml, para cubrir parcialmente",
+      "Agua": "400 ml, para cubrir parcialmente",
       "Sal": "al gusto",
       "Pimienta": "al gusto"
     },
@@ -1636,7 +1636,7 @@ export const recipes = [
       "Brócoli": "1 pequeño",
       "Patata": "1",
       "Cebolla": "½",
-      "Agua": "500–600 ml para cocer las verduras",
+      "Agua": "600 ml para cocer las verduras",
       "Leche": "½ taza",
       "Sal": "al gusto"
     },
@@ -1671,7 +1671,7 @@ export const recipes = [
       "Cerdo": "300 g",
       "Cebolla": "1",
       "Ajo": "1 diente",
-      "Agua": "100–150 ml para el estofado",
+      "Agua": "125 ml para el estofado",
       "Aceite de oliva": "1 cucharada",
       "Sal": "al gusto"
     },
