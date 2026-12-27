@@ -567,7 +567,6 @@ const recipeAmountOverrides={
     "Aceite vegetal": "1 cucharadita",
     "Azúcar": "2 cucharadas",
     "Sal": "al gusto"
-  }
   },
   "tacos-pollo": {
     "Limón": "1 unidad (en gajos)"
