@@ -59,6 +59,28 @@ export function formatRecipeAmount(amount,name,servings=2,baseServings=2){
     const forms={grande:plural?"grandes":"grande",grandes:plural?"grandes":"grande",mediana:plural?"medianas":"mediana",medianas:plural?"medianas":"mediana",mediano:plural?"medianos":"mediano",medianos:plural?"medianos":"mediano",pequeña:plural?"pequeñas":"pequeña",pequeñas:plural?"pequeñas":"pequeña",pequeño:plural?"pequeños":"pequeño",pequeños:plural?"pequeños":"pequeño"};
     return token+" "+nounForm+" "+(forms[adjective[2].toLowerCase()]||adjective[2])+(adjective[3]||"");
   }
+  const unit=text.match(/^((?:\d+(?:[,.]\d+)?(?:[½¼¾])?)|[½¼¾])\s+(tazas?|cucharadas?|cucharaditas?|gramos?|kg|ml|litros?|dientes?|rebanadas?|filetes?|unidades?|puñados?|lonchas?|tortillas?|raciones?)(.*)$/i);
+  if(unit){
+    const token=unit[1],mixed=token.match(/^(\d+)([½¼¾])$/);
+    const qty=mixed?Number(mixed[1])+FRACTIONS[mixed[2]]:(FRACTIONS[token]??Number(token.replace(",",".")));
+    const plural=qty>1;
+    const forms={
+      taza:plural?"tazas":"taza",tazas:plural?"tazas":"taza",
+      cucharada:plural?"cucharadas":"cucharada",cucharadas:plural?"cucharadas":"cucharada",
+      cucharadita:plural?"cucharaditas":"cucharadita",cucharaditas:plural?"cucharaditas":"cucharadita",
+      gramo:plural?"gramos":"gramo",gramos:plural?"gramos":"gramo",
+      kg:"kg",ml:"ml",litro:plural?"litros":"litro",litros:plural?"litros":"litro",
+      diente:plural?"dientes":"diente",dientes:plural?"dientes":"diente",
+      rebanada:plural?"rebanadas":"rebanada",rebanadas:plural?"rebanadas":"rebanada",
+      filete:plural?"filetes":"filete",filetes:plural?"filetes":"filete",
+      unidad:plural?"unidades":"unidad",unidades:plural?"unidades":"unidad",
+      puñado:plural?"puñados":"puñado",puñados:plural?"puñados":"puñado",
+      loncha:plural?"lonchas":"loncha",lonchas:plural?"lonchas":"loncha",
+      tortilla:plural?"tortillas":"tortilla",tortillas:plural?"tortillas":"tortilla",
+      ración:plural?"raciones":"ración",raciones:plural?"raciones":"ración"
+    };
+    return token+" "+(forms[unit[2].toLowerCase()]||unit[2])+" de "+String(name).toLocaleLowerCase("es")+unit[3];
+  }
   if(/^\d+(?:[,.]\d+)?$|^[½¼¾]$/.test(text))return text+" "+String(name).toLocaleLowerCase("es");
   if(/\b(taza|tazas|cucharada|cucharadas|cucharadita|cucharaditas|gramos?|kg|ml|litros?|diente|dientes|rebanadas?|filetes?|unidades?|puñados|lonchas|tortillas|raciones)\b/i.test(text))return text+" de "+String(name).toLocaleLowerCase("es");
   return text+" de "+String(name).toLocaleLowerCase("es");
