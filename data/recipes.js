@@ -1072,7 +1072,7 @@ export const recipes = [
       "Sofríe la cebolla en una olla con un poco de aceite.",
       "Añade la zanahoria y la patata; cubre con agua o caldo.",
       "Cocina hasta que las verduras estén muy tiernas.",
-      "Tritura, añade la crema y ajusta la textura y la sazón."
+      "Tritura las verduras con parte del líquido de cocción hasta obtener una crema lisa. Incorpora la crema, añade sal poco a poco y ajusta la textura con más caldo o agua si hace falta."
     ]
   },
   {
@@ -1216,7 +1216,7 @@ export const recipes = [
       "Retira la espuma inicial si aparece y cocina a fuego suave.",
       "Añade la zanahoria y la patata cortadas.",
       "Cocina hasta que el pollo esté completamente hecho y las verduras tiernas.",
-      "Desmenuza el pollo, vuelve a incorporarlo y ajusta la sazón."
+      "Desmenuza el pollo, vuelve a incorporarlo y añade sal poco a poco. Prueba el caldo y ajusta la sazón antes de servir."
     ]
   },
   {
@@ -1379,7 +1379,7 @@ export const recipes = [
     },
     "steps": [
       "Pela la patata y córtala en dados de aproximadamente 1,5 cm. Enjuágalos para retirar el exceso de almidón y sécalos muy bien con un paño.",
-      "Calienta 1 cucharada de aceite en una sartén amplia a fuego medio. Añade la patata en una sola capa, sazona ligeramente y remueve para cubrir los dados con aceite.",
+      "Calienta 1 cucharada de aceite en una sartén amplia a fuego medio. Añade la patata en una sola capa, sazona con sal y remueve para cubrir los dados con aceite.",
       "Cocina 12–15 minutos a fuego medio-bajo, removiendo cada 3–4 minutos. Si se doran demasiado antes de ablandarse, baja el fuego y tapa la sartén 2 minutos. Están listas cuando un cuchillo entra fácilmente y las caras tienen zonas doradas.",
       "Pasa las patatas a los platos. Añade 1 cucharadita de aceite a la sartén y caliéntala a fuego medio-bajo. Casca los huevos por separado y deslízalos con cuidado en la sartén.",
       "Fríe 2–3 minutos, hasta que las claras estén blancas y completamente cuajadas y las yemas sigan brillantes. Para cuajar la parte superior sin voltear, tapa la sartén durante 20–30 segundos. Sirve los huevos sobre las patatas."
@@ -1619,7 +1619,7 @@ export const recipes = [
       "Cocina las verduras en agua hasta que estén tiernas.",
       "Escurre reservando parte del líquido.",
       "Tritura con leche y un poco del líquido reservado hasta lograr la textura deseada.",
-      "Calienta suavemente y ajusta la sazón."
+      "Tritura con leche y un poco del líquido reservado hasta lograr la textura deseada. Calienta suavemente, añade sal poco a poco y prueba antes de servir."
     ]
   },
   {
