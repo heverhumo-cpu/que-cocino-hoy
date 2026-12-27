@@ -228,25 +228,27 @@ export const recipes = [
       "Zanahoria",
       "Aceite de oliva",
       "Sal",
-      "Pimienta"
+      "Pimienta",
+      "Agua"
     ],
     "amounts": {
-      "Arroz": "1 taza (180–200 g)",
-      "Pollo": "300 g",
+      "Arroz": "300 g (aprox. 1½ tazas)",
+      "Pollo": "500 g",
       "Tomate": "1",
       "Cebolla": "½",
       "Ajo": "1 diente",
       "Zanahoria": "1 mediana",
       "Aceite de oliva": "1 cucharada",
       "Sal": "al gusto",
-      "Pimienta": "al gusto"
+      "Pimienta": "al gusto",
+      "Agua": "600 ml de agua caliente"
     },
     "steps": [
       "Corta el pollo en trozos y sazónalo con sal y pimienta.",
       "Calienta el aceite en una cazuela amplia. Sofríe la cebolla y la zanahoria durante 3–4 minutos; añade el ajo y el tomate y cocina otros 3 minutos.",
       "Incorpora el pollo y dóralo por todos sus lados durante 4–5 minutos. No hace falta que se cocine por completo todavía.",
       "Añade el arroz y remueve un minuto para impregnarlo con el sofrito.",
-      "Vierte 2 tazas de agua caliente, mezcla una sola vez y lleva a ebullición suave. Tapa, baja el fuego al mínimo y cocina 15–18 minutos, o según el tipo de arroz, hasta que el líquido se absorba y el arroz esté tierno. Comprueba que el centro del pollo alcance 74 °C; deja reposar tapado 5 minutos."
+      "Vierte 600 ml de agua caliente, mezcla una sola vez y lleva a ebullición suave. Tapa, baja el fuego al mínimo y cocina 15–18 minutos, o según el tipo de arroz, hasta que el líquido se absorba y el arroz esté tierno. Comprueba que el centro del pollo alcance 74 °C; deja reposar tapado 5 minutos."
     ]
   },
   {
@@ -342,8 +344,8 @@ export const recipes = [
       "Sal"
     ],
     "amounts": {
-      "Lentejas": "1 taza (200 g)",
-      "Agua": "1 litro, añadir más caliente si hace falta",
+      "Lentejas": "300 g secas",
+      "Agua": "1,2 litros, añadir más caliente si hace falta",
       "Zanahoria": "1 mediana",
       "Patata": "1 mediana (180 g)",
       "Tomate": "1 mediano",
@@ -356,7 +358,7 @@ export const recipes = [
       "Enjuaga las lentejas en un colador y retira piedritas o granos dañados. Las lentejas comunes suelen cocinarse sin remojo; sigue el envase si indica lo contrario. Pela la zanahoria y la patata. Corta ambas en cubos de 1–1,5 cm; pica el tomate y la cebolla y machaca el ajo.",
       "Calienta 1 cucharada de aceite en una olla a fuego medio. Añade la cebolla y la zanahoria con una pizca de sal. Sofríe 5 minutos, removiendo, hasta que la cebolla esté transparente.",
       "Agrega el ajo y remueve 30 segundos. Incorpora el tomate picado y cocina 4–5 minutos, hasta que se deshaga y pierda parte del agua.",
-      "Añade las lentejas y la patata. Vierte 1 litro de agua o caldo caliente, suficiente para cubrir los ingredientes unos 3 cm.",
+      "Añade las lentejas y la patata. Vierte 1,2 litros de agua caliente, suficiente para cubrir los ingredientes unos 3 cm.",
       "Lleva a hervor suave; baja el fuego, tapa parcialmente y cocina 30–40 minutos. Remueve de vez en cuando y añade agua caliente si hace falta. Evita un hervor fuerte para que las lentejas no se rompan.",
       "Prueba una lenteja: debe estar tierna por dentro, sin centro duro. Comprueba también que la patata se atraviese fácilmente con un tenedor. Ajusta la sal durante los últimos 10 minutos.",
       "Apaga y deja reposar 5 minutos. Si el guiso queda muy espeso, añade un poco de agua caliente; si está líquido, cocina destapado unos minutos más."
@@ -629,22 +631,24 @@ export const recipes = [
       "Cebolla",
       "Zanahoria",
       "Aceite de oliva",
-      "Sal"
+      "Sal",
+      "Agua"
     ],
     "amounts": {
-      "Carne molida": "250 g",
+      "Carne molida": "400 g",
       "Patata": "2",
       "Tomate": "1",
       "Cebolla": "½",
       "Zanahoria": "1",
       "Aceite de oliva": "2 cucharadas",
-      "Sal": "al gusto"
+      "Sal": "al gusto",
+      "Agua": "250 ml de agua caliente, añadir algo más si hace falta"
     },
     "steps": [
       "Pela las patatas y la zanahoria y córtalas en cubos de aproximadamente 1 cm para que se cocinen al mismo tiempo. Pica la cebolla y el tomate.",
       "Calienta una cucharada de aceite en una cazuela a fuego medio. Sofríe la cebolla 3–4 minutos hasta que esté transparente. Añade el tomate y cocina 4 minutos, hasta que se ablande.",
       "Incorpora la carne molida y sepárala con una cuchara. Cocina 5–7 minutos, removiendo, hasta que pierda el color rosado y empiece a dorarse; no la hiervas amontonada.",
-      "Añade la zanahoria y las patatas. Mezcla, vierte agua o caldo caliente hasta llegar a la mitad de la altura de los ingredientes y tapa. Cocina a fuego bajo 15–20 minutos, removiendo de vez en cuando.",
+      "Añade la zanahoria y las patatas. Mezcla, vierte agua caliente hasta llegar a la mitad de la altura de los ingredientes y tapa. Cocina a fuego bajo 15–20 minutos, removiendo de vez en cuando.",
       "Destapa y comprueba que la patata se atraviese fácilmente con un tenedor. Si queda demasiado líquido, reduce unos minutos sin tapa; si se seca antes de ablandarse, añade un poco más de agua. Ajusta sal y sirve caliente."
     ]
   },
@@ -684,7 +688,7 @@ export const recipes = [
     "steps": [
       "Lava las verduras. Pela la patata y la zanahoria y córtalas en cubos pequeños; pica la cebolla y el tomate. Separa las hojas de espinaca y córtalas si son grandes.",
       "Calienta una cucharada de aceite en una olla a fuego medio. Añade la cebolla con una pizca de sal y cocina 3–4 minutos hasta que esté blanda. Incorpora el tomate y cocina otros 4 minutos.",
-      "Agrega la zanahoria y la patata y remueve para cubrirlas con el sofrito. Vierte 750 ml de agua o caldo caliente; debe cubrir las verduras. Lleva a hervor suave.",
+      "Agrega la zanahoria y la patata y remueve para cubrirlas con el sofrito. Vierte 750 ml de agua caliente; debe cubrir las verduras. Lleva a hervor suave.",
       "Baja el fuego, tapa parcialmente y cocina 15–20 minutos. Comprueba con un tenedor: la patata y la zanahoria deben estar tiernas, pero no deshacerse.",
       "Añade la espinaca y cocina 2 minutos, hasta que se marchite. Prueba y ajusta sal y pimienta. Si deseas un caldo más concentrado, deja hervir destapado 2–3 minutos antes de servir."
     ]
@@ -986,22 +990,24 @@ export const recipes = [
       "Ajo",
       "Zanahoria",
       "Aceite de oliva",
-      "Sal"
+      "Sal",
+      "Agua"
     ],
     "amounts": {
-      "Garbanzos": "1½ tazas cocidas",
+      "Garbanzos": "400–450 g cocidos (unas 3 tazas)",
       "Espinaca": "2 puñados",
       "Tomate": "2 medianos",
       "Cebolla": "½ mediana",
       "Ajo": "1 diente",
       "Zanahoria": "1 mediana",
       "Aceite de oliva": "1 cucharada",
-      "Sal": "al gusto"
+      "Sal": "al gusto",
+      "Agua": "150 ml"
     },
     "steps": [
       "Calienta el aceite en una cazuela a fuego medio. Sofríe la cebolla picada durante 3–4 minutos; añade el ajo y cocina 30 segundos.",
       "Incorpora el tomate picado y la zanahoria en cubitos. Cocina 5–6 minutos, removiendo, hasta que el tomate se reduzca y la zanahoria empiece a ablandarse.",
-      "Añade los garbanzos cocidos y un poco de agua o caldo. Cocina a fuego suave 8–10 minutos, hasta que la zanahoria esté tierna.",
+      "Añade los garbanzos cocidos y 150 ml de agua. Cocina a fuego suave 8–10 minutos, hasta que la zanahoria esté tierna.",
       "Agrega las espinacas y remueve 1–2 minutos hasta que se marchiten. Ajusta la sal y sirve caliente."
     ]
   },
@@ -1023,19 +1029,21 @@ export const recipes = [
       "Cebolla",
       "Ajo",
       "Aceite de oliva",
-      "Sal"
+      "Sal",
+      "Agua"
     ],
     "amounts": {
-      "Carne molida": "250 g",
-      "Arroz": "1 taza",
+      "Carne molida": "400 g",
+      "Arroz": "300 g",
       "Tomate": "1",
       "Cebolla": "½",
       "Ajo": "1 diente",
       "Aceite de oliva": "1 cucharada",
-      "Sal": "al gusto"
+      "Sal": "al gusto",
+      "Agua": "600 ml para cocer el arroz"
     },
     "steps": [
-      "Cuece el arroz por separado en agua siguiendo las instrucciones del paquete. Mientras tanto, pica la cebolla, el ajo y el tomate.",
+      "Cuece el arroz por separado con 600 ml de agua, siguiendo las instrucciones del paquete. Mientras tanto, pica la cebolla, el ajo y el tomate.",
       "Calienta el aceite en una sartén amplia a fuego medio. Sofríe la cebolla 3 minutos, añade el ajo y cocina 30 segundos; incorpora el tomate y cocina hasta formar una salsa.",
       "Añade la carne molida, sazona con sal y separa los grumos con una cuchara. Cocina completamente hasta que alcance 71 °C en el centro y no queden partes rosadas.",
       "Si la salsa se seca antes de que la carne esté lista, añade un chorrito de agua. Prueba y ajusta la sal.",
@@ -1074,7 +1082,7 @@ export const recipes = [
     "steps": [
       "Pela y corta las zanahorias, la patata y la cebolla.",
       "Sofríe la cebolla en una olla con un poco de aceite.",
-      "Añade la zanahoria y la patata; cubre con agua o caldo.",
+      "Añade la zanahoria y la patata; cubre con el agua indicada.",
       "Cocina hasta que las verduras estén muy tiernas.",
       "Tritura las verduras con parte del líquido de cocción hasta obtener una crema lisa. Incorpora la crema, añade sal poco a poco y ajusta la textura con más caldo o agua si hace falta."
     ]
@@ -1209,7 +1217,7 @@ export const recipes = [
       "Sal"
     ],
     "amounts": {
-      "Pollo": "250 g",
+      "Pollo": "500 g",
       "Zanahoria": "1",
       "Patata": "1",
       "Cebolla": "½",
@@ -1218,7 +1226,7 @@ export const recipes = [
       "Sal": "al gusto"
     },
     "steps": [
-      "Coloca el pollo en una olla con agua, cebolla y ajo.",
+      "Coloca el pollo en una olla con 1,5 litros de agua, cebolla y ajo.",
       "Retira la espuma inicial si aparece y cocina a fuego suave.",
       "Añade la zanahoria y la patata cortadas.",
       "Cocina hasta que el pollo alcance 74 °C en el centro y las verduras estén tiernas.",
@@ -1244,7 +1252,7 @@ export const recipes = [
       "Sal"
     ],
     "amounts": {
-      "Pollo": "300 g",
+      "Pollo": "500 g",
       "Patata": "2 medianas",
       "Agua": "100 ml para terminar la cocción",
       "Aceite de oliva": "2 cucharadas",
@@ -1254,7 +1262,7 @@ export const recipes = [
       "Corta las papas en cubos pequeños y el pollo en trozos parecidos.",
       "Calienta una cucharada del aceite de oliva en una sartén antiadherente a fuego medio. Añade el pollo, sazona ligeramente con sal y dóralo por todos sus lados.",
       "Cuando el pollo esté dorado por fuera, agrega las papas cortadas y mezcla para que se impregnen del aceite y los jugos.",
-      "Añade un chorrito de agua, tapa y cocina a fuego medio-bajo, removiendo de vez en cuando.",
+      "Añade 100 ml de agua, tapa y cocina a fuego medio-bajo, removiendo de vez en cuando.",
       "Comprueba que las papas estén tiernas y que el pollo alcance 74 °C en el centro antes de servir."
     ]
   },
@@ -1277,7 +1285,7 @@ export const recipes = [
       "Pimienta"
     ],
     "amounts": {
-      "Pollo": "300 g",
+      "Pollo": "500 g",
       "Patata": "2 medianas",
       "Agua": "500–600 ml, para cubrir parcialmente",
       "Sal": "al gusto",
@@ -1445,18 +1453,20 @@ export const recipes = [
       "Arroz",
       "Cebolla",
       "Aceite de oliva",
-      "Sal"
+      "Sal",
+      "Agua"
     ],
     "amounts": {
-      "Pollo": "300 g",
+      "Pollo": "500 g",
       "Tomate": "2",
-      "Arroz": "1 taza",
+      "Arroz": "300 g",
       "Cebolla": "½",
       "Aceite de oliva": "1 cucharada",
-      "Sal": "al gusto"
+      "Sal": "al gusto",
+      "Agua": "600 ml para el arroz y 150 ml para el guiso"
     },
     "steps": [
-      "Prepara el arroz por separado siguiendo las instrucciones del paquete y mantenlo caliente.",
+      "Prepara el arroz por separado con 600 ml de agua, siguiendo las instrucciones del paquete y mantenlo caliente.",
       "Calienta el aceite en una olla a fuego medio. Sazona el pollo con sal y dóralo por todos sus lados.",
       "Añade la cebolla picada y cocina 3 minutos. Incorpora el tomate picado y cocina 5–7 minutos, hasta que se ablande y forme una salsa.",
       "Agrega un poco de agua, tapa y cocina a fuego suave hasta que el pollo alcance 74 °C en el centro y esté completamente hecho. Si la salsa se seca, añade más agua poco a poco.",
@@ -1512,20 +1522,22 @@ export const recipes = [
       "Cebolla",
       "Ajo",
       "Aceite de oliva",
-      "Sal"
+      "Sal",
+      "Agua"
     ],
     "amounts": {
-      "Garbanzos": "1½ tazas cocidos",
+      "Garbanzos": "400–450 g cocidos (unas 3 tazas)",
       "Tomate": "2",
       "Cebolla": "½",
       "Ajo": "1 diente",
       "Aceite de oliva": "1 cucharada",
-      "Sal": "al gusto"
+      "Sal": "al gusto",
+      "Agua": "150 ml"
     },
     "steps": [
       "Calienta el aceite en una sartén u olla pequeña a fuego medio. Añade la cebolla picada y cocina 3–4 minutos hasta que esté blanda.",
       "Agrega el ajo y cocina 30 segundos. Incorpora el tomate picado y una pizca de sal; cocina 6–8 minutos hasta formar una salsa espesa.",
-      "Añade los garbanzos cocidos y un poco de agua. Mezcla y cocina a fuego bajo 8–10 minutos para integrar los sabores.",
+      "Añade los garbanzos cocidos y 150 ml de agua. Mezcla y cocina a fuego bajo 8–10 minutos para integrar los sabores.",
       "Aplasta algunos garbanzos contra la pared de la olla si quieres espesar la salsa. Prueba, ajusta la sal y sirve caliente."
     ]
   },
@@ -1630,7 +1642,7 @@ export const recipes = [
     },
     "steps": [
       "Lava y corta el brócoli, la papa y la cebolla.",
-      "Cocina las verduras en agua hasta que estén tiernas.",
+      "Cocina las verduras en 700–800 ml de agua hasta que estén tiernas.",
       "Escurre reservando parte del líquido.",
       "Tritura con la leche y parte del líquido reservado hasta obtener una crema lisa. Añade más líquido poco a poco si hace falta ajustar la textura.",
       "Devuelve la crema a la olla y calienta suavemente sin dejar que hierva con fuerza. Añade sal poco a poco, prueba y sirve caliente."
@@ -1656,7 +1668,7 @@ export const recipes = [
       "Sal"
     ],
     "amounts": {
-      "Cerdo": "300 g",
+      "Cerdo": "500 g",
       "Cebolla": "1",
       "Ajo": "1 diente",
       "Agua": "150 ml para el estofado",
@@ -1667,7 +1679,7 @@ export const recipes = [
       "Corta el cerdo en cubos de tamaño parecido y la cebolla en tiras. Sazona la carne con sal.",
       "Calienta el aceite en una olla a fuego medio-alto y dora el cerdo por todos sus lados, trabajando en tandas si es necesario.",
       "Añade la cebolla y el ajo picado. Cocina 4–5 minutos hasta que se ablanden y empiecen a dorarse.",
-      "Agrega un poco de agua, tapa y cocina a fuego bajo hasta que el cerdo esté tierno y alcance al menos 71 °C en el centro.",
+      "Agrega 150 ml de agua, tapa y cocina a fuego bajo hasta que el cerdo esté tierno y alcance al menos 71 °C en el centro.",
       "Destapa y reduce el líquido si deseas una salsa más espesa. Prueba y ajusta la sal antes de servir."
     ]
   },
