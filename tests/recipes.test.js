@@ -99,6 +99,10 @@ test("ingredient quantities scale from each recipe's own serving base and read n
   assert.equal(formatRecipeAmount("1 grande (250–300 g)","Patata",2,2),"1 patata grande (250–300 g)");
   assert.equal(formatRecipeAmount("1½ tazas","Lentejas",2,4),"¾ taza de lentejas");
   assert.equal(formatRecipeAmount("2","Huevos",4,2),"4 huevos");
+  assert.equal(formatRecipeAmount("400 ml para arroz y 100 ml para guiso","Agua",4,2),"800 ml para arroz y 200 ml para guiso de agua");
+  assert.equal(formatRecipeAmount("80 g para la bechamel + 50 g para rebozar","Harina",4,2),"160 g para la bechamel + 100 g para rebozar de harina");
+  assert.equal(formatRecipeAmount("4 filetes de lomo de 150 g","Cerdo",4,2),"8 filetes de lomo de 150 g de cerdo");
+  assert.equal(formatRecipeAmount("1 taza (180–200 g) de harina de maíz","Harina de maíz",4,2),"2 tazas (360–400 g) de harina de maíz");
 });
 
 test("visible expanded recipes never reuse generic cooking templates",()=>{
