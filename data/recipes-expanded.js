@@ -463,11 +463,11 @@ Object.assign(recipeSpecificSteps,{
 "Prueba y ajusta la sal. Añade el cilantro restante picado, apaga el fuego y deja reposar 5 minutos. Sirve cada porción con pollo, mazorca, yuca, plátano y patata."
 ],
 "bandeja-paisa":[
-"Prepara cada componente por separado: frijoles, arroz, carne molida, plátano maduro, huevo y aguacate. La bandeja se monta al final, no se cocina todo junto.",
-"Para los frijoles, sofríe cebolla, ajo y tomate; incorpora los frijoles cocidos con parte de su caldo y cocina a fuego bajo hasta espesar.",
-"Dora la carne molida y añade un hogao de tomate y cebolla. Cocina hasta que alcance 71 °C en el centro y quede jugosa y suelta.",
-"Corta el plátano maduro en tajadas y dóralas a fuego medio hasta caramelizar ambos lados. Fríe el huevo aparte hasta cuajar la clara.",
-"Sirve en una bandeja amplia con porciones separadas de arroz, frijoles, carne, tajadas, huevo y aguacate."
+"Prepara los componentes por separado: frijoles, arroz blanco, carne molida, chicharrón, chorizo, morcilla, arepas, tajadas de plátano maduro, huevos y aguacate. La bandeja se monta al final; no se cocina todo junto.",
+"Prepara un hogao: pica el tomate, la cebolla y el ajo. Sofríe la cebolla con un poco de aceite hasta que esté transparente; añade el ajo y el tomate y cocina hasta obtener una salsa espesa. Reserva una parte para los frijoles y otra para la carne.",
+"Calienta los frijoles ya cocidos con una parte del hogao y un poco de su propio líquido. En otra sartén cocina la carne molida con el hogao restante, deshaciendo los grumos, hasta que esté completamente hecha; ajusta la sal al final.",
+"Cocina el arroz blanco con los 600 ml de agua y una pizca de sal. Cocina el chicharrón hasta que esté bien hecho y crujiente; si está crudo, empieza a fuego medio-bajo para que suelte su grasa y sube el fuego al final para dorarlo. Asa o fríe el chorizo y la morcilla hasta que estén completamente cocidos y calientes. Dora las arepas en una plancha aparte.",
+"Corta el plátano maduro en tajadas y dóralas por ambos lados. Fríe los huevos justo antes de servir. Monta en cada bandeja una porción de arroz, frijoles y carne molida, junto con chicharrón, chorizo, morcilla, arepa, tajadas, huevo y aguacate."
 ]
 });
 Object.assign(recipeSpecificSteps,{
