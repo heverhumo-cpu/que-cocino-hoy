@@ -781,7 +781,7 @@ const recipeAmountOverrides={
     "Pimentón dulce": "¾ cucharadita",
     "Azafrán": "unas 32 hebras",
     "Sal": "al gusto",
-    "Agua": "1,4 litros aprox.; ajustar según evaporación y tamaño de la paellera"
+    "Agua": "2,6 litros aprox. en total; reducir hasta unos 1,2 litros antes de añadir el arroz"
   },
   "croquetas-pollo": {
     "Pollo": "300 g cocido y picado",
