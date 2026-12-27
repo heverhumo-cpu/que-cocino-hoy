@@ -285,7 +285,7 @@ test("Venezuelan hallacas use a mixed meat filling and list the broth used in th
  assert.ok(hallacas);
  for(const name of ["Carne de res","Cerdo","Pollo","Caldo","Caldo de pollo","Hojas de plátano","Onoto","Aceitunas","Alcaparras","Pasas","Hilo de cocina"]) assert.ok(hallacas.ingredients.includes(name),"Hallacas must list "+name);
  assert.match(hallacas.steps.join(" "),/carne de res y el cerdo/i);
- assert.match(hallacas.steps.join(" "),/150 ml de caldo/i);
+ assert.match(hallacas.steps.join(" "),/250 ml de caldo/i);
  assert.match(hallacas.steps.join(" "),/450 ml de caldo de pollo/i);
 });
 test("curated photos match the dish identity and retain their attribution",()=>{
