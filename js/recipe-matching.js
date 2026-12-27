@@ -27,25 +27,28 @@ export function rankRecipes(recipes, pantry) {
 
 const FRACTIONS={"½":0.5,"¼":0.25,"¾":0.75};
 function scaleAdditionalQuantities(value,factor,leadingUnit){
-  const pattern=/\d+(?:[.,]\d+)?(?:[½¼¾])?|[½¼¾]/g;
-  return String(value).replace(pattern,(token,offset,source)=>{
-    const before=source.slice(0,offset);
-    const after=source.slice(offset+token.length);
-    const countUnit=/^(?:unidades?|filetes?|rebanadas?|tortillas?|raciones?|hojas?|manojos?|ramitas?|ramas?|piezas?|porciones?)$/i.test(String(leadingUnit||""));
-    if(countUnit&&before.lastIndexOf("(")>before.lastIndexOf(")"))return token;
-    const hasUnit=/^\s*(?:(?:[–-])\s*\d+(?:[.,]\d+)?(?:[½¼¾])?\s*)?(?:tazas?|cucharadas?|cucharaditas?|gramos?|g|kg|ml|litros?|l|dientes?|rebanadas?|filetes?|unidades?|puñados?|lonchas?|tortillas?|raciones?|hojas?|manojos?|ramitas?|ramas?|piezas?|porciones?|grandes?|medianos?|medianas?|pequeños?|pequeñas?)\b/i.test(after);
-    if(!hasUnit||/\bde\s*$/i.test(before))return token;
+  const countUnit=/^(?:unidades?|filetes?|rebanadas?|tortillas?|raciones?|hojas?|manojos?|ramitas?|ramas?|piezas?|porciones?)$/i.test(String(leadingUnit||""));
+  const pattern=/(\d+(?:[.,]\d+)?(?:[½¼¾])?|[½¼¾])(\s*(?:[–-]\s*\d+(?:[.,]\d+)?(?:[½¼¾])?)?)\s*(tazas?|cucharadas?|cucharaditas?|gramos?|g|kg|ml|litros?|l|dientes?|rebanadas?|filetes?|unidades?|puñados?|lonchas?|tortillas?|raciones?|hojas?|manojos?|ramitas?|ramas?|piezas?|porciones?)/gi;
+  const quantity=token=>{
     const mixed=token.match(/^(\d+)([½¼¾])$/);
-    const quantity=mixed?Number(mixed[1])+FRACTIONS[mixed[2]]:(FRACTIONS[token]??Number(token.replace(",",".")));
-    const scaled=quantity*factor;
-    const unitMatch=after.match(/^(\s*)(taza|tazas|cucharada|cucharadas|cucharadita|cucharaditas|gramo|gramos|diente|dientes|rebanada|rebanadas|filete|filetes|unidad|unidades|puñado|puñados|loncha|lonchas|tortilla|tortillas|ración|raciones|hoja|hojas|manojo|manojos|ramita|ramitas|rama|ramas|pieza|piezas|porción|porciones)\b/i);
-    if(unitMatch){
-      const forms={taza:scaled>1?"tazas":"taza",tazas:scaled>1?"tazas":"taza",cucharada:scaled>1?"cucharadas":"cucharada",cucharadas:scaled>1?"cucharadas":"cucharada",cucharadita:scaled>1?"cucharaditas":"cucharadita",cucharaditas:scaled>1?"cucharaditas":"cucharadita",gramo:scaled>1?"gramos":"gramo",gramos:scaled>1?"gramos":"gramo",diente:scaled>1?"dientes":"diente",dientes:scaled>1?"dientes":"diente",rebanada:scaled>1?"rebanadas":"rebanada",rebanadas:scaled>1?"rebanadas":"rebanada",filete:scaled>1?"filetes":"filete",filetes:scaled>1?"filetes":"filete",unidad:scaled>1?"unidades":"unidad",unidades:scaled>1?"unidades":"unidad",puñado:scaled>1?"puñados":"puñado",puñados:scaled>1?"puñados":"puñado",loncha:scaled>1?"lonchas":"loncha",lonchas:scaled>1?"lonchas":"loncha",tortilla:scaled>1?"tortillas":"tortilla",tortillas:scaled>1?"tortillas":"tortilla",ración:scaled>1?"raciones":"ración",raciones:scaled>1?"raciones":"ración",hoja:scaled>1?"hojas":"hoja",hojas:scaled>1?"hojas":"hoja",manojo:scaled>1?"manojos":"manojo",manojos:scaled>1?"manojos":"manojo",ramita:scaled>1?"ramitas":"ramita",ramitas:scaled>1?"ramitas":"ramita",rama:scaled>1?"ramas":"rama",ramas:scaled>1?"ramas":"rama",pieza:scaled>1?"piezas":"pieza",piezas:scaled>1?"piezas":"pieza",porción:scaled>1?"porciones":"porción",porciones:scaled>1?"porciones":"porción"};
-      return formatQuantity(scaled)+unitMatch[1]+forms[unitMatch[2].toLowerCase()];
-    }
-    return formatQuantity(scaled);
+    return mixed?Number(mixed[1])+FRACTIONS[mixed[2]]:(FRACTIONS[token]??Number(token.replace(",",".")));
+  };
+  return String(value).replace(pattern,(full,first,range,unit,offset,source)=>{
+    const before=source.slice(0,offset);
+    if(/\bde\s*$/i.test(before))return full;
+    if(countUnit&&before.lastIndexOf("(")>before.lastIndexOf(")"))return full;
+    const values=[quantity(first),...(range.match(/\d+(?:[.,]\d+)?(?:[½¼¾])?|[½¼¾]/g)||[]).map(quantity)];
+    const scaled=values.map(n=>n*factor);
+    const plural=scaled[0]>1;
+    const singularForms={tazas:"taza",cucharadas:"cucharada",cucharaditas:"cucharadita",gramos:"gramo",dientes:"diente",rebanadas:"rebanada",filetes:"filete",unidades:"unidad",puñados:"puñado",lonchas:"loncha",tortillas:"tortilla",raciones:"ración",hojas:"hoja",manojos:"manojo",ramitas:"ramita",ramas:"rama",piezas:"pieza",porciones:"porción"};
+    const unitKey=unit.toLowerCase();
+    const singularUnit=singularForms[unitKey]||unitKey;
+    const pluralUnit=singularUnit==="g"||singularUnit==="kg"||singularUnit==="ml"||singularUnit==="l"?singularUnit:singularUnit+"s";
+    const renderedRange=range?range.replace(/\d+(?:[.,]\d+)?(?:[½¼¾])?|[½¼¾]/g,token=>formatQuantity(quantity(token)*factor)):"";
+    return formatQuantity(scaled[0])+renderedRange+" "+(plural?pluralUnit:singularUnit);
   });
 }
+
 function formatQuantity(value){
   const n=Number(value);
   if(!Number.isFinite(n))return String(value);
