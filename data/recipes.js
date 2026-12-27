@@ -1642,7 +1642,7 @@ export const recipes = [
     },
     "steps": [
       "Lava y corta el brócoli, la papa y la cebolla.",
-      "Cocina las verduras en 700–800 ml de agua hasta que estén tiernas.",
+      "Cocina las verduras en la cantidad de agua indicada en la lista de ingredientes hasta que estén tiernas.",
       "Escurre reservando parte del líquido.",
       "Tritura con la leche y parte del líquido reservado hasta obtener una crema lisa. Añade más líquido poco a poco si hace falta ajustar la textura.",
       "Devuelve la crema a la olla y calienta suavemente sin dejar que hierva con fuerza. Añade sal poco a poco, prueba y sirve caliente."
@@ -1679,7 +1679,7 @@ export const recipes = [
       "Corta el cerdo en cubos de tamaño parecido y la cebolla en tiras. Sazona la carne con sal.",
       "Calienta el aceite en una olla a fuego medio-alto y dora el cerdo por todos sus lados, trabajando en tandas si es necesario.",
       "Añade la cebolla y el ajo picado. Cocina 4–5 minutos hasta que se ablanden y empiecen a dorarse.",
-      "Agrega 150 ml de agua, tapa y cocina a fuego bajo hasta que el cerdo esté tierno y alcance al menos 71 °C en el centro.",
+      "Agrega 125 ml de agua, tapa y cocina a fuego bajo hasta que el cerdo esté tierno y alcance al menos 71 °C en el centro.",
       "Destapa y reduce el líquido si deseas una salsa más espesa. Prueba y ajusta la sal antes de servir."
     ]
   },
