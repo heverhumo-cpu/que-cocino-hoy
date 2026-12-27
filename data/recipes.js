@@ -159,6 +159,10 @@ export const ingredients = [
     "emoji": "🟤"
   },
   {
+    "name": "Miel",
+    "emoji": "🍯"
+  },
+  {
     "name": "Chorizo",
     "emoji": "🌭"
   },
@@ -438,7 +442,8 @@ export const recipes = [
       "Leche",
       "Aceite de oliva",
       "Sal",
-      "Mantequilla"
+      "Mantequilla",
+      "Canela"
     ],
     "amounts": {
       "Avena": "½ taza",
@@ -447,7 +452,8 @@ export const recipes = [
       "Leche": "¼ taza",
       "Aceite de oliva": "2 cucharadas",
       "Sal": "al gusto",
-      "Mantequilla": "25 g"
+      "Mantequilla": "25 g",
+      "Canela": "¼ cucharadita, opcional"
     },
     "steps": [
       "Machaca el plátano maduro hasta hacerlo puré. Bate el huevo en un cuenco, añade la leche y mezcla con el plátano.",
@@ -507,12 +513,16 @@ export const recipes = [
     "ingredients": [
       "Manzana",
       "Yogur",
-      "Avena"
+      "Avena",
+      "Canela",
+      "Miel"
     ],
     "amounts": {
       "Manzana": "1",
       "Yogur": "1 taza",
-      "Avena": "2 cucharadas"
+      "Avena": "2 cucharadas",
+      "Canela": "al gusto, opcional",
+      "Miel": "1 cucharadita, opcional"
     },
     "steps": [
       "Lava y corta la manzana en cubos pequeños.",
@@ -827,12 +837,14 @@ export const recipes = [
     "ingredients": [
       "Avena",
       "Leche",
-      "Manzana"
+      "Manzana",
+      "Canela"
     ],
     "amounts": {
       "Avena": "½ taza",
       "Leche": "1 taza",
-      "Manzana": "1"
+      "Manzana": "1",
+      "Canela": "¼ cucharadita"
     },
     "steps": [
       "Coloca la avena y la leche en una olla pequeña.",
