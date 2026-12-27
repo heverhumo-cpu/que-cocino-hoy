@@ -674,8 +674,10 @@ const recipeAmountOverrides={
     "Sal": "al gusto"
   },
   "ajiaco": {
+    "Pechuga de pollo": "2 pechugas con hueso (aprox. 700–800 g)",
+    "Mazorca de maíz": "2 unidades medianas (aprox. 500 g en total)",
+    "Guascas": "½ manojo (aprox. 10–15 g)",
     "Agua": "1,5 litros, añadir un poco más si hace falta para cubrir parcialmente",
-    "Mazorca de maíz": "1 unidad (250–300 g)",
     "Aguacate": "1 mediano"
   },
   "sancocho": {
