@@ -574,7 +574,7 @@ const recipeAmountOverrides={
     "Pescado blanco": "500 g de pescado apto para consumo en crudo y previamente congelado según las recomendaciones sanitarias",
     "Lima": "6–8 unidades pequeñas (aprox. 150–200 ml de zumo; ajustar al tamaño y acidez)",
     "Cebolla roja": "1 mediana",
-    "Ají": "1 pequeño, sin semillas y finamente picado (opcional; ajustar al picante deseado)",
+    "Ají": "1 ají pequeño, sin semillas y finamente picado (opcional; ajustar al picante deseado)",
     "Cilantro": "½ manojo",
     "Sal": "al gusto",
     
