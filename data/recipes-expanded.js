@@ -7,7 +7,7 @@ const dishes = [
 ["pollo-chilindron","Pollo al chilindrón","España","Españolas","Almuerzo",45,"Pollo,Pimiento rojo,Pimiento verde,Tomate,Cebolla,Ajo,Jamón serrano,Vino blanco,Aceite de oliva,Sal","stew"],
 ["merluza-verde","Merluza en salsa verde","España","Pescados","Cena",25,"Merluza,Ajo,Perejil,Caldo de pescado,Harina,Aceite de oliva,Sal","stew"],
 ["salmorejo","Salmorejo cordobés","España","Españolas","Almuerzo",15,"Tomate,Pan,Ajo,Huevos,Aceite de oliva,Sal","cold"],
-["empanada-gallega","Empanada gallega de pollo","España","Españolas","Cena",60,"Harina,Agua,Pollo,Tomate,Cebolla,Pimiento,Huevos,Aceite de oliva,Sal","bake"],
+["empanada-gallega","Empanada gallega de pollo","España","Españolas","Cena",105,"Harina,Agua,Levadura seca,Pollo,Tomate,Cebolla,Pimiento,Huevos,Aceite de oliva,Sal","bake"],
 ["arroz-leche","Arroz con leche","España","Postres","Postre",45,"Arroz,Leche,Agua,Canela en rama,Corteza de limón,Azúcar,Mantequilla,Sal","dessert"],
 ["lasana-carne","Lasaña casera de carne","Italia","Italianas","Almuerzo · Cena",75,"Pasta,Carne molida,Tomate,Cebolla,Ajo,Aceite de oliva,Queso,Leche,Harina,Sal,Pimienta negra,Mantequilla","bake"],
 ["risotto-champinones","Risotto de champiñones","Italia","Italianas","Almuerzo",35,"Arroz,Champiñones,Cebolla,Ajo,Queso,Caldo,Aceite de oliva,Sal,Pimienta negra,Mantequilla","rice"],
@@ -222,7 +222,7 @@ recipeSpecificSteps["miso-soup"]=[
 
 
 Object.assign(recipeSpecificSteps,{
-"empanada-gallega":["Mezcla la harina con sal y el aceite de oliva. Añade agua poco a poco hasta formar una masa suave y manejable. Amasa brevemente, tapa y deja reposar 20 minutos.","Pocha la cebolla y el pimiento picados en una sartén con un poco de aceite. Añade el tomate y cocina hasta que el relleno pierda el exceso de líquido.","Incorpora el pollo cocido y desmenuzado, mezcla y deja enfriar el relleno. Cuece los huevos, enfría, pela y córtalos en rodajas o trozos.","Divide la masa en dos partes. Estira una base, colócala en una bandeja y distribuye el relleno dejando un borde libre. Reparte el huevo cocido y cubre con la segunda lámina de masa.","Sella los bordes, haz un pequeño orificio central para que salga el vapor y pinta con huevo batido. Hornea a 190 °C durante 30–40 minutos, hasta que la superficie esté dorada."],
+"empanada-gallega":["Mezcla la harina con la levadura seca y la sal. Añade el agua tibia y el aceite de oliva poco a poco; amasa 8–10 minutos hasta obtener una masa lisa y elástica. Tapa y deja fermentar 45–60 minutos, hasta que aumente de volumen.","Pocha la cebolla y el pimiento picados en una sartén con un poco de aceite. Añade el pollo cortado en dados pequeños y cocina, removiendo, hasta que alcance 74 °C en el centro. Incorpora el tomate y cocina hasta que el relleno pierda el exceso de líquido.","Deja enfriar completamente el relleno para que no humedezca la masa. Cuece los huevos, enfría, pela y córtalos en rodajas o trozos; incorpóralos al relleno frío.","Divide la masa en dos partes. Estira una base, colócala en una bandeja y distribuye el relleno dejando un borde libre. Cubre con la segunda lámina de masa.","Sella los bordes, haz un pequeño orificio central para que salga el vapor y pinta con huevo batido. Hornea a 190 °C durante 30–40 minutos, hasta que la superficie esté dorada."],
 "pollo-parmesana":[
 "Precalienta el horno a 200 °C. Corta la pechuga de pollo en dos filetes de grosor uniforme y sécalos. Prepara tres platos: uno con harina, otro con el huevo batido y otro con pan rallado.",
 "Pasa cada filete primero por harina, sacude el exceso, después por huevo y finalmente por pan rallado, presionando suavemente para que quede cubierto. Dora en una sartén con el aceite caliente, unos 2 minutos por lado; terminará de cocinarse en el horno.",
@@ -971,8 +971,16 @@ const recipeAmountOverrides={
     "Sal": "al gusto"
   },
   "empanada-gallega": {
-    "Agua": "150 ml aprox. para la masa",
-    "Huevos": "2 unidades (uno para el relleno y otro para pintar)"
+    "Agua": "220 ml aprox. para la masa",
+    "Huevos": "2 unidades (uno para el relleno y otro para pintar)",
+    "Harina": "500 g",
+    "Levadura seca": "7 g",
+    "Pollo": "400 g",
+    "Tomate": "2 medianos",
+    "Cebolla": "1 mediana",
+    "Pimiento": "1 mediano",
+    "Aceite de oliva": "4 cucharadas en total",
+    "Sal": "1 cucharadita"
   }
 };
 export const expandedRecipes=dishes.map(([id,name,country,category,meal,time,ingredientText,kind],index)=>{
