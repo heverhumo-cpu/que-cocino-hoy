@@ -1338,7 +1338,7 @@ export const recipes = [
     "difficulty": "Fácil",
     "budget": true,
     "emoji": "🍚",
-    "description": "Arroz salteado al estilo asiático, con verduras doradas, huevo revuelto integrado y un toque de salsa de soja.",
+    "description": "Arroz salteado con verduras, salsa de soja y tiras de tortilla de huevo servidas por encima.",
     "ingredients": [
       "Arroz",
       "Huevos",
@@ -1365,11 +1365,11 @@ export const recipes = [
     },
     "steps": [
       "Prepara todo antes de encender el fuego: separa los granos del arroz frío con un tenedor; corta la zanahoria y el pimiento en cubitos pequeños, pica la cebolla y el ajo y ten los guisantes listos. Bate los huevos en un cuenco. El arroz frío y suelto es importante para que el salteado no quede pastoso.",
-      "Calienta un wok o sartén amplia a fuego medio-alto. Añade 1 cucharada de aceite y vierte los huevos batidos. Remueve durante 30–45 segundos hasta que estén cuajados pero aún jugosos, como pequeños trozos de revuelto. Retíralos a un plato; terminarán de calentarse después.",
+      "Calienta un wok o sartén amplia a fuego medio-alto. Añade 1 cucharadita de aceite y vierte los huevos batidos en una capa fina. Cocina a fuego medio hasta que cuajen por completo pero sigan tiernos; dobla la tortilla y córtala en tiras anchas. Retírala a un plato.",
       "Añade otra cucharada de aceite. Incorpora la zanahoria y cocina 2 minutos, removiendo; agrega el pimiento y la cebolla y saltea otros 2 minutos. Añade el ajo y los guisantes y cocina 30–45 segundos más. Las verduras deben quedar tiernas pero conservar algo de textura.",
       "Sube el fuego. Incorpora el arroz frío y extiéndelo por la superficie de la sartén. Déjalo quieto 20–30 segundos para que tome calor y un ligero tostado; después saltea y separa los granos durante 2–3 minutos. No añadas agua salvo que esté realmente seco: el vapor lo ablanda y puede dejarlo apelmazado.",
-      "Vierte la salsa de soja por el borde caliente de la sartén, no toda sobre un solo punto del arroz. Mezcla para repartirla. Devuelve el huevo revuelto y saltea 30–60 segundos más, hasta que todo esté muy caliente. Prueba antes de añadir sal porque la soja ya es salada.",
-      "Retira del fuego y sirve inmediatamente. El arroz debe quedar suelto, con los granos separados, verduras visibles y trozos de huevo repartidos por toda la preparación."
+      "Vierte la salsa de soja por el borde caliente de la sartén, no toda sobre un solo punto del arroz. Mezcla para repartirla. Prueba el arroz antes de añadir sal porque la salsa de soja ya es salada. Reparte las tiras de tortilla por encima al emplatar, sin mezclarlas ni romperlas.",
+      "Retira del fuego y sirve inmediatamente. El arroz debe quedar suelto, con los granos separados y las verduras visibles; sirve las tiras de tortilla sobre el arroz."
     ]
   },
   {
