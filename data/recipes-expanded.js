@@ -563,7 +563,7 @@ const recipeAmountOverrides={
     "Miel": "2 cucharadas",
     "Azafrán": "1 pizca de hebras, opcional",
     "Aceitunas": "150 g sin hueso",
-    "Limón encurtido": "1 unidad",
+    "Limón encurtido": "1 limón encurtido mediano",
     "Caldo": "200 ml",
     "Aceite de oliva": "2 cucharadas",
     "Sal": "al gusto",
@@ -877,7 +877,7 @@ const recipeAmountOverrides={
     "Pimienta negra": "al gusto",
     "Comino": "½ cucharadita",
     "Nuez moscada": "1 pizca",
-    "Lima": "1 unidad",
+    "Lima": "1 lima pequeña",
     "Crema fresca": "50 g",
     "Queso feta": "80 g"
   }
