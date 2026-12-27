@@ -108,7 +108,7 @@ export function formatRecipeAmount(amount,name,servings=2,baseServings=2){
   const singular=ingredient.endsWith("s")?ingredient.slice(0,-1):ingredient;
   const lower=text.toLocaleLowerCase("es");
   if(lower.includes(ingredient)||lower.includes(singular))return text;
-  const adjective=text.match(/^(\d+(?:[,.]\d+)?(?:[½¼¾])?|[½¼¾])\s+(grande|grandes|mediana|mediano|medianas|medianos|pequeña|pequeño|pequeñas|pequeños)$/i);
-  if(adjective)return adjective[1]+" "+ingredient+" "+adjective[2];
+  const adjectiveOnly=text.match(/^(\d+(?:[,.]\d+)?(?:[½¼¾])?|[½¼¾])\s+(grande|grandes|mediana|mediano|medianas|medianos|pequeña|pequeño|pequeñas|pequeños)$/i);
+  if(adjectiveOnly)return adjectiveOnly[1]+" "+ingredient+" "+adjectiveOnly[2];
   return text+" de "+ingredient;
 }
