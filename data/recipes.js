@@ -175,8 +175,8 @@ export const ingredients = [
     "emoji": "🧂"
   },
   {
-    "name": "Canela",
-    "emoji": "🟤"
+    "name": "Agua",
+    "emoji": "💧"
   },
   {
     "name": "Guisantes",
