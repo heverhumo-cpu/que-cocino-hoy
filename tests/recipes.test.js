@@ -118,6 +118,20 @@ test("ceviche lists both seasonings naturally and has a complete ají amount",()
   assert.equal(formatRecipeAmount("al gusto","Sal",4,4),"Sal al gusto");
   assert.equal(formatRecipeAmount("al gusto","Pimienta negra",4,4),"Pimienta negra al gusto");
 });
+test("Colombian recipes list the components used in their methods",()=>{
+  const ajiaco=recipes.find(r=>r.id==="ajiaco");
+  const sancocho=recipes.find(r=>r.id==="sancocho");
+  const bandeja=recipes.find(r=>r.id==="bandeja-paisa");
+  assert.ok(ajiaco.ingredients.includes("Agua"));
+  assert.ok(ajiaco.ingredients.includes("Guascas"));
+  assert.ok(ajiaco.steps.some(step=>/guascas/i.test(step)));
+  assert.ok(sancocho.ingredients.includes("Caldo"));
+  assert.ok(sancocho.steps.some(step=>/cilantro/i.test(step)));
+  for(const name of ["Chicharrón","Chorizo","Morcilla","Arepa"]) {
+    assert.ok(bandeja.ingredients.includes(name), "Bandeja paisa should include "+name);
+    assert.ok(bandeja.steps.some(step=>step.toLowerCase().includes(name.toLowerCase())), "Bandeja paisa method should prepare "+name);
+  }
+});
 test("visible expanded recipes never reuse generic cooking templates",()=>{
   const visibleExpanded=expandedRecipes.filter(recipe=>!excludedRecipeIds.has(recipe.id));
   const stepArrays=visibleExpanded.map(recipe=>recipe.steps);
