@@ -1292,7 +1292,7 @@ Object.assign(recipeAmountOverrides, {
   },
   "albondigas-tomate": {
     "Carne molida": "500 g de ternera o mezcla de ternera y cerdo",
-    "Huevos": "1 unidad",
+    "Huevos": "1 huevo",
     "Pan": "50 g de miga",
     "Tomate": "400 g triturado",
     "Cebolla": "1 mediana",
@@ -1410,7 +1410,7 @@ Object.assign(recipeAmountOverrides, {
   },
   "kotlet-mielony": {
     "Carne molida": "500 g de cerdo o mezcla de cerdo y ternera",
-    "Huevos": "1 unidad",
+    "Huevos": "1 huevo",
     "Pan": "2 rebanadas (aprox. 60 g), remojadas y escurridas",
     "Cebolla": "1 pequeña",
     "Aceite de oliva": "3 cucharadas para freír por tandas",
