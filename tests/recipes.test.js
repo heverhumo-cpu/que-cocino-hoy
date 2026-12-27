@@ -273,3 +273,24 @@ test("all visible expanded recipes have recipe-specific steps and ingredients wi
  assert.ok(visible.every(recipe=>recipe.steps.every(step=>step.trim().length>=45)), "Every visible recipe needs complete instructions");
  assert.ok(visible.every(recipe=>recipe.ingredients.every(name=>recipe.amounts?.[name] && recipe.amounts[name]!=="1 unidad")), "No visible recipe may rely on a generic fallback quantity");
 });
+
+test("paella valenciana controls the initial water and reduction before adding rice",()=>{
+ const paella=recipes.find(r=>r.id==="paella-valenciana");
+ assert.ok(paella);
+ assert.match(paella.amounts.Agua,/2,6 litros/);
+ assert.match(paella.steps.join(" "),/1,2 litros antes de añadir el arroz/i);
+});
+test("Venezuelan hallacas use a mixed meat filling and list the broth used in the guiso",()=>{
+ const hallacas=recipes.find(r=>r.id==="hallacas");
+ assert.ok(hallacas);
+ for(const name of ["Carne de res","Cerdo","Pollo","Caldo","Caldo de pollo","Hojas de plátano","Onoto","Aceitunas","Alcaparras","Pasas","Hilo de cocina"]) assert.ok(hallacas.ingredients.includes(name),"Hallacas must list "+name);
+ assert.match(hallacas.steps.join(" "),/carne de res y el cerdo/i);
+ assert.match(hallacas.steps.join(" "),/150 ml de caldo/i);
+ assert.match(hallacas.steps.join(" "),/450 ml de caldo de pollo/i);
+});
+test("curated photos match the dish identity and retain their attribution",()=>{
+ assert.match(recipePhotos["frijoles-guisados"].source,/pexels\.com/);
+ assert.match(recipePhotos["huevos-pericos"].source,/pexels\.com/);
+ assert.match(recipePhotos["huevos-pericos"].source,/30855418/);
+ assert.ok(recipePhotos["frijoles-guisados"].credit);
+});
