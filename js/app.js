@@ -1,5 +1,5 @@
 import { recipes as baseRecipes, ingredients as baseIngredients, categories as baseCategories } from "../data/recipes.js?v=21";
-import { recipePhotos } from "../data/recipe-photos.js?v=33";
+import { recipePhotos } from "../data/recipe-photos.js?v=34";
 import { expandedRecipes, expandedIngredients, expandedCategories } from "../data/recipes-expanded.js?v=27";
 import { excludedRecipeIds, curatedRecipes, curatedIngredients } from "../data/recipe-curation.js?v=2";
 const recipes=[...baseRecipes,...expandedRecipes].filter(recipe=>!excludedRecipeIds.has(recipe.id)).concat(curatedRecipes);
