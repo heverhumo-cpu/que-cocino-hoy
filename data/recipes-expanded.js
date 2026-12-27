@@ -18,7 +18,7 @@ const dishes = [
 ["pollo-parmesana","Pollo a la parmesana","Italia","Italianas","Almuerzo",45,"Pechuga de pollo,Harina,Huevo,Pan rallado,Tomate triturado,Queso,Aceite de oliva","bake"],
 ["bruschetta","Bruschetta de tomate","Italia","Italianas","Desayuno · Cena",12,"Pan,Tomate,Ajo,Aceite de oliva,Sal","cold"],
 ["moussaka","Musaka griega","Grecia","Griegas","Almuerzo",90,"Carne de cordero molida,Berenjena,Patata,Tomate,Cebolla,Ajo,Aceite de oliva,Vino tinto,Orégano,Canela en polvo,Laurel,Azúcar,Mantequilla,Harina,Leche,Queso parmesano,Huevos,Nuez moscada,Sal,Pimienta negra","bake"],
-["souvlaki-pollo","Souvlaki de pollo","Grecia","Griegas","Almuerzo",30,"Pollo,Limón,Ajo,Yogur,Pepino,Aceite de oliva,Sal,Pimienta negra","grill"],
+["souvlaki-pollo","Souvlaki de pollo","Grecia","Griegas","Almuerzo",30,"Pollo,Aceite de oliva,Ajo,Orégano,Miel,Limón,Sal,Pimienta negra","grill"],
 ["tzatziki","Tzatziki griego","Grecia","Griegas","Acompañamiento",10,"Yogur,Pepino,Ajo,Limón,Aceite de oliva,Sal,Pimienta negra","cold"],
 ["pierogi-carne","Pierogi polacos de carne","Polonia","Polacas","Almuerzo · Cena",75,"Harina,Carne molida,Cebolla,Huevos,Sal","dumpling"],
 ["bigos","Bigos polaco","Polonia","Polacas","Almuerzo",120,"Repollo,Cerdo,Chorizo,Cebolla,Tomate,Aceite de oliva","stew"],
@@ -34,11 +34,11 @@ const dishes = [
 ["manti","Manti turcos con yogur","Turquía","Árabes","Almuerzo",70,"Harina,Carne molida,Cebolla,Huevos,Yogur,Ajo,Sal,Pimienta negra","dumpling"],
 ["falafel","Falafel casero de garbanzos","Líbano","Árabes","Almuerzo · Cena",35,"Garbanzos,Cebolla,Ajo,Perejil,Harina,Aceite de oliva","fry"],
 ["hummus","Hummus tradicional","Líbano","Árabes","Acompañamiento",10,"Garbanzos,Limón,Ajo,Aceite de oliva,Sal","cold"],
-["shakshuka-verde","Shakshuka verde de espinacas","Túnez","Árabes","Desayuno",25,"Huevos,Espinaca,Cebolla,Ajo,Queso,Aceite de oliva","stew"],
-["couscous","Cuscús marroquí con verduras","Marruecos","Árabes","Almuerzo",40,"Cuscús,Zanahoria,Calabacín,Garbanzo,Cebolla,Caldo,Aceite de oliva,Sal,Pimienta negra","steam"],
-["tajine-pollo","Tajín marroquí de pollo y limón","Marruecos","Árabes","Almuerzo",65,"Pollo,Limón,Cebolla,Ajo,Zanahoria,Aceite de oliva,Sal","stew"],
-["biryani","Biryani de pollo","India","Asiáticas","Almuerzo",60,"Arroz,Pollo,Yogur,Cebolla,Ajo,Aceite de oliva","rice"],
-["butter-chicken","Pollo mantequilla indio","India","Asiáticas","Almuerzo",45,"Pollo,Tomate,Yogur,Mantequilla,Ajo,Cebolla,Arroz,Aceite de oliva,Sal","stew"],
+["shakshuka-verde","Shakshuka verde de espinacas","Túnez","Árabes","Desayuno",25,"Huevos,Espinaca,Calabacín,Pimiento verde,Cebolleta,Guisantes,Ajo,Chile verde,Aceite de oliva,Sal,Pimienta negra,Comino,Nuez moscada,Lima,Crema fresca,Queso feta","stew"],
+["couscous","Cuscús marroquí con verduras","Marruecos","Árabes","Almuerzo",40,"Cuscús,Cebolla,Zanahoria,Chirivía,Calabacín,Garbanzo,Tomate,Concentrado de tomate,Naranja,Cilantro,Aceite vegetal,Cúrcuma,Jengibre,Canela en polvo,Caldo,Pimienta negra,Sal","steam"],
+["tajine-pollo","Tajín marroquí de pollo y limón","Marruecos","Árabes","Almuerzo",65,"Pollo,Cebolla,Ajo,Jengibre,Miel,Azafrán,Aceitunas,Limón encurtido,Caldo,Aceite de oliva,Sal,Pimienta negra","stew"],
+["biryani","Biryani de pollo","India","Asiáticas","Almuerzo",60,"Arroz basmati,Pollo,Yogur,Cebolla,Ajo,Jengibre,Garama masala,Cúrcuma,Chile en polvo,Comino,Canela en rama,Cardamomo,Clavo,Cilantro,Menta,Ghee,Sal","rice"],
+["butter-chicken","Pollo mantequilla indio","India","Asiáticas","Almuerzo",45,"Pollo,Yogur,Tomate concentrado,Cebolla,Ajo,Jengibre,Mantequilla,Nata,Garama masala,Comino,Chile en polvo,Mostaza en grano,Aceite vegetal,Sal,Pimienta negra","stew"],
 ["dal-tadka","Dal tadka de lentejas","India","Asiáticas","Almuerzo · Cena",35,"Lentejas,Tomate,Cebolla,Ajo,Aceite de oliva,Sal","stew"],
 ["naan","Pan naan casero","India","Asiáticas","Acompañamiento",40,"Harina,Yogur,Leche,Aceite de oliva,Sal","bake"],
 ["pad-thai","Pad thai casero de pollo","Tailandia","Asiáticas","Almuerzo",30,"Fideos de arroz,Pollo,Huevos,Zanahoria,Cebolla,Aceite de oliva","stir"],
@@ -152,7 +152,7 @@ Object.assign(recipeSpecificSteps,{
 "minestrone":["Pica cebolla, ajo y zanahoria en dados pequeños; corta el calabacín algo mayor para que no se deshaga. Enjuaga y escurre las alubias cocidas.","Sofríe cebolla y zanahoria 5 minutos en aceite. Añade ajo y tomate y cocina hasta que el tomate pierda el sabor crudo.","Incorpora las verduras firmes y el caldo. Cocina a hervor suave 10–12 minutos; añade después calabacín y alubias.","Agrega la pasta pequeña y cocina el tiempo indicado en el paquete. Si la sopa espesa demasiado, añade caldo caliente.","Ajusta sal y pimienta. Sirve con aceite de oliva y queso si están incluidos; las verduras deben conservar su forma."],
 "moussaka":["Corta las berenjenas en rodajas de 1 cm, espolvorea con sal y deja reposar 20 minutos. Sécalas y ásalas con un poco de aceite a 220 °C hasta que estén tiernas. Cuece las rodajas de patata 5–7 minutos y escúrrelas.","Para el ragú, sofríe la cebolla en aceite. Añade el cordero molido y dóralo; incorpora el ajo, el tomate, el vino tinto, el orégano, la canela y el laurel. Cocina a fuego bajo hasta que la salsa espese y el alcohol se evapore. Retira el laurel.","Prepara la bechamel: derrite la mantequilla, incorpora la harina y cocina un minuto. Añade la leche poco a poco sin dejar de batir hasta que espese. Retira del fuego, incorpora el parmesano, una pizca de nuez moscada y las yemas o huevos batidos, mezclando rápido para que no cuajen.","En una fuente aceitada coloca una capa de patata, una de berenjena y el ragú de carne. Cubre con el resto de berenjena y extiende la bechamel por encima.","Hornea a 180 °C durante 40–45 minutos, hasta que la superficie esté dorada y el centro burbujee. Deja reposar al menos 20 minutos antes de cortar para que las capas se asienten."],
 "falafel":["Usa garbanzos secos remojados 12–18 horas y muy bien escurridos; los garbanzos cocidos de lata tienen demasiada humedad para esta textura tradicional.","Procesa garbanzos, cebolla, ajo y perejil en pulsos cortos. La mezcla debe quedar granulada y cohesionarse al apretarla, no convertirse en puré liso.","Refrigera 30–60 minutos. Forma bolas o discos compactos del mismo tamaño; vuelve a enfriar si se desmoronan.","Fríe pocas piezas por tanda en aceite a 170–175 °C durante 3–4 minutos, girándolas hasta dorar. Evita que el exterior se oscurezca antes de calentarse el centro.","Escurre sobre rejilla y sirve caliente con salsa de yogur o tahini si corresponde."],
-"butter-chicken":["Corta el pollo en piezas regulares y marina en yogur con ajo y las especias indicadas durante al menos 20 minutos en refrigeración.","Dora el pollo por tandas en sartén caliente con un poco de aceite. Retira; terminará de cocinarse dentro de la salsa.","Sofríe cebolla hasta dorarla. Añade ajo y especias durante 30 segundos; incorpora tomate y cocina 10–12 minutos hasta reducir la acidez.","Tritura la salsa si buscas textura fina. Devuélvela a la sartén con el pollo y cocina suavemente hasta que alcance 74 °C en el centro.","Añade mantequilla y yogur o crema al final, a fuego bajo y sin hervor fuerte. Ajusta sal y sirve con arroz o naan."],
+"butter-chicken":["Corta el pollo en trozos regulares. Mézclalo con yogur, parte del ajo y jengibre, garam masala, comino, chile y sal. Marina en refrigeración al menos 30 minutos.","Dora el pollo por tandas en una sartén caliente con aceite vegetal. No llenes la sartén para que se dore en vez de soltar agua. Retira y reserva; terminará de cocinarse en la salsa.","Sofríe la cebolla en la misma sartén hasta que esté blanda. Añade el ajo y el jengibre restantes, el comino y el garam masala; remueve 30 segundos. Incorpora el tomate concentrado y cocina unos minutos.","Añade un poco de agua y cocina la salsa 8–10 minutos. Tritúrala si deseas una textura lisa. Devuelve el pollo y cocina a fuego suave hasta que alcance 74 °C en el centro.","Incorpora la mantequilla y la nata al final, a fuego bajo, sin dejar que hierva con fuerza. Ajusta sal y sirve con arroz basmati; el arroz debe prepararse como acompañamiento y no mezclarse en la salsa."],
 "dal-tadka":["Enjuaga las lentejas y cuécelas en agua a hervor suave hasta que se deshagan y queden cremosas. Añade agua si espesan demasiado.","Pica cebolla, tomate, ajo y jengibre. Sofríe cebolla en ghee o aceite hasta dorarla; incorpora ajo y jengibre brevemente.","Añade tomate y las especias previstas. Cocina hasta que el tomate se reduzca y el aceite aparezca ligeramente en los bordes, sin quemar las especias.","Vierte el sofrito sobre las lentejas y mezcla. Ajusta con agua caliente: debe quedar cremoso y fluido, no seco ni acuoso.","Hierve suavemente 3–5 minutos para integrar sabores. Prueba sal y termina con cilantro o limón si están incluidos."],
 "pad-thai":["Hidrata los tallarines de arroz según el paquete hasta que estén flexibles pero firmes; escúrrelos. Corta pollo y verduras en tiras y prepara la salsa antes de encender el wok.","Saltea el pollo en un wok muy caliente con aceite, en tandas, hasta que esté completamente cocido. Retira si el wok es pequeño para evitar que hierva en su jugo.","Añade un poco de aceite y cocina el huevo removiendo hasta cuajarlo. Incorpora las verduras y saltea brevemente para conservar textura.","Añade los tallarines y la salsa. Voltea y mezcla para impregnarlos sin romperlos; devuelve el pollo y calienta todo junto.","Sirve enseguida con cacahuete, lima y hierbas solo si están incluidos en los ingredientes. Los fideos deben quedar flexibles, no apelmazados."],
 "teriyaki":["Corta el pollo en piezas de grosor uniforme y sécalas. Mezcla soja con el componente dulce indicado; disuelve el almidón en agua fría aparte si se utiliza.","Dora el pollo por ambos lados en sartén a fuego medio-alto con poco aceite. Evita moverlo constantemente para que tome color.","Baja el fuego y vierte la salsa. Gira las piezas para glasearlas; remueve hasta que espese y quede brillante, sin quemar el azúcar.","Comprueba que el pollo alcance 74 °C en el centro. Si la salsa espesa antes, añade una cucharada de agua y continúa a fuego suave.","Deja reposar dos minutos y sirve con arroz y la salsa brillante por encima."],
@@ -164,8 +164,8 @@ Object.assign(recipeSpecificSteps,{
 "arroz-chaufa":["Utiliza arroz cocido y frío con los granos separados. Corta pollo en dados, zanahoria en cubitos y cebolla en rodajas finas. Bate los huevos y prepara la salsa antes de empezar.","Calienta un wok a fuego alto. Saltea el pollo en tandas hasta que esté completamente cocido y ligeramente dorado; retira a un plato limpio.","Añade aceite y cocina el huevo removiendo para formar trozos pequeños. Incorpora zanahoria y la parte blanca de la cebolla y saltea 1–2 minutos.","Agrega el arroz frío, extiéndelo y deja que tome calor antes de saltear. Devuelve el pollo y añade salsa de soja poco a poco por el borde caliente.","Mezcla hasta que todo esté muy caliente y los granos sigan sueltos. Termina con la parte verde de la cebolla si está incluida."],
 "locro":["Corta calabaza y patata en cubos medianos y pica cebolla. Si utilizas maíz o frijoles secos, deben estar remojados y cocidos previamente.","Sofríe la cebolla en aceite a fuego medio hasta transparentar. Añade calabaza y patata y remueve para impregnarlas.","Incorpora maíz y frijoles ya cocidos y cubre parcialmente con caldo caliente. Cocina a hervor suave, removiendo de vez en cuando para evitar que se pegue.","Cuando la calabaza esté muy tierna, aplasta una parte contra la pared de la olla para espesar, dejando otros trozos enteros. Ajusta el líquido para una textura cremosa.","Prueba y ajusta sal. Sirve caliente; si la receta incluye un sofrito especiado, prepáralo aparte y añade al servir."],
 "ratatouille":["Corta berenjena, calabacín y pimiento en piezas similares. Sala ligeramente la berenjena y sécala tras 15 minutos para retirar humedad superficial.","Dora las verduras por separado con poco aceite y sin llenar la sartén. Retíralas cuando tengan color pero sigan firmes; así no terminan hervidas.","En la misma sartén cocina cebolla hasta ablandarla. Añade ajo y tomate y reduce 8–10 minutos hasta obtener una base concentrada.","Devuelve las verduras, mezcla con cuidado y cocina tapado a fuego bajo 10–15 minutos, hasta que estén tiernas pero mantengan su forma.","Ajusta sal, pimienta y hierbas incluidas. Deja reposar unos minutos y sirve tibio o caliente."],
-"tajine-pollo":["Corta el pollo en piezas y seca la superficie. Pica cebolla y ajo; corta zanahoria en bastones gruesos. Si usas limón encurtido, retira semillas y córtalo.","Dora el pollo por tandas en una cazuela pesada con aceite. Retira y sofríe cebolla hasta ablandarla; añade ajo y las especias indicadas brevemente.","Devuelve el pollo, incorpora zanahoria, limón y poca agua o caldo. Tapa y cocina a fuego muy bajo hasta que el pollo alcance 74 °C y esté tierno.","Destapa unos minutos para reducir la salsa si está líquida. Prueba antes de añadir sal, especialmente si el limón encurtido es salado.","Sirve con salsa y verduras, acompañado de cuscús o pan si corresponde."],
-"biryani":["Lava el basmati hasta que el agua salga casi clara y déjalo en remojo 20 minutos. Escurre. Marina el pollo con yogur y las especias previstas.","Dora cebolla en aceite o ghee hasta caramelizar; reserva una parte. Sella el pollo marinado en la misma olla hasta que tome color.","Añade la marinada restante y cocina hasta reducir. Cuece el arroz en abundante agua salada hasta un 70 % de cocción y escúrrelo.","Extiende el arroz sobre el pollo en una capa uniforme. Añade cebolla reservada y hierbas incluidas. Tapa herméticamente y cocina a fuego muy bajo 20–25 minutos, hasta que el pollo alcance 74 °C y el arroz esté tierno.","Apaga y deja reposar tapado 10 minutos. Separa el arroz con un tenedor sin aplastarlo y sirve."],
+"tajine-pollo":["Corta el pollo en piezas y seca la superficie. Corta la cebolla en plumas; pica el ajo y el jengibre. Enjuaga el limón encurtido, retira la pulpa y corta la piel en tiras finas.","Dora el pollo por tandas en una cazuela pesada con aceite. Retira y sofríe la cebolla a fuego medio-bajo hasta que se ablande; añade ajo y jengibre y cocina 1–2 minutos.","Incorpora la miel, las aceitunas, el azafrán y la piel del limón encurtido. Devuelve el pollo a la cazuela y vierte el caldo. Sazona con pimienta y poca sal, porque las aceitunas y el limón ya son salados.","Lleva a hervor suave, tapa y cocina a fuego bajo unos 40–50 minutos, dando vuelta al pollo una vez, hasta que alcance 74 °C en la parte más gruesa y esté tierno.","Destapa y reduce la salsa unos minutos si está muy líquida. Prueba y ajusta la sazón. Sirve caliente con cuscús o pan, ofrecidos como acompañamiento aparte."],
+"biryani":["Lava el arroz basmati varias veces hasta que el agua salga casi clara y déjalo en remojo 20 minutos; escúrrelo. Mezcla el pollo con yogur, ajo, jengibre, garam masala, cúrcuma, chile, comino y sal. Marina 30 minutos en refrigeración.","Corta la cebolla en tiras finas. Calienta ghee en una olla y fríe la cebolla hasta que quede dorada; reserva una parte para terminar el plato. Añade el pollo con su marinada y dóralo ligeramente.","Añade canela, cardamomo y clavo. Cocina el pollo a fuego medio hasta que la salsa espese y el pollo esté casi hecho. Mientras tanto, cuece el arroz en agua hirviendo con sal solo hasta que esté al 70 % de cocción y escúrrelo.","Extiende el arroz sobre el pollo. Añade cilantro, menta y la cebolla reservada. Tapa herméticamente y cocina a fuego muy bajo 20–25 minutos, hasta que el pollo alcance 74 °C y el arroz esté tierno.","Apaga el fuego y deja reposar tapado 10 minutos. Separa el arroz con un tenedor sin aplastarlo y sirve caliente."],
 "feijoada":["Remoja los frijoles negros secos durante la noche y escúrrelos. Si utilizas cortes de cerdo salados, desálalos previamente y no añadas sal al inicio.","Cuece los frijoles en agua limpia hasta que empiecen a ablandarse. En otra sartén dora las carnes de cerdo y el chorizo por tandas.","Añade cebolla y ajo a las carnes y sofríe hasta ablandar. Incorpora todo a la olla de frijoles y mezcla con cuidado.","Cocina a fuego bajo hasta que los frijoles estén cremosos y las carnes tiernas, aproximadamente 1–2 horas más según el corte. Añade agua caliente si hace falta.","Aplasta una cucharada de frijoles y devuélvela a la olla para espesar el caldo. Ajusta sal al final y sirve con arroz."],
 "mangú":["Pela los plátanos verdes y córtalos en trozos grandes. Ponlos en agua fría con sal, lleva a hervor y cocina 15–20 minutos hasta que estén muy tiernos.","Reserva parte del agua y escurre. Machaca los plátanos en caliente añadiendo poco a poco agua reservada y un poco de aceite o mantequilla hasta obtener un puré suave.","Si queda demasiado espeso, incorpora más líquido caliente de cucharada en cucharada. No lo batas: machaca para conservar una textura cremosa.","Corta la cebolla en plumas y cocínala a fuego medio-bajo en aceite hasta ablandarla y dorarla ligeramente. Añade vinagre si está contemplado.","Sirve el mangú caliente con la cebolla por encima. Debe quedar húmedo y suave, no líquido."]
 });
@@ -234,12 +234,7 @@ Object.assign(recipeSpecificSteps,{
 "Coloca los filetes en una fuente. Reparte el tomate triturado por encima y cubre con el queso. Hornea a 200 °C durante 12–18 minutos, hasta que la parte más gruesa del pollo alcance 74 °C y el queso esté fundido.",
 "Deja reposar 3 minutos y sirve caliente, acompañado de la salsa que haya quedado en la fuente."
 ],
-"souvlaki-pollo":[
-"Corta el pollo en cubos de 3 cm. Mezcla yogur, zumo de limón, ajo picado, sal y pimienta; incorpora el pollo y refrigera 20–30 minutos. Corta el pepino en dados pequeños para acompañar.",
-"Ensarta el pollo en brochetas, dejando un pequeño espacio entre piezas. Retira el exceso de marinada para que se dore en vez de cocerse al vapor.",
-"Calienta una plancha o sartén a fuego medio-alto con una película de aceite. Cocina las brochetas girándolas cada pocos minutos hasta que el pollo alcance 74 °C en el centro.",
-"Deja reposar 2 minutos y sirve con el pepino y una cucharada de yogur aliñado con limón. Desecha la marinada que estuvo en contacto con el pollo crudo."
-],
+"souvlaki-pollo":["Corta el pollo en cubos de unos 3 cm. Mezcla el aceite de oliva, el ajo picado, el orégano, la miel, la ralladura de limón, sal y pimienta. Incorpora el pollo, tapa y marina en refrigeración al menos 30 minutos; si puedes, 4 horas.","Ensarta el pollo en brochetas dejando un pequeño espacio entre las piezas. Desecha la marinada que haya estado en contacto con el pollo crudo o hiérvela aparte antes de usarla como salsa.","Calienta una plancha o parrilla a fuego medio-alto y engrásala ligeramente. Cocina las brochetas girándolas para dorar todos los lados.","Comprueba que el centro de las piezas alcance 74 °C; el tiempo dependerá del tamaño de los cubos y del calor de la parrilla.","Deja reposar 2 minutos y sirve con gajos de limón. El yogur y el pepino no forman parte de esta versión de souvlaki; pueden ofrecerse como tzatziki aparte si se prepara con sus propios ingredientes."],
 "goulash":["Corta la carne de res en cubos de unos 3 cm. Pica la cebolla y el ajo; corta la zanahoria, la chirivía, el pimiento y la patata en trozos. Prepara el tomate, el apio y el laurel.","Calienta el aceite en una olla y sofríe la cebolla a fuego bajo hasta que esté dorada. Retira la olla del fuego, añade el pimentón dulce y remueve para que no se queme.","Incorpora la carne, el ajo, el comino, sal y pimienta. Añade agua hasta cubrir la carne, lleva a hervor y cocina tapado a fuego bajo hasta que empiece a ablandarse, aproximadamente 60–75 minutos.","Añade zanahoria, chirivía, pimiento, tomate, apio, laurel y patata. Vierte más agua caliente hasta conseguir una sopa espesa pero fluida.","Cocina a fuego suave 25–35 minutos, hasta que las verduras estén tiernas y la carne se pueda cortar fácilmente. Retira el laurel, ajusta la sal y sirve caliente."],
 "quiche-verduras":[
 "Precalienta el horno a 180 °C. Mezcla la harina con mantequilla fría en cubos y una pizca de sal hasta obtener migas; añade agua fría poco a poco hasta unir. Estira la masa y forra un molde, pincha la base y refrigera 15 minutos.",
@@ -254,18 +249,8 @@ Object.assign(recipeSpecificSteps,{
 "Coloca los manti en una vaporera aceitada, sin amontonarlos, y cocina al vapor 20–25 minutos, hasta que la carne alcance 71 °C en el centro. También pueden hervirse suavemente en agua, por tandas.",
 "Mezcla el yogur con ajo machacado y una pizca de sal. Sirve los manti calientes cubiertos con el yogur; evita que el yogur hierva para que no se corte."
 ],
-"shakshuka-verde":[
-"Lava la espinaca y córtala en tiras. Pica la cebolla y el ajo; ralla o desmenuza el queso. Ten los huevos listos para añadir al final.",
-"Calienta aceite en una sartén amplia. Sofríe la cebolla 4 minutos, añade el ajo 30 segundos y agrega la espinaca por tandas. Cocina hasta que se marchite y pierda el exceso de agua.",
-"Distribuye la mezcla en la sartén y forma pequeños huecos. Casca un huevo en cada hueco, tapa y cocina a fuego bajo hasta que las claras estén cuajadas y las yemas alcancen el punto deseado.",
-"Espolvorea el queso y sirve directamente desde la sartén. Para una cocción más segura, cocina hasta que clara y yema estén firmes."
-],
-"couscous":[
-"Corta la zanahoria y el calabacín en trozos medianos; pica la cebolla. Enjuaga y escurre los garbanzos cocidos. Calienta el caldo en una olla.",
-"Sofríe la cebolla en aceite 4 minutos. Añade la zanahoria y cocina 3 minutos; incorpora el calabacín y los garbanzos. Vierte el caldo, tapa y cocina suavemente hasta que las verduras estén tiernas.",
-"Coloca el cuscús en un cuenco amplio. Vierte encima caldo hirviendo en la proporción indicada en el paquete, tapa y deja hidratar 5 minutos. Separa los granos con un tenedor y un poco de aceite.",
-"Sirve el cuscús como base y reparte encima las verduras, los garbanzos y parte del caldo. Ajusta sal y pimienta."
-],
+"shakshuka-verde":["Lava y escurre la espinaca. Corta el calabacín en medias lunas, el pimiento en dados y la cebolleta en rodajas. Pica el ajo y el chile verde; desgrana o mide los guisantes.","Calienta el aceite en una sartén amplia. Añade calabacín, pimiento, cebolleta y guisantes y cocina 5–6 minutos hasta que empiecen a ablandarse.","Incorpora ajo y chile y cocina 30 segundos. Añade la espinaca por tandas y remueve hasta que se marchite. Sazona con sal, pimienta, comino y una pizca de nuez moscada.","Distribuye las verduras y forma cuatro huecos. Casca un huevo en cada uno, tapa y cocina a fuego bajo hasta que las claras estén cuajadas. Para una cocción más segura, deja que también las yemas se afirmen.","Retira del fuego. Añade crema fresca, queso feta desmenuzado y un poco de ralladura o zumo de lima. Sirve enseguida."],
+"couscous":["Pica la cebolla. Pela y corta en cubos las zanahorias y las chirivías; corta el calabacín en trozos. Escurre los garbanzos cocidos. Ralla la piel de la naranja y exprime su zumo.","Calienta el aceite en una olla y sofríe la cebolla unos 5 minutos. Añade zanahoria y chirivía y cocina otros 5 minutos, removiendo para que no se peguen.","Incorpora el calabacín, los garbanzos, el tomate triturado y el concentrado de tomate. Añade cúrcuma, jengibre, canela, pimienta y el zumo y la ralladura de naranja.","Vierte el caldo caliente, tapa y cocina a fuego suave 15–20 minutos, hasta que las verduras estén tiernas pero no deshechas. Añade el cilantro picado al final y ajusta la sal.","Pon el cuscús en un cuenco. Vierte encima el volumen de agua o caldo hirviendo indicado en el paquete, tapa 5 minutos y separa los granos con un tenedor. Sirve con las verduras y parte del caldo."],
 "naan":[
 "Mezcla la harina con yogur, leche tibia, levadura si está disponible y una pizca de sal. Amasa 6–8 minutos hasta obtener una masa elástica y ligeramente pegajosa.",
 "Tapa y deja reposar en un lugar templado hasta que aumente de volumen, aproximadamente 45–60 minutos si utilizas levadura. Divide en porciones y forma bolas.",
@@ -550,7 +535,14 @@ const recipeAmountOverrides={
     "Sal": "5 g"
   },
   "souvlaki-pollo": {
-    "Limón": "1 unidad (zumo y ralladura)"
+    "Pollo": "700 g de pechuga o contramuslo sin piel",
+    "Aceite de oliva": "6 cucharadas",
+    "Ajo": "4 dientes",
+    "Orégano": "2 cucharaditas",
+    "Miel": "1 cucharadita",
+    "Limón": "1 grande (ralladura y zumo)",
+    "Sal": "1½ cucharaditas",
+    "Pimienta negra": "½ cucharadita"
   },
   "schnitzel": {
     "Pollo": "4 filetes (600–700 g)",
@@ -564,7 +556,18 @@ const recipeAmountOverrides={
     "Pimienta negra": "al gusto"
   },
   "tajine-pollo": {
-    "Limón": "1 unidad (zumo y ralladura)"
+    "Pollo": "4 muslos o piernas (aprox. 1 kg)",
+    "Cebolla": "1 mediana",
+    "Ajo": "2 dientes",
+    "Jengibre": "3 cm fresco",
+    "Miel": "2 cucharadas",
+    "Azafrán": "1 pizca de hebras, opcional",
+    "Aceitunas": "150 g sin hueso",
+    "Limón encurtido": "1 unidad",
+    "Caldo": "200 ml",
+    "Aceite de oliva": "2 cucharadas",
+    "Sal": "al gusto",
+    "Pimienta negra": "al gusto"
   },
   "teriyaki": {
     "Limón": "½ unidad (zumo)"
@@ -618,8 +621,21 @@ const recipeAmountOverrides={
     "Huevos": "1 huevo"
   },
   "butter-chicken": {
+    "Pollo": "600 g de pechuga o contramuslo",
+    "Yogur": "100 g natural",
+    "Tomate concentrado": "100 g",
     "Cebolla": "1 mediana",
-    "Arroz": "250 g"
+    "Ajo": "3 dientes",
+    "Jengibre": "1 cucharadita rallado",
+    "Mantequilla": "20 g",
+    "Nata": "250 ml",
+    "Garama masala": "1 cucharada",
+    "Comino": "1 cucharadita",
+    "Chile en polvo": "½ cucharadita",
+    "Mostaza en grano": "1 cucharadita",
+    "Aceite vegetal": "1 cucharada",
+    "Sal": "1 cucharadita",
+    "Pimienta negra": "¼ cucharadita"
   },
   "enchiladas": {
     "Ajo": "2 dientes"
@@ -808,6 +824,62 @@ const recipeAmountOverrides={
     "Comino": "2 cucharaditas",
     "Apio": "2 cucharadas de hojas picadas",
     "Laurel": "1 hoja"
+  },
+  "couscous": {
+    "Cuscús": "200 g",
+    "Cebolla": "1 mediana",
+    "Zanahoria": "2 medianas",
+    "Chirivía": "2 pequeñas",
+    "Calabacín": "1 mediano",
+    "Garbanzo": "1 lata (400 g), escurrida",
+    "Tomate": "1 lata (400 g) triturado",
+    "Concentrado de tomate": "1 cucharada",
+    "Naranja": "1 mediana",
+    "Cilantro": "20 g",
+    "Aceite vegetal": "1 cucharada",
+    "Cúrcuma": "1 cucharadita",
+    "Jengibre": "1 cucharadita molido",
+    "Canela en polvo": "½ cucharadita",
+    "Caldo": "700 ml",
+    "Pimienta negra": "al gusto",
+    "Sal": "al gusto"
+  },
+  "biryani": {
+    "Arroz basmati": "300 g",
+    "Pollo": "500 g",
+    "Yogur": "3 cucharadas",
+    "Cebolla": "2 medianas",
+    "Ajo": "4 dientes",
+    "Jengibre": "2 cm fresco",
+    "Garama masala": "1 cucharada",
+    "Cúrcuma": "¼ cucharadita",
+    "Chile en polvo": "½ cucharadita",
+    "Comino": "1 cucharadita",
+    "Canela en rama": "1 rama",
+    "Cardamomo": "3 vainas",
+    "Clavo": "3 unidades",
+    "Cilantro": "½ manojo",
+    "Menta": "½ manojo pequeño",
+    "Ghee": "3 cucharadas",
+    "Sal": "¾ cucharadita"
+  },
+  "shakshuka-verde": {
+    "Huevos": "4 grandes",
+    "Espinaca": "250 g",
+    "Calabacín": "2 pequeños (500 g)",
+    "Pimiento verde": "2 unidades",
+    "Cebolleta": "2 unidades",
+    "Guisantes": "200 g",
+    "Ajo": "2 dientes",
+    "Chile verde": "1 pequeño, opcional",
+    "Aceite de oliva": "2 cucharadas",
+    "Sal": "al gusto",
+    "Pimienta negra": "al gusto",
+    "Comino": "½ cucharadita",
+    "Nuez moscada": "1 pizca",
+    "Lima": "1 unidad",
+    "Crema fresca": "50 g",
+    "Queso feta": "80 g"
   }
 };
 export const expandedRecipes=dishes.map(([id,name,country,category,meal,time,ingredientText,kind],index)=>{
