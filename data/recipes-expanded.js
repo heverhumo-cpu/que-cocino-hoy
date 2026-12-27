@@ -20,7 +20,7 @@ const dishes = [
 ["moussaka","Musaka griega","Grecia","Griegas","Almuerzo",90,"Carne de cordero molida,Berenjena,Patata,Tomate,Cebolla,Ajo,Aceite de oliva,Vino tinto,Orégano,Canela en polvo,Laurel,Azúcar,Mantequilla,Harina,Leche,Queso parmesano,Huevos,Nuez moscada,Sal,Pimienta negra","bake"],
 ["souvlaki-pollo","Souvlaki de pollo","Grecia","Griegas","Almuerzo",30,"Pollo,Aceite de oliva,Ajo,Orégano,Miel,Limón,Sal,Pimienta negra","grill"],
 ["tzatziki","Tzatziki griego","Grecia","Griegas","Acompañamiento",10,"Yogur,Pepino,Ajo,Limón,Aceite de oliva,Sal,Pimienta negra","cold"],
-["pierogi-carne","Pierogi polacos de carne","Polonia","Polacas","Almuerzo · Cena",75,"Harina,Carne molida,Cebolla,Huevos,Sal","dumpling"],
+["pierogi-carne","Pierogi polacos de carne","Polonia","Polacas","Almuerzo · Cena",75,"Harina,Carne molida,Cebolla,Huevos,Aceite de oliva,Sal","dumpling"],
 ["bigos","Bigos polaco","Polonia","Polacas","Almuerzo",120,"Repollo,Cerdo,Chorizo,Cebolla,Tomate,Aceite de oliva","stew"],
 ["zurek","Żurek polaco casero","Polonia","Polacas","Almuerzo",70,"Caldo,Cerdo,Huevos,Ajo,Cebolla,Sal,Pimienta negra","soup"],
 ["placki-ziemniaczane","Placki ziemniaczane (tortitas polacas de patata)","Polonia","Polacas","Cena",30,"Patata,Huevos,Harina,Cebolla,Yogur,Aceite de oliva,Sal","fry"],
@@ -186,7 +186,7 @@ Object.assign(recipeSpecificSteps,{
 });
 
 Object.assign(recipeSpecificSteps,{
-"manti":["Mezcla la carne molida con la cebolla muy picada, sal y pimienta. No añadas el yogur al relleno: se utilizará como salsa. Reserva la mezcla fría mientras preparas la masa.","Pon la harina en un cuenco, añade el huevo y una pizca de sal. Incorpora agua poco a poco (aproximadamente 100–120 ml) y amasa 8 minutos hasta lograr una masa firme y lisa. Tapa y deja reposar 20 minutos.","Estira la masa muy fina, de unos 1–2 mm, y córtala en cuadrados de aproximadamente 4 cm. Coloca una pequeña cantidad de relleno en el centro de cada cuadrado; junta las esquinas y pellizca los bordes para formar pequeños paquetitos bien cerrados.","Cuece los manti en tandas en agua hirviendo suavemente con sal durante unos 8–10 minutos, según el tamaño, hasta que la masa esté tierna y el relleno alcance 71 °C. Remueve con cuidado al introducirlos para evitar que se peguen al fondo.","Mezcla el yogur con el ajo muy finamente rallado y una pizca de sal. Escurre los manti y sírvelos calientes con la salsa de yogur por encima."],
+"manti":["Mezcla la carne molida con la cebolla muy picada, sal y pimienta. No añadas el yogur al relleno: se utilizará como salsa. Reserva la mezcla fría mientras preparas la masa.","Pon la harina en un cuenco, añade el huevo y una pizca de sal. Incorpora agua poco a poco (aproximadamente 125 ml) y amasa 8 minutos hasta lograr una masa firme y lisa. Tapa y deja reposar 20 minutos.","Estira la masa muy fina, de unos 1–2 mm, y córtala en cuadrados de aproximadamente 4 cm. Coloca una pequeña cantidad de relleno en el centro de cada cuadrado; junta las esquinas y pellizca los bordes para formar pequeños paquetitos bien cerrados.","Cuece los manti en tandas en agua hirviendo suavemente con sal durante unos 8–10 minutos, según el tamaño, hasta que la masa esté tierna y el relleno alcance 71 °C. Remueve con cuidado al introducirlos para evitar que se peguen al fondo.","Mezcla el yogur con el ajo muy finamente rallado y una pizca de sal. Escurre los manti y sírvelos calientes con la salsa de yogur por encima."],
 "albondigas-tomate":["Mezcla la carne molida con huevo, pan rallado o pan remojado, sal y pimienta. Forma albóndigas del tamaño de una nuez; no las aprietes demasiado.","Calienta una fina capa de aceite en una cazuela a fuego medio. Dora las albóndigas por tandas, girándolas para sellar varios lados. Retíralas: terminarán de cocinarse en la salsa.","En la misma cazuela sofríe cebolla picada 4 minutos. Añade ajo 30 segundos y tomate triturado; cocina 8–10 minutos hasta que la salsa pierda el sabor crudo.","Devuelve las albóndigas y sus jugos a la cazuela. Añade un chorrito de agua si la salsa está muy espesa, tapa parcialmente y cocina a fuego bajo 12–15 minutos. Gira las piezas una vez.","Comprueba que estén cocidas por dentro (71 °C en el centro). Ajusta sal y deja reposar 5 minutos. La salsa debe cubrirlas sin quedar aguada."],
 "pollo-guisado-patatas":["Corta el pollo en piezas y sécalas. Pela las patatas y córtalas en trozos medianos; corta la zanahoria en rodajas y pica cebolla, tomate y ajo.","Dora el pollo en una cazuela con una cucharada de aceite a fuego medio-alto. Hazlo por tandas para que tome color y retíralo a un plato.","Baja a fuego medio. Sofríe cebolla y zanahoria 5 minutos; añade ajo 30 segundos y después el tomate. Cocina hasta que el tomate se concentre.","Devuelve el pollo, añade las patatas y cubre hasta la mitad con agua o caldo caliente. Tapa parcialmente y cocina a fuego bajo 25–30 minutos, moviendo la cazuela ocasionalmente.","Comprueba que el pollo alcance 74 °C y que las patatas se atraviesen fácilmente con un tenedor. Ajusta sal; aplasta un trocito de patata en el caldo si quieres espesarlo."],
 "judias-patata-huevo":["Lava las judías verdes, retira las puntas y córtalas en trozos. Pela las patatas y córtalas en cubos de tamaño parecido para que se cocinen uniformemente.","Cuece las patatas en agua con sal durante unos 8 minutos. Añade las judías y cocina 8–10 minutos más, hasta que ambas estén tiernas pero no deshechas. Escurre y reserva un poco del agua.","Cuece los huevos aparte durante 9–10 minutos desde que el agua hierva. Enfríalos, pélalos y córtalos por la mitad.","Calienta una cucharada de aceite en una sartén pequeña. Añade ajo laminado y cocina a fuego bajo 30–40 segundos, solo hasta que perfume; no dejes que se oscurezca.","Reparte patata y judías en los platos, vierte el aceite con ajo y acompaña con huevo. Prueba y ajusta sal."],
@@ -534,6 +534,14 @@ const recipeAmountOverrides={
     "Aceite de oliva": "2 cucharadas",
     "Sal": "al gusto",
     "Pimienta negra": "al gusto"
+  },
+  "pierogi-carne": {
+    "Harina": "350 g",
+    "Carne molida": "400 g",
+    "Cebolla": "1 mediana",
+    "Huevos": "1 huevo para la masa",
+    "Aceite de oliva": "1 cucharada",
+    "Sal": "al gusto"
   },
   "teriyaki": {
     "Limón": "½ unidad (zumo)"
