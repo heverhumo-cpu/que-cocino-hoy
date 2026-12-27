@@ -232,8 +232,8 @@ export const recipes = [
       "Agua"
     ],
     "amounts": {
-      "Arroz": "300 g (aprox. 1½ tazas)",
-      "Pollo": "500 g",
+      "Arroz": "1 taza (180–200 g)",
+      "Pollo": "300 g",
       "Tomate": "1",
       "Cebolla": "½",
       "Ajo": "1 diente",
@@ -241,14 +241,14 @@ export const recipes = [
       "Aceite de oliva": "1 cucharada",
       "Sal": "al gusto",
       "Pimienta": "al gusto",
-      "Agua": "600 ml de agua caliente"
+      "Agua": "400 ml de agua caliente"
     },
     "steps": [
       "Corta el pollo en trozos y sazónalo con sal y pimienta.",
       "Calienta el aceite en una cazuela amplia. Sofríe la cebolla y la zanahoria durante 3–4 minutos; añade el ajo y el tomate y cocina otros 3 minutos.",
       "Incorpora el pollo y dóralo por todos sus lados durante 4–5 minutos. No hace falta que se cocine por completo todavía.",
       "Añade el arroz y remueve un minuto para impregnarlo con el sofrito.",
-      "Vierte 600 ml de agua caliente, mezcla una sola vez y lleva a ebullición suave. Tapa, baja el fuego al mínimo y cocina 15–18 minutos, o según el tipo de arroz, hasta que el líquido se absorba y el arroz esté tierno. Comprueba que el centro del pollo alcance 74 °C; deja reposar tapado 5 minutos."
+      "Vierte 400 ml de agua caliente, mezcla una sola vez y lleva a ebullición suave. Tapa, baja el fuego al mínimo y cocina 15–18 minutos, o según el tipo de arroz, hasta que el líquido se absorba y el arroz esté tierno. Comprueba que el centro del pollo alcance 74 °C; deja reposar tapado 5 minutos."
     ]
   },
   {
@@ -344,8 +344,8 @@ export const recipes = [
       "Sal"
     ],
     "amounts": {
-      "Lentejas": "300 g secas",
-      "Agua": "1,2 litros, añadir más caliente si hace falta",
+      "Lentejas": "1 taza (200 g) secas",
+      "Agua": "1 litro, añadir más caliente si hace falta",
       "Zanahoria": "1 mediana",
       "Patata": "1 mediana (180 g)",
       "Tomate": "1 mediano",
@@ -358,7 +358,7 @@ export const recipes = [
       "Enjuaga las lentejas en un colador y retira piedritas o granos dañados. Las lentejas comunes suelen cocinarse sin remojo; sigue el envase si indica lo contrario. Pela la zanahoria y la patata. Corta ambas en cubos de 1–1,5 cm; pica el tomate y la cebolla y machaca el ajo.",
       "Calienta 1 cucharada de aceite en una olla a fuego medio. Añade la cebolla y la zanahoria con una pizca de sal. Sofríe 5 minutos, removiendo, hasta que la cebolla esté transparente.",
       "Agrega el ajo y remueve 30 segundos. Incorpora el tomate picado y cocina 4–5 minutos, hasta que se deshaga y pierda parte del agua.",
-      "Añade las lentejas y la patata. Vierte 1,2 litros de agua caliente, suficiente para cubrir los ingredientes unos 3 cm.",
+      "Añade las lentejas y la patata. Vierte 1 litro de agua caliente, suficiente para cubrir los ingredientes unos 3 cm.",
       "Lleva a hervor suave; baja el fuego, tapa parcialmente y cocina 30–40 minutos. Remueve de vez en cuando y añade agua caliente si hace falta. Evita un hervor fuerte para que las lentejas no se rompan.",
       "Prueba una lenteja: debe estar tierna por dentro, sin centro duro. Comprueba también que la patata se atraviese fácilmente con un tenedor. Ajusta la sal durante los últimos 10 minutos.",
       "Apaga y deja reposar 5 minutos. Si el guiso queda muy espeso, añade un poco de agua caliente; si está líquido, cocina destapado unos minutos más."
@@ -635,14 +635,14 @@ export const recipes = [
       "Agua"
     ],
     "amounts": {
-      "Carne molida": "400 g",
+      "Carne molida": "250 g",
       "Patata": "2",
       "Tomate": "1",
       "Cebolla": "½",
       "Zanahoria": "1",
       "Aceite de oliva": "2 cucharadas",
       "Sal": "al gusto",
-      "Agua": "250 ml de agua caliente, añadir algo más si hace falta"
+      "Agua": "200–250 ml de agua caliente, añadir algo más si hace falta"
     },
     "steps": [
       "Pela las patatas y la zanahoria y córtalas en cubos de aproximadamente 1 cm para que se cocinen al mismo tiempo. Pica la cebolla y el tomate.",
@@ -994,7 +994,7 @@ export const recipes = [
       "Agua"
     ],
     "amounts": {
-      "Garbanzos": "400–450 g cocidos (unas 3 tazas)",
+      "Garbanzos": "1½ tazas cocidas (aprox. 250 g)",
       "Espinaca": "2 puñados",
       "Tomate": "2 medianos",
       "Cebolla": "½ mediana",
@@ -1002,7 +1002,7 @@ export const recipes = [
       "Zanahoria": "1 mediana",
       "Aceite de oliva": "1 cucharada",
       "Sal": "al gusto",
-      "Agua": "150 ml"
+      "Agua": "100 ml"
     },
     "steps": [
       "Calienta el aceite en una cazuela a fuego medio. Sofríe la cebolla picada durante 3–4 minutos; añade el ajo y cocina 30 segundos.",
@@ -1033,17 +1033,17 @@ export const recipes = [
       "Agua"
     ],
     "amounts": {
-      "Carne molida": "400 g",
-      "Arroz": "300 g",
+      "Carne molida": "250 g",
+      "Arroz": "1 taza (180–200 g)",
       "Tomate": "1",
       "Cebolla": "½",
       "Ajo": "1 diente",
       "Aceite de oliva": "1 cucharada",
       "Sal": "al gusto",
-      "Agua": "600 ml para cocer el arroz"
+      "Agua": "400 ml para cocer el arroz"
     },
     "steps": [
-      "Cuece el arroz por separado con 600 ml de agua, siguiendo las instrucciones del paquete. Mientras tanto, pica la cebolla, el ajo y el tomate.",
+      "Cuece el arroz por separado con 400 ml de agua, siguiendo las instrucciones del paquete. Mientras tanto, pica la cebolla, el ajo y el tomate.",
       "Calienta el aceite en una sartén amplia a fuego medio. Sofríe la cebolla 3 minutos, añade el ajo y cocina 30 segundos; incorpora el tomate y cocina hasta formar una salsa.",
       "Añade la carne molida, sazona con sal y separa los grumos con una cuchara. Cocina completamente hasta que alcance 71 °C en el centro y no queden partes rosadas.",
       "Si la salsa se seca antes de que la carne esté lista, añade un chorrito de agua. Prueba y ajusta la sal.",
@@ -1074,7 +1074,7 @@ export const recipes = [
       "Zanahoria": "3",
       "Patata": "1",
       "Cebolla": "½",
-      "Agua": "700–800 ml, o lo necesario para cubrir las verduras",
+      "Agua": "600 ml, o lo necesario para cubrir las verduras",
       "Crema": "2 cucharadas",
       "Aceite de oliva": "2 cucharadas",
       "Sal": "al gusto"
@@ -1217,16 +1217,16 @@ export const recipes = [
       "Sal"
     ],
     "amounts": {
-      "Pollo": "500 g",
+      "Pollo": "250 g",
       "Zanahoria": "1",
       "Patata": "1",
       "Cebolla": "½",
       "Ajo": "1 diente",
-      "Agua": "1,5 litros",
+      "Agua": "1 litro",
       "Sal": "al gusto"
     },
     "steps": [
-      "Coloca el pollo en una olla con 1,5 litros de agua, cebolla y ajo.",
+      "Coloca el pollo en una olla con 1 litro de agua, cebolla y ajo.",
       "Retira la espuma inicial si aparece y cocina a fuego suave.",
       "Añade la zanahoria y la patata cortadas.",
       "Cocina hasta que el pollo alcance 74 °C en el centro y las verduras estén tiernas.",
@@ -1252,7 +1252,7 @@ export const recipes = [
       "Sal"
     ],
     "amounts": {
-      "Pollo": "500 g",
+      "Pollo": "300 g",
       "Patata": "2 medianas",
       "Agua": "100 ml para terminar la cocción",
       "Aceite de oliva": "2 cucharadas",
@@ -1285,9 +1285,9 @@ export const recipes = [
       "Pimienta"
     ],
     "amounts": {
-      "Pollo": "500 g",
+      "Pollo": "300 g",
       "Patata": "2 medianas",
-      "Agua": "500–600 ml, para cubrir parcialmente",
+      "Agua": "350–400 ml, para cubrir parcialmente",
       "Sal": "al gusto",
       "Pimienta": "al gusto"
     },
@@ -1457,19 +1457,19 @@ export const recipes = [
       "Agua"
     ],
     "amounts": {
-      "Pollo": "500 g",
+      "Pollo": "300 g",
       "Tomate": "2",
-      "Arroz": "300 g",
+      "Arroz": "1 taza (180–200 g)",
       "Cebolla": "½",
       "Aceite de oliva": "1 cucharada",
       "Sal": "al gusto",
-      "Agua": "600 ml para el arroz y 150 ml para el guiso"
+      "Agua": "400 ml para el arroz y 100 ml para el guiso"
     },
     "steps": [
-      "Prepara el arroz por separado con 600 ml de agua, siguiendo las instrucciones del paquete y mantenlo caliente.",
+      "Prepara el arroz por separado con 400 ml de agua, siguiendo las instrucciones del paquete y mantenlo caliente.",
       "Calienta el aceite en una olla a fuego medio. Sazona el pollo con sal y dóralo por todos sus lados.",
       "Añade la cebolla picada y cocina 3 minutos. Incorpora el tomate picado y cocina 5–7 minutos, hasta que se ablande y forme una salsa.",
-      "Agrega un poco de agua, tapa y cocina a fuego suave hasta que el pollo alcance 74 °C en el centro y esté completamente hecho. Si la salsa se seca, añade más agua poco a poco.",
+      "Agrega los 100 ml de agua indicados, tapa y cocina a fuego suave hasta que el pollo alcance 74 °C en el centro y esté completamente hecho. Si la salsa se seca, añade más agua poco a poco.",
       "Prueba la salsa, ajusta la sal y sirve el pollo con su salsa sobre el arroz."
     ]
   },
@@ -1526,13 +1526,13 @@ export const recipes = [
       "Agua"
     ],
     "amounts": {
-      "Garbanzos": "400–450 g cocidos (unas 3 tazas)",
+      "Garbanzos": "1½ tazas cocidas (aprox. 250 g)",
       "Tomate": "2",
       "Cebolla": "½",
       "Ajo": "1 diente",
       "Aceite de oliva": "1 cucharada",
       "Sal": "al gusto",
-      "Agua": "150 ml"
+      "Agua": "100 ml"
     },
     "steps": [
       "Calienta el aceite en una sartén u olla pequeña a fuego medio. Añade la cebolla picada y cocina 3–4 minutos hasta que esté blanda.",
@@ -1668,10 +1668,10 @@ export const recipes = [
       "Sal"
     ],
     "amounts": {
-      "Cerdo": "500 g",
+      "Cerdo": "300 g",
       "Cebolla": "1",
       "Ajo": "1 diente",
-      "Agua": "150 ml para el estofado",
+      "Agua": "100–150 ml para el estofado",
       "Aceite de oliva": "1 cucharada",
       "Sal": "al gusto"
     },
