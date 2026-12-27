@@ -207,7 +207,7 @@ export const ingredients = [
     "emoji": "🫓"
   },
 ];
-[
+export const recipes = [
   {
     "id": "arroz-pollo",
     "name": "Arroz con pollo casero",
