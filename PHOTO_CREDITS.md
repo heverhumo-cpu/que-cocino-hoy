@@ -177,3 +177,7 @@ Las fotografías se sirven desde los CDN de sus respectivas plataformas. La disp
 | Patatas a la riojana | Artistosteles | https://commons.wikimedia.org/wiki/File:Plato_de_patatas_a_la_riojana.jpg | CC BY-SA 4.0 |
 | Salmorejo cordobés | Juan Emilio Prades Bel | https://commons.wikimedia.org/wiki/File:Salmorejo.jpg | CC BY-SA 4.0 |
 | Pastel británico de pescado | Atelier Joly | https://commons.wikimedia.org/wiki/File:Fish_Pie.jpg | CC BY-SA 3.0 |
+| Ají de gallina | ajax15 | https://commons.wikimedia.org/wiki/File:Aji_de_Gallina.jpg | CC BY 2.0 |
+| Locro argentino | Carlosdisogra | https://commons.wikimedia.org/wiki/File:Locro_argentino.JPG | CC BY-SA 3.0 |
+| Gallo pinto costarricense | Legendre17 | https://commons.wikimedia.org/wiki/File:Costa_Rican_Gallo_Pinto.jpg | CC BY 3.0 |
+| Chili con carne | MartinThoma | https://commons.wikimedia.org/wiki/File:Chili-con-Carne.jpg | CC0 1.0 |
