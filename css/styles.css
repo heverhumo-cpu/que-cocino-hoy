@@ -145,3 +145,6 @@
 .photo-credit{display:block;padding:7px 12px;color:var(--muted,#7b8178);font-size:.68rem;line-height:1.35}.photo-credit a{color:inherit;text-decoration:underline;text-underline-offset:2px}.detail-image{position:relative}.detail-image .photo-credit{position:absolute;right:0;bottom:0;text-align:right;background:rgba(255,255,255,.94);border-radius:8px 0 0 0}
 
 .recipe-recommendations{margin:24px 0;padding:16px 18px;background:#f1f5e9;border:1px solid var(--line);border-radius:14px}.recipe-recommendations h3{margin:0 0 8px;font-size:17px}.recipe-recommendations ul{margin:0;padding-left:20px}.recipe-recommendations li{padding:4px 0;color:var(--muted);line-height:1.5}
+
+/* Catálogo de inicio: filtros por categoría y listado completo. */
+.home-recipes-section{margin-top:24px}.home-recipes-section .section-heading{margin-bottom:18px}.home-recipes-section .section-heading h2{margin-bottom:4px}.home-recipes-section .category-row{padding-bottom:14px}.home-recipes-section .recipe-grid{align-items:stretch}
