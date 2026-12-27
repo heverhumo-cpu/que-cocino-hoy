@@ -105,7 +105,7 @@ export function formatRecipeAmount(amount,name,servings=2,baseServings=2){
     return /^\s+[a-záéíóúñ]/i.test(suffix)?token+" "+(forms[unit[2].toLowerCase()]||unit[2])+suffix+" de "+ingredient:token+" "+(forms[unit[2].toLowerCase()]||unit[2])+" de "+ingredient+suffix;
   }
   const ingredient=String(name).trim().toLocaleLowerCase("es");
-  if(/^\\d+(?:[,.]\\d+)?$|^[½¼¾]$/.test(text))return text+" "+ingredient;
+  if(/^\d+(?:[,.]\d+)?$|^[½¼¾]$/.test(text))return text+" "+ingredient;
   const singular=ingredient.endsWith("s")?ingredient.slice(0,-1):ingredient;
   const lower=text.toLocaleLowerCase("es");
   if(lower.includes(ingredient)||lower.includes(singular))return text;
