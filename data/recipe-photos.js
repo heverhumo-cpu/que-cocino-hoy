@@ -8,7 +8,6 @@ export const recipePhotos = {
  "tortilla-patata": pexels("20416752","free-photo-of-spanish-omelette-on-a-plate","Agustina Tolosa","https://www.pexels.com/photo/spanish-omelette-on-a-plate-20416752/"),
  "lentejas": pexels("29850843","free-photo-of-warm-and-hearty-lentil-soup-in-terra-cotta-bowl","Snappr","https://www.pexels.com/photo/warm-and-hearty-lentil-soup-in-terra-cotta-bowl-29850843/"),
  "pancakes-avena": {url:"https://images.pexels.com/photos/9428259/pexels-photo-9428259.jpeg?auto=compress&dpr=1&h=750&w=1260",credit:"Micheile Henderson",source:"https://www.pexels.com/photo/pancakes-with-bananas-on-top-9428259/",license:"Pexels License — uso gratuito."},
- "ajiaco": pexels("37039787","traditional-colombian-meal-with-ajiaco-soup","Christian Bolaños","https://www.pexels.com/photo/traditional-colombian-meal-with-ajiaco-soup-37039787/"),
  "bandeja-paisa": {url:"https://upload.wikimedia.org/wikipedia/commons/d/dd/Bandeja_Paisa.jpg",credit:"PapiPijuan",source:"https://commons.wikimedia.org/wiki/File:Bandeja_Paisa.jpg",license:"CC BY-SA 4.0 — https://creativecommons.org/licenses/by-sa/4.0/."},
  "salmon-horno": pexels("34624944","free-photo-of-baked-salmon-with-onions-and-potatoes-in-oven","Ayşe Nur","https://www.pexels.com/photo/baked-salmon-with-onions-and-potatoes-in-oven-34624944/"),
  "sopa-verduras": pexels("33626558","free-photo-of-delicious-vegetable-soup-with-fresh-herbs","DΛVΞ GΛRCIΛ","https://www.pexels.com/photo/delicious-vegetable-soup-with-fresh-herbs-33626558/"),
