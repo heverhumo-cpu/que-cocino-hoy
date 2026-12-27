@@ -194,3 +194,4 @@ Las fotografías se sirven desde los CDN de sus respectivas plataformas. La disp
 | Empanada gallega | Tamorlan | https://commons.wikimedia.org/wiki/File:Empanada_gallega-Chorizo.jpg | CC BY 3.0 |
 | Milanesa de pollo | Polina Tankilevitch | https://www.pexels.com/photo/a-meal-of-deep-fried-chicken-with-dips-6419716/ | Pexels License |
 | Pollo sudado | Muhammad Khawar Nazir | https://www.pexels.com/photo/delicious-chicken-stew-with-potatoes-and-herbs-35156470/ | Pexels License |
+| Carne molida guisada con papas | Laura oliveira | https://www.pexels.com/photo/bowl-of-savory-minced-meat-and-vegetable-stew-34429590/ | Pexels License |
