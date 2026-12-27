@@ -107,22 +107,21 @@ test("ingredient quantities scale from each recipe's own serving base and read n
   assert.equal(formatRecipeAmount("3 cucharadas (45 g) + 1 cucharadita","Miso",4,2),"6 cucharadas (90 g) + 2 cucharaditas de miso");
 });
 
-test("ceviche lists both seasonings naturally and has a complete ají amount",()=>{
+test("ceviche lists salt and an optional ají without adding unneeded pepper",()=>{
   const ceviche=recipes.find(recipe=>recipe.id==="ceviche");
   assert.ok(ceviche);
   assert.ok(ceviche.ingredients.includes("Sal"));
-  assert.ok(ceviche.ingredients.includes("Pimienta negra"));
+  assert.ok(!ceviche.ingredients.includes("Pimienta negra"));
   assert.equal(ceviche.amounts.Sal,"al gusto");
-  assert.equal(ceviche.amounts["Pimienta negra"],"al gusto");
-  assert.match(ceviche.amounts.Ají,/ají pequeño/i);
+  assert.match(ceviche.amounts.Ají,/1 ají pequeño/i);
+  assert.match(ceviche.amounts.Ají,/opcional/i);
   assert.equal(formatRecipeAmount("al gusto","Sal",4,4),"Sal al gusto");
-  assert.equal(formatRecipeAmount("al gusto","Pimienta negra",4,4),"Pimienta negra al gusto");
 });
 test("Colombian recipes list the components used in their methods",()=>{
-  const ajiaco=recipes.find(r=>r.id==="ajiaco");
+  const ajiaco=recipes.find(r=>r.id==="ajiaco-colombiano");
   const sancocho=recipes.find(r=>r.id==="sancocho");
   const bandeja=recipes.find(r=>r.id==="bandeja-paisa");
-  assert.ok(ajiaco.ingredients.includes("Agua"));
+  assert.ok(ajiaco.ingredients.includes("Caldo"));
   assert.ok(ajiaco.ingredients.includes("Guascas"));
   assert.ok(ajiaco.steps.some(step=>/guascas/i.test(step)));
   assert.ok(sancocho.ingredients.includes("Caldo"));
