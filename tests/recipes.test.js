@@ -177,6 +177,8 @@ test("fractional produce amounts render grammatical Spanish",()=>{
  assert.equal(formatRecipeAmount("3 medianos","Tomate",2,4),"1½ tomates medianos");
  assert.equal(formatRecipeAmount("2 medianos","Tomate",2,2),"2 tomates medianos");
  assert.equal(formatRecipeAmount("1 mediano","Tomate",2,2),"1 tomate mediano");
+ assert.equal(formatRecipeAmount("½ huevo grande","Huevos",2,2),"½ huevo grande");
+ assert.equal(formatRecipeAmount("1 huevo grande","Huevos",2,2),"1 huevo grande");
 });
 test("expanded recipe methods list every seasoning and cooking fat they use",()=>{
  const checks=[
